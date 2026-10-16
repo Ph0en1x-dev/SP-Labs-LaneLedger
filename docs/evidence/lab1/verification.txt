@@ -1,0 +1,13 @@
+2026-11-09, Wokwi for VS Code 4.1.0, Nucleo-C031C6.
+Capture: docs/captures/lab1-heartbeat-i2c.vcd; Wokwi timescale 1 ns.
+D0=PA5 (LD4), D1=PA2 (USART2 TX), D2=PB8 (SCL), D3=PB9 (SDA).
+No external trigger; capture from restart and stop. Ignore final snapshot at stop.
+PA5 edges ns: 1112552625, 2112531300, 3112510700, 4112489375.
+Intervals: 999.978675 ms, 999.979400 ms, 999.978675 ms.
+START: 108581075 ns, SDA falls while SCL=1.
+Data SCL rise timestamps ns: 108591075, 108601075, 108611075, 108621075,
+108631075, 108641075, 108651075, 108661075. SDA: 11101110 (0xEE, 0x77 W).
+Ninth rising edge 108671075 ns, SDA=1: NACK. STOP 108686075 ns.
+SCL period 10.000 us (100 kHz); START-to-STOP 105.000 us.
+UART ticks 1-4: 1112, 2112, 3112, 4112 ms. HAL probe returned 1 as expected.
+The earlier no-pull-up VCD has no SCL/SDA transitions. The final capture has both.

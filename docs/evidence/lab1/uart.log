@@ -1,0 +1,6 @@
+LaneLedger lab1 NUCLEO-C031C6 SYSCLK=48000000 UART=115200
+i2c probe addr=0x77 hal=1 (no device wired)
+tick 1 ms=1112 led=0
+tick 2 ms=2112 led=1
+tick 3 ms=3112 led=0
+tick 4 ms=4112 led=1

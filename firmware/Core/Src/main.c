@@ -109,6 +109,7 @@ int main(void)
 
   printf("LaneLedger lab1 NUCLEO-C031C6 SYSCLK=%lu UART=115200\r\n",
          (unsigned long)HAL_RCC_GetSysClockFreq());
+  HAL_Delay(100);
   HAL_StatusTypeDef probe = HAL_I2C_IsDeviceReady(&hi2c1, 0x77U << 1, 1, 10);
   printf("i2c probe addr=0x77 hal=%u (no device wired)\r\n", (unsigned)probe);
   uint32_t next = HAL_GetTick() + 1000U;

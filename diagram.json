@@ -16,6 +16,24 @@
       "top": -140,
       "left": 320,
       "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull_scl",
+      "top": -40,
+      "left": 260,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "pull_sda",
+      "top": -60,
+      "left": 260,
+      "attrs": {
+        "value": "4700"
+      }
     }
   ],
   "connections": [
@@ -59,6 +77,30 @@
       "trace:GND",
       "nucleo:GND.1",
       "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "pull_scl:1",
+      "green",
+      []
+    ],
+    [
+      "pull_scl:2",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "pull_sda:1",
+      "green",
+      []
+    ],
+    [
+      "pull_sda:2",
+      "nucleo:3V3",
+      "red",
       []
     ]
   ],

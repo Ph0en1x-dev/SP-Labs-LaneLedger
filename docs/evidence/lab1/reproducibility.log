@@ -1,0 +1,21 @@
+Docker version 29.6.1, build 8900f1d
+/Library/Developer/CommandLineTools/usr/bin/make -C firmware clean
+rm -fR build
+Clean build 1
+   text	   data	    bss	    dec	    hex	filename
+  13588	    112	   2120	  15820	   3dcc	build/firmware.elf
+arm-none-eabi-objcopy -O ihex build/firmware.elf build/firmware.hex
+arm-none-eabi-objcopy -O binary -S build/firmware.elf build/firmware.bin	
+make: Leaving directory '/workspace/firmware'
+/Library/Developer/CommandLineTools/usr/bin/make -C firmware clean
+rm -fR build
+Clean build 2
+   text	   data	    bss	    dec	    hex	filename
+  13588	    112	   2120	  15820	   3dcc	build/firmware.elf
+arm-none-eabi-objcopy -O ihex build/firmware.elf build/firmware.hex
+arm-none-eabi-objcopy -O binary -S build/firmware.elf build/firmware.bin	
+make: Leaving directory '/workspace/firmware'
+20cb437c5ecf9735a6750c455918b37df9c64f7fda9337b67c09b0737ff8efb8  firmware/build/firmware.elf
+37fc40e264060c31d6e44b2ac0ccb6f12d5d9bca4acdfb3e336b89364a158317  firmware/build/firmware.hex
+b1af3dfe6ad542b0e02cc5a5727df4bda9994efee73ca43301f57f911bf17a4d  firmware/build/firmware.bin
+ELF/HEX/BIN: identical SHA-256 across both clean builds
