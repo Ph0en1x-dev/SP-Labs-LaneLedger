@@ -13,15 +13,15 @@
     {
       "type": "wokwi-logic-analyzer",
       "id": "trace",
-      "top": -140,
-      "left": 320,
+      "top": -170,
+      "left": 480,
       "attrs": {}
     },
     {
       "type": "wokwi-resistor",
       "id": "pull_scl",
-      "top": -40,
-      "left": 260,
+      "top": -45,
+      "left": 345,
       "attrs": {
         "value": "4700"
       }
@@ -29,10 +29,55 @@
     {
       "type": "wokwi-resistor",
       "id": "pull_sda",
-      "top": -60,
-      "left": 260,
+      "top": -5,
+      "left": 345,
       "attrs": {
         "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "zoneA",
+      "top": -225,
+      "left": -160,
+      "attrs": {
+        "distance": "42"
+      }
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "zoneB",
+      "top": -225,
+      "left": 80,
+      "attrs": {
+        "distance": "156"
+      }
+    },
+    {
+      "type": "board-bmp180",
+      "id": "air",
+      "top": 110,
+      "left": 415,
+      "attrs": {
+        "temperature": "24"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "threshold",
+      "top": 120,
+      "left": -120,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "echoLink",
+      "top": -110,
+      "left": -76,
+      "attrs": {
+        "value": "0"
       }
     }
   ],
@@ -46,30 +91,6 @@
     [
       "$serialMonitor:RX",
       "nucleo:PA2",
-      "",
-      []
-    ],
-    [
-      "nucleo:PA5",
-      "trace:D0",
-      "",
-      []
-    ],
-    [
-      "nucleo:PA2",
-      "trace:D1",
-      "",
-      []
-    ],
-    [
-      "nucleo:PB8",
-      "trace:D2",
-      "",
-      []
-    ],
-    [
-      "nucleo:PB9",
-      "trace:D3",
       "",
       []
     ],
@@ -101,6 +122,156 @@
       "pull_sda:2",
       "nucleo:3V3",
       "red",
+      []
+    ],
+    [
+      "zoneA:VCC",
+      "nucleo:5V",
+      "red",
+      []
+    ],
+    [
+      "zoneA:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "zoneA:TRIG",
+      "nucleo:PA6",
+      "blue",
+      []
+    ],
+    [
+      "zoneA:ECHO",
+      "echoLink:1",
+      "purple",
+      []
+    ],
+    [
+      "zoneB:VCC",
+      "nucleo:5V",
+      "red",
+      []
+    ],
+    [
+      "zoneB:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "zoneB:TRIG",
+      "nucleo:PB0",
+      "blue",
+      []
+    ],
+    [
+      "zoneB:ECHO",
+      "nucleo:PB10",
+      "purple",
+      []
+    ],
+    [
+      "air:3.3V",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "air:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "air:SCL",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "air:SDA",
+      "nucleo:PB9",
+      "orange",
+      []
+    ],
+    [
+      "threshold:VCC",
+      "nucleo:3V3",
+      "red",
+      []
+    ],
+    [
+      "threshold:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "threshold:SIG",
+      "nucleo:PA0",
+      "gold",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "trace:D0",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "trace:D1",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "trace:D2",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA6",
+      "trace:D3",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PA7",
+      "trace:D4",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PB0",
+      "trace:D5",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PB10",
+      "trace:D6",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "trace:D7",
+      "gray",
+      []
+    ],
+    [
+      "echoLink:2",
+      "nucleo:PA7",
+      "purple",
+      []
+    ],
+    [
+      "echoLink:3",
+      "nucleo:GND.1",
+      "black",
       []
     ]
   ],

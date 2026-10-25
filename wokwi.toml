@@ -3,4 +3,4 @@ version = 1
 firmware = 'firmware/build/firmware.hex'
 elf = 'firmware/build/firmware.elf'
 
-rfc2217ServerPort = 4463
+rfc2217ServerPort = 4464
