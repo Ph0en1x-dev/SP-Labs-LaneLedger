@@ -23,6 +23,7 @@
 /* USER CODE BEGIN Includes */
 
 #include <stdio.h>
+#include "lane_board.h"
 
 /* USER CODE END Includes */
 
@@ -107,31 +108,14 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-  printf("LaneLedger lab1 NUCLEO-C031C6 SYSCLK=%lu UART=115200\r\n",
-         (unsigned long)HAL_RCC_GetSysClockFreq());
-  HAL_Delay(100);
-  HAL_StatusTypeDef probe = HAL_I2C_IsDeviceReady(&hi2c1, 0x77U << 1, 1, 10);
-  printf("i2c probe addr=0x77 hal=%u (no device wired)\r\n", (unsigned)probe);
-  uint32_t next = HAL_GetTick() + 1000U;
-  uint32_t count = 0;
-
+  lane_run(&hi2c1, &huart2);
   /* USER CODE END 2 */
 
-  /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
   {
     /* USER CODE END WHILE */
-
     /* USER CODE BEGIN 3 */
-    if ((int32_t)(HAL_GetTick() - next) >= 0)
-    {
-      const uint32_t now = HAL_GetTick();
-      HAL_GPIO_TogglePin(Led_GPIO_Port, Led_Pin);
-      printf("tick %lu ms=%lu led=%u\r\n", (unsigned long)++count,
-             (unsigned long)now, (unsigned)HAL_GPIO_ReadPin(Led_GPIO_Port, Led_Pin));
-      next += 1000U;
-    }
   }
   /* USER CODE END 3 */
 }
