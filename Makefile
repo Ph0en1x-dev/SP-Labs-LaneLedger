@@ -12,3 +12,23 @@ build: image
 
 clean:
 	$(MAKE) -C firmware clean
+
+HOST_CC ?= clang
+HOST_DIR = firmware/build/host
+HOST_SRC = tests/check.c firmware/Devices/lane_sensors.c firmware/App/zones.c
+HOST_INC = -Ifirmware/Devices -Ifirmware/App
+HOST_FLAGS = -std=c11 -O0 -g -Wall -Wextra -Werror
+
+.PHONY: test coverage check-layers
+check-layers:
+	python3 tests/check-layers.py
+test: check-layers
+	mkdir -p $(HOST_DIR)
+	$(HOST_CC) $(HOST_FLAGS) $(HOST_INC) $(HOST_SRC) -o $(HOST_DIR)/check
+	$(HOST_DIR)/check
+coverage: check-layers
+	mkdir -p $(HOST_DIR)
+	clang $(HOST_FLAGS) $(HOST_INC) -fprofile-instr-generate -fcoverage-mapping $(HOST_SRC) -o $(HOST_DIR)/coverage
+	LLVM_PROFILE_FILE=$(HOST_DIR)/tests.profraw $(HOST_DIR)/coverage
+	llvm-profdata merge -sparse $(HOST_DIR)/tests.profraw -o $(HOST_DIR)/tests.profdata
+	llvm-cov report $(HOST_DIR)/coverage -instr-profile=$(HOST_DIR)/tests.profdata firmware/Devices/lane_sensors.c firmware/App/zones.c
