@@ -14,6 +14,9 @@ clean:
 	$(MAKE) -C firmware clean
 
 HOST_CC ?= clang
+ifeq ($(shell uname -s),Darwin)
+LLVM_PREFIX ?= xcrun
+endif
 HOST_DIR = firmware/build/host
 HOST_SRC = tests/check.c firmware/Devices/lane_sensors.c firmware/App/zones.c
 HOST_INC = -Ifirmware/Devices -Ifirmware/App
@@ -30,5 +33,5 @@ coverage: check-layers
 	mkdir -p $(HOST_DIR)
 	clang $(HOST_FLAGS) $(HOST_INC) -fprofile-instr-generate -fcoverage-mapping $(HOST_SRC) -o $(HOST_DIR)/coverage
 	LLVM_PROFILE_FILE=$(HOST_DIR)/tests.profraw $(HOST_DIR)/coverage
-	llvm-profdata merge -sparse $(HOST_DIR)/tests.profraw -o $(HOST_DIR)/tests.profdata
-	llvm-cov report $(HOST_DIR)/coverage -instr-profile=$(HOST_DIR)/tests.profdata firmware/Devices/lane_sensors.c firmware/App/zones.c
+	$(LLVM_PREFIX) llvm-profdata merge -sparse $(HOST_DIR)/tests.profraw -o $(HOST_DIR)/tests.profdata
+	$(LLVM_PREFIX) llvm-cov report $(HOST_DIR)/coverage -instr-profile=$(HOST_DIR)/tests.profdata firmware/Devices/lane_sensors.c firmware/App/zones.c

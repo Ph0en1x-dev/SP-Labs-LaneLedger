@@ -18,24 +18,6 @@
       "attrs": {}
     },
     {
-      "type": "wokwi-resistor",
-      "id": "pull_scl",
-      "top": -45,
-      "left": 345,
-      "attrs": {
-        "value": "4700"
-      }
-    },
-    {
-      "type": "wokwi-resistor",
-      "id": "pull_sda",
-      "top": -5,
-      "left": 345,
-      "attrs": {
-        "value": "4700"
-      }
-    },
-    {
       "type": "wokwi-hc-sr04",
       "id": "zoneA",
       "top": -225,
@@ -76,9 +58,7 @@
       "id": "echoLink",
       "top": -110,
       "left": -76,
-      "attrs": {
-        "value": "0"
-      }
+      "attrs": {}
     }
   ],
   "connections": [
@@ -101,32 +81,8 @@
       []
     ],
     [
-      "nucleo:PB8",
-      "pull_scl:1",
-      "green",
-      []
-    ],
-    [
-      "pull_scl:2",
-      "nucleo:3V3",
-      "red",
-      []
-    ],
-    [
-      "nucleo:PB9",
-      "pull_sda:1",
-      "green",
-      []
-    ],
-    [
-      "pull_sda:2",
-      "nucleo:3V3",
-      "red",
-      []
-    ],
-    [
       "zoneA:VCC",
-      "nucleo:5V",
+      "nucleo:5V.1",
       "red",
       []
     ],
@@ -150,7 +106,7 @@
     ],
     [
       "zoneB:VCC",
-      "nucleo:5V",
+      "nucleo:5V.1",
       "red",
       []
     ],
@@ -162,7 +118,7 @@
     ],
     [
       "zoneB:TRIG",
-      "nucleo:PB0",
+      "nucleo:PB0.1",
       "blue",
       []
     ],
@@ -173,8 +129,8 @@
       []
     ],
     [
-      "air:3.3V",
-      "nucleo:3V3",
+      "air:VCC",
+      "nucleo:3V3.1",
       "red",
       []
     ],
@@ -198,7 +154,7 @@
     ],
     [
       "threshold:VCC",
-      "nucleo:3V3",
+      "nucleo:3V3.1",
       "red",
       []
     ],
@@ -245,7 +201,7 @@
       []
     ],
     [
-      "nucleo:PB0",
+      "nucleo:PB0.1",
       "trace:D5",
       "gray",
       []

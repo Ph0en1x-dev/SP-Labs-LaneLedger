@@ -27,9 +27,9 @@ void zones_sample(LaneZones *z, unsigned side, bool valid, uint16_t mm)
     if (s->count < 3U) ++s->count;
     if (s->count < 3U) return;
     s->filtered = median3(s->history[0], s->history[1], s->history[2]);
-    if (s->filtered <= z->active_mm) s->state = ZONE_PRESENT;
-    else if (s->state != ZONE_PRESENT || s->filtered >= z->active_mm + 80U)
-        s->state = ZONE_FREE;
+    if (s->filtered <= z->active_mm) s->latched = true;
+    else if (s->filtered >= z->active_mm + 80U) s->latched = false;
+    s->state = s->latched ? ZONE_PRESENT : ZONE_FREE;
 
     if (s->state == ZONE_PRESENT) z->locked = true;
     if (z->side[0].state == ZONE_FREE && z->side[1].state == ZONE_FREE) {

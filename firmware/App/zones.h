@@ -8,6 +8,7 @@ typedef struct {
     uint16_t filtered;
     uint8_t next, count;
     ZoneState state;
+    bool latched;
 } LaneZone;
 typedef struct {
     LaneZone side[2];

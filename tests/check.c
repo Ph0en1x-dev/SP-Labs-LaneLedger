@@ -75,9 +75,11 @@ static void states(void)
     assert(z.side[0].state==ZONE_PRESENT);
     zones_sample(&z,0,false,0);
     assert(z.locked && z.side[0].state==ZONE_UNKNOWN && z.side[0].count==0);
-    zones_sample(&z,0,true,900); zones_sample(&z,0,true,850);
+    zones_sample(&z,0,true,775); zones_sample(&z,0,true,780);
     assert(z.side[0].state==ZONE_UNKNOWN);
-    zones_sample(&z,0,true,830);
+    zones_sample(&z,0,true,800);
+    assert(z.side[0].state==ZONE_PRESENT && z.locked);
+    three(&z,0,830,850,900);
     assert(z.side[0].state==ZONE_FREE && !z.locked && z.active_mm==400);
     three(&z,1,400,400,400);
     assert(z.side[1].state==ZONE_PRESENT && z.locked);
