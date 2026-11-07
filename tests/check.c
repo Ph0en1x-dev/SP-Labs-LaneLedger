@@ -3,6 +3,7 @@
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
+#include "wokwi_vector.h"
 
 typedef struct { unsigned step; Io fault; uint8_t id; } Fake;
 static const uint8_t bosch[22]={0x01,0x98,0xff,0xb8,0xc7,0xd1,0x7f,0xe5,0x7f,0xf5,0x5a,0x71,
@@ -41,6 +42,16 @@ static void temp_test(void)
     assert(bmp_compensate(&(BmpCal){.ac5=65534,.ac6=1,.md=1},60000,&t)==IO_RANGE);
     assert(bmp_compensate(&(BmpCal){.ac5=32768,.ac6=1000,.md=1},900,&t)==IO_OK && t==-6);
 }
+static void captured_temperature(void)
+{
+    BmpCal c;
+    int16_t result;
+    uint16_t ut=(uint16_t)((unsigned)captured_ut[0]*256U+captured_ut[1]);
+    assert(ut==CAPTURED_UT);
+    assert(bmp_unpack(captured_cal,&c)==IO_OK);
+    assert(bmp_compensate(&c,ut,&result)==IO_OK && result==CAPTURED_DECI_C);
+}
+
 static void conversions(void)
 {
     uint16_t mv,mm,cold,hot;
@@ -92,6 +103,7 @@ static void states(void)
 int main(void)
 {
     temp_test(); puts("PASS BMP180 Bosch vector, bus order, NACK, timeout, ID and numeric errors");
+    captured_temperature(); puts("PASS VCD calibration/UT -> UART 24.0 C");
     conversions(); puts("PASS ADC endpoints and echo range with temperature correction");
     states(); puts("PASS median, hysteresis, hold, loss, warm-up and release");
     return 0;
