@@ -1,0 +1,22 @@
+start exact Wokwi command ok wokwi-vscode.start
+UART assertion sample,ms=628,A=ok/2471/427/present,B=ok/9169/1586/free,bmp=ok/240/29028,corr=1,adc=ok/2050/1652,requested=751,active=751,lock=1
+threshold=0 0
+UART assertion sample,ms=1128,A=ok/2466/426/present,B=ok/9205/1592/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1
+UART send n
+UART assertion sample,ms=1628,A=ok/2474/425/present,B=ok/9206/1581/free,bmp=nack/200/29028,corr=0,adc=ok/0/0,requested=300,active=751,lock=1
+UART assertion sample,ms=2628,A=ok/2481/429/present,B=ok/9203/1591/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1
+toggle ECHO A true
+UART assertion sample,ms=3128,A=timeout/0/0/unknown,B=ok/9153/1583/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1
+toggle ECHO A false
+UART assertion sample,ms=4128,A=ok/2474/428/present,B=ok/9170/1586/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1
+zoneA distance=128 cm 128
+UART assertion sample,ms=5128,A=ok/7533/1303/free,B=ok/9201/1591/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=300,lock=0
+threshold=1023 1023
+UART assertion sample,ms=5628,A=ok/7537/1303/free,B=ok/9162/1584/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=0
+zoneB distance=27 cm 27
+Traceback (most recent call last):
+  File "/Users/pliffdax/Projects/university/Study/People/Щолоков Ростислав Васильович/2026-Fall/SP/Lab01/Work/.laneledger-tools/./scenario.py", line 64, in <module>
+    lines_until(lambda x:'B=ok' in x and '/present,bmp=ok' in x and 'active=1200,lock=1' in x)
+  File "/Users/pliffdax/Projects/university/Study/People/Щолоков Ростислав Васильович/2026-Fall/SP/Lab01/Work/.laneledger-tools/./scenario.py", line 45, in lines_until
+    raise RuntimeError('UART assertion timeout')
+RuntimeError: UART assertion timeout

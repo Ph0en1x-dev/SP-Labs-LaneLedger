@@ -1,0 +1,47 @@
+docker build -t laneledger-stm32c0:local docker
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 331B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:24.04
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+#4 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 0.0s done
+#4 DONE 0.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends     make     gcc-arm-none-eabi     binutils-arm-none-eabi     libnewlib-arm-none-eabi     ca-certificates     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/3] WORKDIR /workspace
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers done
+#7 exporting manifest sha256:5d55519566f42c5327d27275540b040a9f9edcf287f3bfbd0d43257da1b001ff done
+#7 exporting config sha256:cd499726b99492d1070e7bd430d3a22de5ce2e608113bea2b7d193ef4fc77742 done
+#7 exporting attestation manifest sha256:1137ee3feb86b337a7cf1cff50faaa9ac7b80c43bed10499ff28665968e693c3 0.0s done
+#7 exporting manifest list sha256:d1472e90277792ddc8d0cbfab58399c453a75d01ad837d52cc637885cb587bc3 0.0s done
+#7 naming to docker.io/library/laneledger-stm32c0:local done
+#7 unpacking to docker.io/library/laneledger-stm32c0:local done
+#7 DONE 0.1s
+docker run --rm -v "/Users/pliffdax/Projects/university/Study/People/Щолоков Ростислав Васильович/2026-Fall/SP/Lab01/Work/LaneLedger:/workspace" -w /workspace \
+		--user "501:20" laneledger-stm32c0:local \
+		make -C firmware all
+make: Entering directory '/workspace/firmware'
+arm-none-eabi-gcc -c -mcpu=cortex-m0plus -mthumb   -DUSE_HAL_DRIVER -DSTM32C031xx -ICore/Inc -IPlatform -IDevices -IApp -IDrivers/STM32C0xx_HAL_Driver/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32C0xx/Include -IDrivers/CMSIS/Include -Og -Wall -Wextra -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF"build/lane_board.d" -Wa,-a,-ad,-alms=build/lane_board.lst Platform/lane_board.c -o build/lane_board.o
+arm-none-eabi-gcc -c -mcpu=cortex-m0plus -mthumb   -DUSE_HAL_DRIVER -DSTM32C031xx -ICore/Inc -IPlatform -IDevices -IApp -IDrivers/STM32C0xx_HAL_Driver/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32C0xx/Include -IDrivers/CMSIS/Include -Og -Wall -Wextra -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF"build/zones.d" -Wa,-a,-ad,-alms=build/zones.lst App/zones.c -o build/zones.o
+arm-none-eabi-gcc build/main.o build/lane_board.o build/lane_sensors.o build/zones.o build/stm32c0xx_hal_adc.o build/stm32c0xx_hal_adc_ex.o build/stm32c0xx_it.o build/stm32c0xx_hal_msp.o build/syscalls.o build/sysmem.o build/stm32c0xx_hal.o build/stm32c0xx_hal_cortex.o build/stm32c0xx_hal_rcc.o build/stm32c0xx_hal_rcc_ex.o build/stm32c0xx_hal_flash.o build/stm32c0xx_hal_flash_ex.o build/stm32c0xx_hal_gpio.o build/stm32c0xx_hal_dma.o build/stm32c0xx_hal_dma_ex.o build/stm32c0xx_hal_pwr.o build/stm32c0xx_hal_pwr_ex.o build/stm32c0xx_hal_exti.o build/stm32c0xx_hal_uart.o build/stm32c0xx_hal_uart_ex.o build/system_stm32c0xx.o build/startup_stm32c031xx.o -mcpu=cortex-m0plus -mthumb   -specs=nano.specs -TSTM32C031C6Tx_FLASH.ld  -lc -lm -lnosys  -Wl,-Map=build/firmware.map,--cref -Wl,--gc-sections -o build/firmware.elf
+arm-none-eabi-size build/firmware.elf
+   text	   data	    bss	    dec	    hex	filename
+  19372	    112	   2144	  21628	   547c	build/firmware.elf
+arm-none-eabi-objcopy -O ihex build/firmware.elf build/firmware.hex
+arm-none-eabi-objcopy -O binary -S build/firmware.elf build/firmware.bin	
+make: Leaving directory '/workspace/firmware'

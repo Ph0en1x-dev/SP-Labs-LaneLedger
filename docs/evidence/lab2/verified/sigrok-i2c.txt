@@ -1,0 +1,14 @@
+i2c-1: Start
+i2c-1: Write
+i2c-1: Address write: 77
+i2c-1: ACK
+i2c-1: Data write: D0
+i2c-1: ACK
+i2c-1: Start repeat
+i2c-1: Read
+i2c-1: Address read: 77
+i2c-1: ACK
+i2c-1: Data read: D5
+i2c-1: NACK
+i2c-1: Stop
+i2c-1: Start

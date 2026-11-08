@@ -1,0 +1,20 @@
+{"host_time": "2026-11-09T14:57:03.786307+02:00", "step": "start exact Wokwi command", "result": "ok wokwi-vscode.start"}
+{"host_time": "2026-11-09T14:57:05.651521+02:00", "step": "UART assertion", "result": "sample,ms=628,A=ok/2471/427/present,B=ok/9169/1586/free,bmp=ok/240/29028,corr=1,adc=ok/2050/1652,requested=751,active=751,lock=1"}
+{"host_time": "2026-11-09T14:57:05.782953+02:00", "step": "threshold=0", "result": "0"}
+{"host_time": "2026-11-09T14:57:06.150973+02:00", "step": "UART assertion", "result": "sample,ms=1128,A=ok/2466/426/present,B=ok/9205/1592/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1"}
+{"host_time": "2026-11-09T14:57:06.151377+02:00", "step": "UART send", "result": "n"}
+{"host_time": "2026-11-09T14:57:06.651978+02:00", "step": "UART assertion", "result": "sample,ms=1628,A=ok/2474/425/present,B=ok/9206/1581/free,bmp=nack/200/29028,corr=0,adc=ok/0/0,requested=300,active=751,lock=1"}
+{"host_time": "2026-11-09T14:57:07.650878+02:00", "step": "UART assertion", "result": "sample,ms=2628,A=ok/2481/429/present,B=ok/9203/1591/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1"}
+{"host_time": "2026-11-09T14:57:07.778206+02:00", "step": "toggle ECHO A", "result": "true"}
+{"host_time": "2026-11-09T14:57:08.150911+02:00", "step": "UART assertion", "result": "sample,ms=3128,A=timeout/0/0/unknown,B=ok/9153/1583/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1"}
+{"host_time": "2026-11-09T14:57:08.276281+02:00", "step": "toggle ECHO A", "result": "false"}
+{"host_time": "2026-11-09T14:57:09.149779+02:00", "step": "UART assertion", "result": "sample,ms=4128,A=ok/2474/428/present,B=ok/9170/1586/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=751,lock=1"}
+{"host_time": "2026-11-09T14:57:09.665726+02:00", "step": "zoneA distance=128 cm", "result": "128"}
+{"host_time": "2026-11-09T14:57:10.818366+02:00", "step": "UART assertion", "result": "sample,ms=5128,A=ok/7533/1303/free,B=ok/9201/1591/free,bmp=ok/240/29028,corr=1,adc=ok/0/0,requested=300,active=300,lock=0"}
+{"host_time": "2026-11-09T14:57:10.988128+02:00", "step": "threshold=1023", "result": "1023"}
+{"host_time": "2026-11-09T14:57:11.317916+02:00", "step": "UART assertion", "result": "sample,ms=5628,A=ok/7537/1303/free,B=ok/9162/1584/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=0"}
+{"host_time": "2026-11-09T14:57:11.826654+02:00", "step": "zoneB distance=27 cm", "result": "27"}
+{"host_time": "2026-11-09T14:58:09.155047+02:00", "step": "zoneA distance", "result": "128"}
+{"host_time": "2026-11-09T14:58:09.813675+02:00", "step": "UART assertion", "result": "sample,ms=64128,A=ok/7542/1304/free,B=ok/9159/1584/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=0"}
+{"host_time": "2026-11-09T14:58:10.302776+02:00", "step": "zoneB distance", "result": "27"}
+{"host_time": "2026-11-09T14:58:10.813219+02:00", "step": "UART assertion", "result": "sample,ms=65128,A=ok/7534/1303/free,B=ok/1604/277/present,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=1"}

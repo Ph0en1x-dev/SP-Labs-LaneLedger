@@ -1,0 +1,5 @@
+sample,ms=63128,A=ok/1599/277/present,B=ok/9200/1591/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=1
+sample,ms=63628,A=ok/7541/1304/present,B=ok/9196/1590/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=1
+sample,ms=64128,A=ok/7542/1304/free,B=ok/9159/1584/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=0
+sample,ms=64628,A=ok/7541/1304/free,B=ok/9196/1590/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=0
+sample,ms=65128,A=ok/7534/1303/free,B=ok/1604/277/present,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=1

@@ -1,12 +1,15 @@
 # LaneLedger
 
-Щолоков Ростислав Васильович, ІО-34. Макет для реєстрації напрямку та часу проходження двох зон.
+Щолоков Ростислав Васильович, ІО-34. Макет реєстратора проходження двох зон. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi, Nucleo-C031C6.
 
-ЛР1: bring-up Nucleo-C031C6, HAL, USART2 115200 8N1, PA5 та пробний запит I²C без підключеного BMP180. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi.
+На етапі ЛР2 одна прошивка читає обидва HC-SR04, BMP180 та потенціометр; обчислює зайнятість і фіксує поріг. Напрямок завершеного проходу і постійний журнал поза межами ЛР2.
 
 ```sh
 make build
-./tools/reproduce-lab1.sh
+make test
+make coverage
 ```
 
-У VS Code відкрийте цей каталог і виконайте **Wokwi: Start Simulator**. Побачите повідомлення запуску та `tick` щосекунди. Див. [вимоги](docs/PRD.md), [компоненти](docs/hardware-components.md), [план](docs/lab-plan.md) і [походження коду](docs/starter-template.md).
+Відкрийте цей каталог у VS Code й запустіть **Wokwi: Start Simulator**. Перемикач біля A вимикає її ECHO, а команда `n` у UART відтворює NACK. Порт RFC2217: 4464. **Stop** зберігає новий `wokwi.vcd`; виміряна траса зберігається окремо.
+
+[PRD](docs/PRD.md) · [Піни](docs/pinout.md) · [Архітектура](docs/architecture.md) · [Аналіз сигналів](docs/captures/analysis-lab2.md) · [PDF](docs/reports/).

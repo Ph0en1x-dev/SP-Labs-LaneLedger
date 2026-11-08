@@ -1,0 +1,4 @@
+zoneA distance 128
+UART assertion sample,ms=64128,A=ok/7542/1304/free,B=ok/9159/1584/free,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=0
+zoneB distance 27
+UART assertion sample,ms=65128,A=ok/7534/1303/free,B=ok/1604/277/present,bmp=ok/240/29028,corr=1,adc=ok/4095/3300,requested=1200,active=1200,lock=1
