@@ -29,6 +29,8 @@ test: check-layers
 	mkdir -p $(HOST_DIR)
 	$(HOST_CC) $(HOST_FLAGS) $(HOST_INC) $(HOST_SRC) -o $(HOST_DIR)/check
 	$(HOST_DIR)/check
+	$(HOST_CC) $(HOST_FLAGS) $(HOST_INC) tests/passage_journal.c firmware/App/passage.c firmware/App/journal.c -o $(HOST_DIR)/passage_journal
+	$(HOST_DIR)/passage_journal
 coverage: check-layers
 	mkdir -p $(HOST_DIR)
 	clang $(HOST_FLAGS) $(HOST_INC) -fprofile-instr-generate -fcoverage-mapping $(HOST_SRC) -o $(HOST_DIR)/coverage

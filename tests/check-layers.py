@@ -4,7 +4,7 @@ import re
 
 root = pathlib.Path("firmware")
 allow = {
-    "App": {"zones.h", "stdbool.h", "stdint.h"},
+    "App": {"zones.h", "passage.h", "journal.h", "stdbool.h", "stdint.h", "stddef.h"},
     "Devices": {"lane_sensors.h", "stdbool.h", "stddef.h", "stdint.h"},
     "Platform": {"lane_board.h", "lane_sensors.h", "zones.h", "main.h", "stdio.h"},
 }
