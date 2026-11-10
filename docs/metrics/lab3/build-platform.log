@@ -1,0 +1,49 @@
+docker build -t laneledger-stm32c0:local docker
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 331B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:24.04
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+#4 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 done
+#4 DONE 0.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends     make     gcc-arm-none-eabi     binutils-arm-none-eabi     libnewlib-arm-none-eabi     ca-certificates     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/3] WORKDIR /workspace
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:5d55519566f42c5327d27275540b040a9f9edcf287f3bfbd0d43257da1b001ff done
+#7 exporting config sha256:cd499726b99492d1070e7bd430d3a22de5ce2e608113bea2b7d193ef4fc77742 done
+#7 exporting attestation manifest sha256:90a8872b218c830312fff4fd6c164658bc9ec7583379e4459f5c83bd30c507fe 0.0s done
+#7 exporting manifest list sha256:fb89ae4bdc0ce35548e7815eeaa1ccbfa8baae622a25294be59a2fd79322b559 done
+#7 naming to docker.io/library/laneledger-stm32c0:local done
+#7 unpacking to docker.io/library/laneledger-stm32c0:local done
+#7 DONE 0.0s
+docker run --rm -v "/Users/pliffdax/Projects/university/Study/People/Щолоков Ростислав Васильович/2026-Fall/SP/Lab01/Work/LaneLedger:/workspace" -w /workspace \
+		--user "501:20" laneledger-stm32c0:local \
+		make -C firmware all
+make: Entering directory '/workspace/firmware'
+arm-none-eabi-gcc -c -fstack-usage -Wstack-usage=768 -mcpu=cortex-m0plus -mthumb   -DUSE_HAL_DRIVER -DSTM32C031xx -ICore/Inc -IPlatform -IDevices -IApp -IDrivers/STM32C0xx_HAL_Driver/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32C0xx/Include -IDrivers/CMSIS/Include -Os -Wall -Wextra -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF"build/lane_board.d" -Wa,-a,-ad,-alms=build/lane_board.lst Platform/lane_board.c -o build/lane_board.o
+arm-none-eabi-gcc -c -fstack-usage -Wstack-usage=768 -mcpu=cortex-m0plus -mthumb   -DUSE_HAL_DRIVER -DSTM32C031xx -ICore/Inc -IPlatform -IDevices -IApp -IDrivers/STM32C0xx_HAL_Driver/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32C0xx/Include -IDrivers/CMSIS/Include -Os -Wall  -fdata-sections -ffunction-sections -g -gdwarf-2 -MMD -MP -MF"build/lane_perf.d" -Wa,-a,-ad,-alms=build/lane_perf.lst Platform/lane_perf.c -o build/lane_perf.o
+arm-none-eabi-gcc build/main.o build/lane_board.o build/lane_sensors.o build/zones.o build/passage.o build/journal.o build/lane_perf.o build/lane_flash.o build/stm32c0xx_hal_adc.o build/stm32c0xx_hal_adc_ex.o build/stm32c0xx_it.o build/stm32c0xx_hal_msp.o build/syscalls.o build/sysmem.o build/stm32c0xx_hal.o build/stm32c0xx_hal_cortex.o build/stm32c0xx_hal_rcc.o build/stm32c0xx_hal_rcc_ex.o build/stm32c0xx_hal_flash.o build/stm32c0xx_hal_flash_ex.o build/stm32c0xx_hal_gpio.o build/stm32c0xx_hal_dma.o build/stm32c0xx_hal_dma_ex.o build/stm32c0xx_hal_pwr.o build/stm32c0xx_hal_pwr_ex.o build/stm32c0xx_hal_exti.o build/stm32c0xx_hal_uart.o build/stm32c0xx_hal_uart_ex.o build/system_stm32c0xx.o build/startup_stm32c031xx.o -mcpu=cortex-m0plus -mthumb   -specs=nano.specs -TSTM32C031C6Tx_FLASH.ld  -lc -lm -lnosys  -Wl,-Map=build/firmware.map,--cref -Wl,--gc-sections,--print-memory-usage -o build/firmware.elf
+Memory region         Used Size  Region Size  %age Used
+             RAM:        6488 B        12 KB     52.80%
+           FLASH:       24256 B        28 KB     84.60%
+arm-none-eabi-size build/firmware.elf
+   text	   data	    bss	    dec	    hex	filename
+  24136	    120	   6376	  30632	   77a8	build/firmware.elf
+arm-none-eabi-objcopy -O ihex build/firmware.elf build/firmware.hex
+arm-none-eabi-objcopy -O binary -S build/firmware.elf build/firmware.bin	
+make: Leaving directory '/workspace/firmware'

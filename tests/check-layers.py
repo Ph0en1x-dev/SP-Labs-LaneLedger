@@ -6,7 +6,7 @@ root = pathlib.Path("firmware")
 allow = {
     "App": {"zones.h", "passage.h", "journal.h", "stdbool.h", "stdint.h", "stddef.h"},
     "Devices": {"lane_sensors.h", "stdbool.h", "stddef.h", "stdint.h"},
-    "Platform": {"lane_board.h", "lane_sensors.h", "zones.h", "main.h", "stdio.h"},
+    "Platform": {"lane_board.h", "lane_sensors.h", "zones.h", "main.h", "stdio.h", "string.h", "passage.h", "journal.h", "lane_flash.h", "lane_perf.h", "malloc.h", "stdint.h"},
 }
 for layer, includes in allow.items():
     for source in sorted((root / layer).iterdir()):

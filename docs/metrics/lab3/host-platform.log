@@ -1,0 +1,13 @@
+python3 tests/check-layers.py
+Layer dependencies: PASS
+mkdir -p firmware/build/host
+clang -std=c11 -O0 -g -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/App tests/check.c firmware/Devices/lane_sensors.c firmware/App/zones.c -o firmware/build/host/check
+firmware/build/host/check
+PASS BMP180 Bosch vector, bus order, NACK, timeout, ID and numeric errors
+PASS VCD calibration/UT -> UART 24.0 C
+PASS ADC endpoints and echo range with temperature correction
+PASS median, hysteresis, hold, loss, warm-up and release
+clang -std=c11 -O0 -g -Wall -Wextra -Werror -Ifirmware/Devices -Ifirmware/App tests/passage_journal.c firmware/App/passage.c firmware/App/journal.c -o firmware/build/host/passage_journal
+firmware/build/host/passage_journal
+PASS route: 30 AB + 30 BA, exact order, ambiguous, return/mirror, skip, echo, 3000ms and uint32 rollover, boot resync
+PASS journal: CRC32 known vector; 30 persisted IDs; all 33 byte cut boundaries; 256 single-bit corruptions; duplicate rejection; 128 slots/full without overwrite

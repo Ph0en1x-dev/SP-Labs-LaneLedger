@@ -2,6 +2,12 @@
 #include "lane_sensors.h"
 #include "zones.h"
 #include <stdio.h>
+#include <string.h>
+#include <malloc.h>
+#include "passage.h"
+#include "journal.h"
+#include "lane_flash.h"
+#include "lane_perf.h"
 
 typedef struct { GPIO_TypeDef *port; uint16_t pin; } Pin;
 static const Pin trigger[2] = {{GPIOA, GPIO_PIN_6}, {GPIOB, GPIO_PIN_0}};
@@ -22,17 +28,7 @@ static void pin_mode(Pin pin, uint32_t mode, uint32_t pull)
 static void put(Pin pin, GPIO_PinState state) { HAL_GPIO_WritePin(pin.port, pin.pin, state); }
 static GPIO_PinState get(Pin pin) { return HAL_GPIO_ReadPin(pin.port, pin.pin); }
 /* SysTick runs at HCLK with a 1 ms reload. Read across a possible IRQ. */
-static uint32_t micros(void)
-{
-    uint32_t before, after, ticks;
-    do {
-        before = HAL_GetTick();
-        ticks = SysTick->VAL;
-        after = HAL_GetTick();
-    } while (before != after);
-    const uint32_t clocks_per_us = (SysTick->LOAD + 1U) / 1000U;
-    return before * 1000U + (SysTick->LOAD - ticks) / clocks_per_us;
-}
+static uint32_t micros(void) { return lane_now_us(); }
 static uint32_t elapsed(uint32_t since) { return micros() - since; }
 
 static bool board_init(void)
@@ -207,93 +203,259 @@ static Io write_reg(void *ctx, uint8_t addr, uint8_t reg, uint8_t value)
 
 static bool due(uint32_t now, uint32_t next) { return (int32_t)(now - next) >= 0; }
 
+enum { M_ADC, M_PING, M_TEMP, M_ROUTE, M_STORE, M_CMD, M_LOG, M_LOOP, M_RX, M_COUNT };
+static LaneStat metric[M_COUNT];
+static LanePeriod releases[3];
+static const char *const metric_name[M_COUNT]={"adc","ping","bmp","route","store","command","log","loop","reply"};
+static volatile uint8_t rx[256];
+static volatile uint32_t rx_time[256];
+static volatile uint16_t rx_write,rx_read;
+static volatile uint32_t rx_dropped,rx_ore;
+static uint64_t busy_us;
+static uint32_t measurement_start;
+static Bmp bmp;
+static LaneZones zones;
+static PassageTracker tracker;
+static Journal journal;
+static Passage recent[64];
+static unsigned recent_count,recent_next,store_errors,results;
+static uint32_t first_valid[4];
+static Io adc_result=IO_FAULT,temp_result=IO_FAULT,ech[2]={IO_FAULT,IO_FAULT};
+static uint16_t raw,mv,suggest=750,us[2],mm[2];
+static int16_t temp=200;
+
+void USART2_IRQHandler(void)
+{
+    const uint32_t flags=USART2->ISR;
+    if (flags & USART_ISR_ORE) { ++rx_ore; USART2->ICR=USART_ICR_ORECF; }
+    if (flags & USART_ISR_RXNE_RXFNE) {
+        uint8_t ch=(uint8_t)USART2->RDR;
+        uint16_t next=(rx_write+1U)&255U;
+        if (next==rx_read) ++rx_dropped;
+        else {
+            rx[rx_write]=ch;
+            if (ch=='\n') rx_time[rx_write]=micros();
+            __DMB(); rx_write=next;
+        }
+    }
+    USART2->ICR=USART_ICR_FECF | USART_ICR_NECF | USART_ICR_PECF;
+}
+static void measured(unsigned which,uint32_t started)
+{
+    uint32_t dt=elapsed(started);
+    lane_stat_add(&metric[which],dt);
+    if (which!=M_LOOP && which!=M_RX) busy_us+=dt;
+}
+static void result_line(const char *prefix,const Passage *p)
+{
+    printf("%s id=%lu dir=%u a_ms=%lu b_ms=%lu transit_ms=%lu valid=%u kind=%s\r\n",
+           prefix,(unsigned long)p->id,p->direction,(unsigned long)p->a_ms,
+           (unsigned long)p->b_ms,(unsigned long)p->transit_ms,p->valid,passage_kind(p->kind));
+}
+static void record_result(Passage *p)
+{
+    uint32_t t=micros();
+    HAL_GPIO_WritePin(GPIOA,GPIO_PIN_8,GPIO_PIN_SET);
+    bool saved=journal_append(&journal,p);
+    HAL_GPIO_WritePin(GPIOA,GPIO_PIN_8,GPIO_PIN_RESET);
+    measured(M_STORE,t);
+    if (!saved) { ++store_errors; p->id=0; }
+    recent[recent_next]=*p;
+    recent_next=(recent_next+1U)%64U;
+    if (recent_count<64U) ++recent_count;
+    ++results;
+    t=micros();
+    printf("RESULT t_us=%lu stored=%u ",(unsigned long)micros(),saved);
+    result_line("pass",p);
+    measured(M_LOG,t);
+}
+static void route_poll(uint32_t now)
+{
+    Passage p;
+    bool known=zones.side[0].state!=ZONE_UNKNOWN && zones.side[1].state!=ZONE_UNKNOWN;
+    uint8_t mask=(zones.side[0].state==ZONE_PRESENT ? 1U:0U) |
+                 (zones.side[1].state==ZONE_PRESENT ? 2U:0U);
+    uint32_t t=micros();
+    bool ready=passage_observe(&tracker,now,known,mask,&p);
+    measured(M_ROUTE,t);
+    if (ready) record_result(&p);
+}
+static void stats(void)
+{
+    for (unsigned i=0;i<M_COUNT;++i) {
+        LaneStat *s=&metric[i];
+        printf("STAT name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu\r\n",metric_name[i],
+            (unsigned long)s->n,(unsigned long)(s->n?s->min:0),
+            (unsigned long)(s->n?s->sum/s->n:0),(unsigned long)s->max);
+    }
+    for (unsigned i=0;i<3;++i) {
+        LanePeriod *s=&releases[i];
+        printf("PERIOD name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu late_us=%lu missed=%lu\r\n",
+            metric_name[i],(unsigned long)s->interval.n,
+            (unsigned long)s->interval.min,
+            (unsigned long)(s->interval.n ? s->interval.sum/s->interval.n:0),
+            (unsigned long)s->interval.max,(unsigned long)s->late_max,(unsigned long)s->missed);
+    }
+    struct mallinfo heap=mallinfo();
+    uint32_t window=micros()-measurement_start;
+    printf("MEM t_ms=%lu stack=%lu stack_reserved=2048 heap_arena=%u heap_used=%u load_permille=%lu rx_drop=%lu ore=%lu\r\n",
+        (unsigned long)HAL_GetTick(),(unsigned long)lane_stack_used(),(unsigned)heap.arena,
+        (unsigned)heap.uordblks,(unsigned long)(window?busy_us*1000U/window:0),
+        (unsigned long)rx_dropped,(unsigned long)rx_ore);
+}
+static void status(void)
+{
+    printf("STATUS t_ms=%lu A=%s B=%s bmp=%s id=%02x temp_dc=%d fallback=%u adc=%s raw=%u requested=%u active=%u lock=%u ab=%lu ba=%lu results=%u records=%u damaged=%u store_errors=%u\r\n",
+        (unsigned long)HAL_GetTick(),zone_name(zones.side[0].state),zone_name(zones.side[1].state),
+        io_name(temp_result),bmp.id,temp_result==IO_OK?temp:200,temp_result!=IO_OK,
+        io_name(adc_result),raw,suggest,zones.active_mm,zones.locked,
+        (unsigned long)tracker.ab_count,(unsigned long)tracker.ba_count,results,
+        journal.count,journal.damaged,store_errors);
+}
+static void command(const char *line,uint32_t received)
+{
+    uint32_t start=micros();
+    HAL_GPIO_WritePin(GPIOA,GPIO_PIN_9,GPIO_PIN_SET);
+    lane_stat_add(&metric[M_RX],start-received);
+    printf("ACK t_us=%lu rx_us=%lu latency_us=%lu cmd=%s\r\n",
+        (unsigned long)start,(unsigned long)received,(unsigned long)(start-received),line);
+    if (!strcmp(line,"zones")) {
+        printf("ZONES A=%s/%u B=%s/%u echo_A_us=%u echo_B_us=%u\r\n",
+            zone_name(zones.side[0].state),zones.side[0].filtered,
+            zone_name(zones.side[1].state),zones.side[1].filtered,us[0],us[1]);
+    } else if (!strcmp(line,"threshold")) {
+        printf("THRESHOLD requested_mm=%u active_mm=%u locked=%u\r\n",suggest,zones.active_mm,zones.locked);
+    } else if (!strcmp(line,"reset-session")) {
+        tracker.ab_count=tracker.ba_count=0;
+        puts("SESSION reset=1 journal_unchanged=1\r");
+    } else if (!strcmp(line,"status")) status();
+    else if (!strcmp(line,"stats")) stats();
+    else if (!strcmp(line,"export")) {
+        HAL_GPIO_WritePin(GPIOA,GPIO_PIN_10,GPIO_PIN_SET);
+        unsigned exported=0;
+        for (unsigned i=0;i<JOURNAL_SLOTS;++i) {
+            Passage p;
+            if (journal_get(&journal,i,&p)) { result_line("RECORD",&p); ++exported; }
+        }
+        printf("EXPORT persistent=%u volatile_recent=%u\r\n",exported,recent_count);
+        for (unsigned i=0;i<recent_count;++i) {
+            unsigned slot=(recent_next+64U-recent_count+i)%64U;
+            result_line("RECENT",&recent[slot]);
+        }
+        HAL_GPIO_WritePin(GPIOA,GPIO_PIN_10,GPIO_PIN_RESET);
+    } else if (!strcmp(line,"erase-journal")) {
+        bool empty=zones.side[0].state==ZONE_FREE && zones.side[1].state==ZONE_FREE;
+        bool ok=empty && lane_flash_erase();
+        if (ok) (void)journal_open(&journal,lane_flash_io());
+        printf("ERASE empty=%u ok=%u\r\n",empty,ok);
+    } else puts("ERROR command\r");
+    HAL_GPIO_WritePin(GPIOA,GPIO_PIN_9,GPIO_PIN_RESET);
+}
+static void uart_poll(void)
+{
+    static char line[48]; static unsigned length;
+    static bool discard;
+    static uint32_t dropped;
+    if (dropped!=rx_dropped) { dropped=rx_dropped; length=0; discard=true; }
+    unsigned budget=64;
+    while (budget-- && rx_read!=rx_write) {
+        uint16_t pos=rx_read; uint8_t ch=rx[pos]; uint32_t stamp=rx_time[pos];
+        __DMB(); rx_read=(pos+1U)&255U;
+        if (ch=='\r') continue;
+        if (ch=='\n') {
+            if (!discard && length) { line[length]=0; command(line,stamp); }
+            length=0;discard=false;
+            return;
+        }
+        if (ch<32 || ch>126 || length+1U>=sizeof line) discard=true;
+        if (!discard) line[length++]=(char)ch;
+    }
+}
+
 void lane_run(UART_HandleTypeDef *uart)
 {
-    Bmp bmp={.bus={NULL,read_reg,write_reg}};
-    LaneZones zones={0};
-    Io adc_result=IO_FAULT, temp_result=IO_FAULT, ech[2]={IO_FAULT,IO_FAULT};
-    uint16_t raw=0,mv=0,suggest=750,us[2]={0},mm[2]={0};
-    int16_t temp=200;
-    bool cal_ready=false, temp_pending=false, self=false;
-    printf("laneledger lab2 sysclk=%lu\r\n",(unsigned long)HAL_RCC_GetSysClockFreq());
+    bmp=(Bmp){.bus={NULL,read_reg,write_reg}};
+    bool cal_ready=false,temp_pending=false;
     const bool adc_ready=board_init();
+    pin_mode((Pin){GPIOA,GPIO_PIN_4|GPIO_PIN_8|GPIO_PIN_9|GPIO_PIN_10},GPIO_MODE_OUTPUT_PP,GPIO_NOPULL);
+    HAL_GPIO_WritePin(GPIOA,GPIO_PIN_4|GPIO_PIN_8|GPIO_PIN_9|GPIO_PIN_10,GPIO_PIN_RESET);
+    (void)journal_open(&journal,lane_flash_io());
+    HAL_NVIC_SetPriority(USART2_IRQn,1,0); HAL_NVIC_EnableIRQ(USART2_IRQn);
+    __HAL_UART_ENABLE_IT(uart,UART_IT_RXNE); __HAL_UART_ENABLE_IT(uart,UART_IT_ERR);
     zones_offer_threshold(&zones,suggest);
+    printf("BOOT product=LaneLedger lab=3 build=b0f70a6-lr3 mcu=C031C6 sysclk=%lu timer=SysTick-us records=%u damaged=%u\r\n",
+        (unsigned long)HAL_RCC_GetSysClockFreq(),journal.count,journal.damaged);
+    measurement_start=micros();
     uint32_t next=HAL_GetTick()+120U;
-    uint32_t next_adc=next,next_ping=next+12U,next_temp=next+6U,temp_read_at=0;
-    uint32_t next_log=next+500U;
-    unsigned side=0, ping_count=0;
+    uint32_t next_adc=next,next_ping=next+12U,next_temp=next+6U,temp_read_at=0,next_log=next+5000U;
+    unsigned side=0;
     for (;;) {
-        uint32_t now=HAL_GetTick();
+        uint32_t loop=micros(),now=HAL_GetTick();
         if (due(now,next_adc)) {
+            uint32_t t=micros(); lane_release(&releases[0],t,40000);
             next_adc=now+adc_period_ms;
-            adc_result=adc_ready ? read_adc(&raw) : IO_FAULT;
-            if (adc_result == IO_OK) adc_result=adc_threshold(raw,&mv,&suggest);
-            if (adc_result == IO_OK) zones_offer_threshold(&zones,suggest);
+            adc_result=adc_ready?read_adc(&raw):IO_FAULT;
+            if (adc_result==IO_OK) adc_result=adc_threshold(raw,&mv,&suggest);
+            if (adc_result==IO_OK) {
+                zones_offer_threshold(&zones,suggest);
+                if (!first_valid[3]) { first_valid[3]=micros(); printf("FIRST sensor=adc t_us=%lu\r\n",(unsigned long)first_valid[3]); }
+            }
+            measured(M_ADC,t);
         }
         if (temp_pending && due(now,temp_read_at)) {
+            uint32_t t=micros();
             temp_result=bmp_read_temp(&bmp,&temp);
-            if (temp_result != IO_OK) cal_ready=false;
-            temp_pending=false;
+            if (temp_result!=IO_OK) cal_ready=false;
+            else if (!first_valid[2]) { first_valid[2]=micros(); printf("FIRST sensor=bmp t_us=%lu\r\n",(unsigned long)first_valid[2]); }
+            temp_pending=false; measured(M_TEMP,t);
         }
         if (due(now,next_temp)) {
-            next_temp+=temp_period_ms;
+            uint32_t t=micros(); lane_release(&releases[2],t,1000000);
+            next_temp=now+temp_period_ms;
             if (!cal_ready) {
-                Io open_rc=bmp_open(&bmp);
-                cal_ready=open_rc==IO_OK;
-                if (!cal_ready) temp_result=open_rc;
+                temp_result=bmp_open(&bmp); cal_ready=temp_result==IO_OK;
             }
             if (cal_ready) {
                 Io rc=bmp_start(&bmp);
-                if (rc == IO_OK) {
-                    temp_pending=true;
-                    temp_read_at=HAL_GetTick()+6U;
-                } else {
-                    temp_result=rc;
-                    cal_ready=false;
-                }
+                if (rc==IO_OK) { temp_pending=true;temp_read_at=HAL_GetTick()+6U; }
+                else { temp_result=rc;cal_ready=false; }
             }
+            printf("BMP t_ms=%lu rc=%s id=%02x fallback=%u\r\n",(unsigned long)HAL_GetTick(),io_name(temp_result),bmp.id,temp_result!=IO_OK);
+            measured(M_TEMP,t);
         }
         now=HAL_GetTick();
         if (due(now,next_ping)) {
+            uint32_t t=micros(); lane_release(&releases[1],t,70000);
             next_ping=now+ping_period_ms;
             us[side]=mm[side]=0;
             ech[side]=ping(side,&us[side]);
-            if (ech[side] == IO_OK)
-                ech[side]=echo_distance(us[side],temp_result==IO_OK ? temp : 200,&mm[side]);
-            zones_sample(&zones,side,ech[side]==IO_OK,mm[side]);
-            side^=1U;
-            ++ping_count;
-        }
-        if (!self && ping_count>=2U && !temp_pending) {
-            self=true;
-            printf("self,A=%s,B=%s,bmp=%s,id=%02x,adc=%s\r\n",
-                   io_name(ech[0]),io_name(ech[1]),io_name(temp_result),
-                   (unsigned)bmp.id,io_name(adc_result));
-        }
-        if (due(now,next_log)) {
-            next_log+=500U;
-            printf("sample,ms=%lu,A=%s/%u/%u/%s,B=%s/%u/%u/%s,bmp=%s/%d/%u,corr=%u,adc=%s/%u/%u,requested=%u,active=%u,lock=%u\r\n",
-                   (unsigned long)now,io_name(ech[0]),us[0],mm[0],zone_name(zones.side[0].state),
-                   io_name(ech[1]),us[1],mm[1],zone_name(zones.side[1].state),
-                   io_name(temp_result),temp_result==IO_OK ? (int)temp : 200,(unsigned)bmp.ut,
-                   (unsigned)(temp_result==IO_OK),io_name(adc_result),raw,mv,
-                   suggest,zones.active_mm,(unsigned)zones.locked);
-            HAL_GPIO_TogglePin(Led_GPIO_Port,Led_Pin);
-        }
-        if (__HAL_UART_GET_FLAG(uart, UART_FLAG_RXNE)) {
-            uint8_t ch=(uint8_t)uart->Instance->RDR;
-            if (ch=='n') {
-                uint8_t dummy;
-                Io fault=read_reg(NULL,0x76,0xd0,&dummy,1);
-                printf("inject,addr=76,rc=%s\r\n",io_name(fault));
-                if (fault!=IO_OK) {
-                    temp_result=fault;
-                    cal_ready=false;
-                    temp_pending=false;
-                    next_temp=HAL_GetTick()+1000U;
-                }
+            if (ech[side]==IO_OK) ech[side]=echo_distance(us[side],temp_result==IO_OK?temp:200,&mm[side]);
+            if (ech[side]==IO_OK && !first_valid[side]) {
+                first_valid[side]=micros();printf("FIRST sensor=%c t_us=%lu\r\n",side?'B':'A',(unsigned long)first_valid[side]);
             }
+            ZoneState old=zones.side[side].state;
+            zones_sample(&zones,side,ech[side]==IO_OK,mm[side]);
+            if (old!=zones.side[side].state) {
+                HAL_GPIO_TogglePin(GPIOA,GPIO_PIN_4);
+                printf("ZONE t_us=%lu side=%c state=%s mm=%u active=%u lock=%u\r\n",(unsigned long)micros(),side?'B':'A',zone_name(zones.side[side].state),zones.side[side].filtered,zones.active_mm,zones.locked);
+            }
+            measured(M_PING,t);
+            /* A full A/B frame avoids treating a simultaneous first AB as
+               an ordered crossing merely because A is sampled first. */
+            if (side==1U || ech[side]!=IO_OK) route_poll(HAL_GetTick());
+            side^=1U;
         }
-        if (__HAL_UART_GET_FLAG(uart, UART_FLAG_ORE)) __HAL_UART_CLEAR_OREFLAG(uart);
+        if (tracker.phase && HAL_GetTick()-tracker.began_ms>=3000U) {
+            route_poll(HAL_GetTick());
+        }
+        uint32_t t=micros(); unsigned before=metric[M_RX].n;
+        uart_poll(); if (metric[M_RX].n!=before) measured(M_CMD,t);
+        now=HAL_GetTick();
+        if (due(now,next_log)) {
+            uint32_t lt=micros();next_log=now+5000U;
+            status();HAL_GPIO_TogglePin(Led_GPIO_Port,Led_Pin);measured(M_LOG,lt);
+        }
+        measured(M_LOOP,loop);
     }
 }
+

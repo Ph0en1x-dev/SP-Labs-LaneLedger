@@ -24,6 +24,7 @@
 
 #include <stdio.h>
 #include "lane_board.h"
+#include "lane_perf.h"
 
 /* USER CODE END Includes */
 
@@ -80,6 +81,7 @@ int __io_putchar(int ch)
 int main(void)
 {
   /* USER CODE BEGIN 1 */
+  lane_stack_paint();
 
   /* USER CODE END 1 */
 
