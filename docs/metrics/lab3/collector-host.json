@@ -1,0 +1,6 @@
+{
+  "valid_interval": true,
+  "rejects_short": true,
+  "rejects_reset": true,
+  "rejects_nonmonotonic": true
+}

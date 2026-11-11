@@ -383,7 +383,7 @@ void lane_run(UART_HandleTypeDef *uart)
     HAL_NVIC_SetPriority(USART2_IRQn,1,0); HAL_NVIC_EnableIRQ(USART2_IRQn);
     __HAL_UART_ENABLE_IT(uart,UART_IT_RXNE); __HAL_UART_ENABLE_IT(uart,UART_IT_ERR);
     zones_offer_threshold(&zones,suggest);
-    printf("BOOT product=LaneLedger lab=3 build=b0f70a6-lr3 mcu=C031C6 sysclk=%lu timer=SysTick-us records=%u damaged=%u\r\n",
+    printf("BOOT product=LaneLedger lab=3 build=d7720f0-platform mcu=C031C6 sysclk=%lu timer=SysTick-us records=%u damaged=%u\r\n",
         (unsigned long)HAL_RCC_GetSysClockFreq(),journal.count,journal.damaged);
     measurement_start=micros();
     uint32_t next=HAL_GetTick()+120U;
