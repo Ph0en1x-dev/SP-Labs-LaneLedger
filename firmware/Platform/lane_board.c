@@ -376,15 +376,19 @@ void lane_run(UART_HandleTypeDef *uart)
 {
     bmp=(Bmp){.bus={NULL,read_reg,write_reg}};
     bool cal_ready=false,temp_pending=false;
+    struct mallinfo heap_before=mallinfo();
+    printf("HEAP stage=before_init arena=%u used=%u\r\n",(unsigned)heap_before.arena,(unsigned)heap_before.uordblks);
     const bool adc_ready=board_init();
+    struct mallinfo heap_after=mallinfo();
+    printf("HEAP stage=after_init arena=%u used=%u\r\n",(unsigned)heap_after.arena,(unsigned)heap_after.uordblks);
     pin_mode((Pin){GPIOA,GPIO_PIN_4|GPIO_PIN_8|GPIO_PIN_9|GPIO_PIN_10},GPIO_MODE_OUTPUT_PP,GPIO_NOPULL);
     HAL_GPIO_WritePin(GPIOA,GPIO_PIN_4|GPIO_PIN_8|GPIO_PIN_9|GPIO_PIN_10,GPIO_PIN_RESET);
     (void)journal_open(&journal,lane_flash_io());
     HAL_NVIC_SetPriority(USART2_IRQn,1,0); HAL_NVIC_EnableIRQ(USART2_IRQn);
     __HAL_UART_ENABLE_IT(uart,UART_IT_RXNE); __HAL_UART_ENABLE_IT(uart,UART_IT_ERR);
     zones_offer_threshold(&zones,suggest);
-    printf("BOOT product=LaneLedger lab=3 build=d7720f0-platform mcu=C031C6 sysclk=%lu timer=SysTick-us records=%u damaged=%u\r\n",
-        (unsigned long)HAL_RCC_GetSysClockFreq(),journal.count,journal.damaged);
+    printf("BOOT product=LaneLedger lab=3 build=%s mcu=C031C6 sysclk=%lu timer=SysTick-us records=%u damaged=%u\r\n",
+        FW_SOURCE,(unsigned long)HAL_RCC_GetSysClockFreq(),journal.count,journal.damaged);
     measurement_start=micros();
     uint32_t next=HAL_GetTick()+120U;
     uint32_t next_adc=next,next_ping=next+12U,next_temp=next+6U,temp_read_at=0,next_log=next+5000U;

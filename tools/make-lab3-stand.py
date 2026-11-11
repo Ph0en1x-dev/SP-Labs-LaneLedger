@@ -7,7 +7,7 @@ a=p.parse_args();root=Path(__file__).resolve().parents[1];out=a.destination.reso
 for name in ['firmware.elf','firmware.hex']:
     shutil.copy2(root/'firmware/build'/name,out/name)
 for name in ['fixture.chip.json','fixture.wasm']:
-    shutil.copy2(root/'tools/lab3-fixture'/name,out/name)
+    shutil.copy2(root/'tools/lab3-fixture'/name,out/('fixture.json' if name=='fixture.chip.json' else name))
 d=json.loads((root/'diagram.json').read_text())
 d['parts']=[x for x in d['parts'] if x['id'] not in ['zoneA','zoneB','threshold','echoLink']]
 d['parts'].append({'type':'chip-fixture','id':'fixture','top':-200,'left':-200,'attrs':{'mode':str(a.mode)}})

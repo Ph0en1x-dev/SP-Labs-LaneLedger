@@ -41,7 +41,7 @@ static void tick(void *ctx)
     last_ms=ms;
     unknown[0]=unknown[1]=false;
     pin_mode(sda,INPUT);
-    pin_dac_write(dac,1.65f);
+    pin_dac_write(dac,2.5f);
     mask(0);
     if (mode==2U && ms<2000U) { unknown[0]=true;pin_mode(sda,OUTPUT_LOW); }
     if ((mode==1U || mode==3U) && ms>=10000U) {
@@ -58,7 +58,7 @@ static void tick(void *ctx)
         else if (t<7000U) mask(t<3500?0:t<4100?1:t<4700?3:t<5300?1:0);
         else if (t<11000U) mask(t<7500?0:t<8100?2:t<8700?3:t<9300?2:0);
         else if (t<16000U) { mask(t<11500?0:1);pin_dac_write(dac,0.0f); }
-        else if (t<21000U) { mask(t<16500?0:t<19000?1:0);unknown[0]=t>=17200 && t<18500;pin_dac_write(dac,3.3f); }
+        else if (t<21000U) { mask(t<16500?0:t<19000?1:0);unknown[0]=t>=17200 && t<18500;pin_dac_write(dac,5.0f); }
         else if (t<25000U) pin_mode(sda,OUTPUT_LOW);
         else mask(0);
     }

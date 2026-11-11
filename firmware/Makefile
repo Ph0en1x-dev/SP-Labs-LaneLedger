@@ -112,7 +112,9 @@ MCU = $(CPU) -mthumb $(FPU) $(FLOAT-ABI)
 AS_DEFS = 
 
 # C defines
+FW_SOURCE ?= local-unversioned
 C_DEFS =  \
+-DFW_SOURCE=\"$(FW_SOURCE)\" \
 -DUSE_HAL_DRIVER \
 -DSTM32C031xx
 

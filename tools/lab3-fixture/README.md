@@ -5,7 +5,7 @@ Test equipment drives the original TRIG/ECHO, ADC, SDA and UART nets. Firmware i
 API header source: https://github.com/wokwi/inverter-chip/blob/main/src/wokwi-api.h. API contract: https://docs.wokwi.com/chips-api/time, /gpio, /uart and /analog. SDK: local wasi-sdk clang. Build:
 
 ```sh
-~/.wokwi/wasi-sdk/bin/clang -Wl,--no-entry -Wl,--export=chipInit -Wl,--allow-undefined -O2 -o tools/lab3-fixture/fixture.wasm tools/lab3-fixture/fixture.chip.c
+~/.wokwi/wasi-sdk/bin/clang -nostartfiles -Wl,--export-table -Wl,--no-entry -Wl,--export=chipInit -Wl,--allow-undefined -O2 -o tools/lab3-fixture/fixture.wasm tools/lab3-fixture/fixture.chip.c
 python3 tools/make-lab3-stand.py /absolute/stand/path --mode 2
 ```
 
