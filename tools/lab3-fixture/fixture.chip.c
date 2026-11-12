@@ -75,6 +75,19 @@ static void tick(void *ctx)
         unsigned interval=t<5000?200:t<10000?50:t<15000?10:1;
         if (ms-last_command>=interval) { send("status\n");last_command=ms; }
     }
+    if (mode==4U && ms>=10000U && ms<310000U) {
+        unsigned phase=(ms-10000U)%10000U;
+        if (phase>=600U && phase<4500U) {
+            mask(1);
+            if (phase>=1200U) pin_dac_write(dac,0.0f);
+        }
+        if (phase>=5500U && phase<8400U) {
+            mask(1);
+            unknown[0]=phase>=6200U && phase<7500U;
+            if (phase>=6500U) pin_dac_write(dac,5.0f);
+        }
+        if (phase==1400U || phase==6600U) send("threshold\nzones\nstatus\n");
+    }
     unsigned end=mode==1U?3600000U:mode==2U?450000U:mode==3U?240000U:310000U;
     if (!started && ms>=5000U) { send("stats\nstatus\n");started=true; }
     if (mode==1U && ms%60000U==30000U) send("status\n");

@@ -1,1 +1,1 @@
-{"name":"LaneLedger LR3 test equipment","author":"LaneLedger","pins":["TRIGA","ECHOA","TRIGB","ECHOB","ADC","SDA","TX","RX"],"controls":[{"id":"mode","label":"0 idle / 1 nominal / 2 closure / 3 rehearsal","type":"range","min":0,"max":3,"step":1}]}
+{"name":"LaneLedger LR3 test equipment","author":"LaneLedger","pins":["TRIGA","ECHOA","TRIGB","ECHOB","ADC","SDA","TX","RX"],"controls":[{"id":"mode","label":"0 idle / 1 nominal / 2 closure / 3 rehearsal / 4 timeout-echo","type":"range","min":0,"max":4,"step":1}]}

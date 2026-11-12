@@ -64,12 +64,7 @@ static void MX_USART2_UART_Init(void);
 
 int __io_putchar(int ch)
 {
-  uint8_t byte = (uint8_t)ch;
-  if (HAL_UART_Transmit(&huart2, &byte, 1, 10U) != HAL_OK)
-  {
-    return EOF;
-  }
-  return ch;
+  return lane_putchar(&huart2, ch);
 }
 
 /* USER CODE END 0 */

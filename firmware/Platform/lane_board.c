@@ -211,6 +211,7 @@ static volatile uint8_t rx[256];
 static volatile uint32_t rx_time[256];
 static volatile uint16_t rx_write,rx_read;
 static volatile uint32_t rx_dropped,rx_ore;
+static volatile uint32_t tx_faults;
 static uint64_t busy_us;
 static uint32_t measurement_start;
 static Bmp bmp;
@@ -223,6 +224,21 @@ static uint32_t first_valid[4];
 static Io adc_result=IO_FAULT,temp_result=IO_FAULT,ech[2]={IO_FAULT,IO_FAULT};
 static uint16_t raw,mv,suggest=750,us[2],mm[2];
 static int16_t temp=200;
+
+int lane_putchar(UART_HandleTypeDef *uart, int ch)
+{
+    uint8_t byte=(uint8_t)ch;
+    HAL_StatusTypeDef rc=HAL_UART_Transmit(uart,&byte,1,10U);
+    if (rc!=HAL_OK) {
+        ++tx_faults;
+        /* HAL's blocking-TX timeout also clears receive IRQs. Our RX ring is
+           independent of HAL receive state and must remain able to recover. */
+        __HAL_UART_ENABLE_IT(uart,UART_IT_RXNE);
+        __HAL_UART_ENABLE_IT(uart,UART_IT_ERR);
+        return EOF;
+    }
+    return ch;
+}
 
 void USART2_IRQHandler(void)
 {
@@ -305,12 +321,13 @@ static void stats(void)
 }
 static void status(void)
 {
-    printf("STATUS t_ms=%lu A=%s B=%s bmp=%s id=%02x temp_dc=%d fallback=%u adc=%s raw=%u requested=%u active=%u lock=%u ab=%lu ba=%lu results=%u records=%u damaged=%u store_errors=%u\r\n",
+    printf("STATUS t_ms=%lu A=%s B=%s bmp=%s id=%02x temp_dc=%d fallback=%u adc=%s raw=%u requested=%u active=%u lock=%u ab=%lu ba=%lu results=%u records=%u damaged=%u store_errors=%u rx_drop=%lu ore=%lu tx_faults=%lu\r\n",
         (unsigned long)HAL_GetTick(),zone_name(zones.side[0].state),zone_name(zones.side[1].state),
         io_name(temp_result),bmp.id,temp_result==IO_OK?temp:200,temp_result!=IO_OK,
         io_name(adc_result),raw,suggest,zones.active_mm,zones.locked,
         (unsigned long)tracker.ab_count,(unsigned long)tracker.ba_count,results,
-        journal.count,journal.damaged,store_errors);
+        journal.count,journal.damaged,store_errors,(unsigned long)rx_dropped,
+        (unsigned long)rx_ore,(unsigned long)tx_faults);
 }
 static void command(const char *line,uint32_t received)
 {

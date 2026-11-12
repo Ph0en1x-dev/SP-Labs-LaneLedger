@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Detached UART collector bounded by MCU time; emits evidence, never wall-time success."""
-import argparse, hashlib, json, re, socket, time
+import argparse, hashlib, json, re, socket, time, select
 from datetime import datetime, timezone
 from pathlib import Path
 import urllib.request
@@ -40,6 +40,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('out',type=Path);p.add_argument('--elf',required=True,type=Path)
     p.add_argument('--target-ms',required=True,type=int);p.add_argument('--port',default=48462,type=int)
     p.add_argument('--max-wall-seconds',default=28800,type=int);p.add_argument('--wake-file',type=Path)
+    p.add_argument('--input-plan',type=Path)
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     start=time.monotonic();meta={'started_utc':datetime.now(timezone.utc).isoformat(),
         'elf':str(a.elf.resolve()),'elf_sha256':hashlib.sha256(a.elf.read_bytes()).hexdigest(),
@@ -51,10 +52,19 @@ def main():
         except OSError:time.sleep(0.5)
     if sock is None:raise RuntimeError('RFC2217 listener unavailable after 300s')
     sock.settimeout(2);buf=b'';uart=bytearray();telnet=0;pending='';first_ms=None;last_ms=None
+    plan=json.loads(a.input_plan.read_text()) if a.input_plan else []
+    plan_index=0;anchor_ms=None;anchor_wall=None
+    txlog=(a.out/'transmitted.jsonl').open('w') if plan else None
     raw=(a.out/'transport.raw').open('wb');log=(a.out/'uart.log').open('wb')
     reason='wall_timeout'
     try:
         while time.monotonic()-start<a.max_wall_seconds:
+            if plan:
+                estimated=anchor_ms+(time.monotonic()-anchor_wall)*1000 if anchor_ms is not None else None
+                while estimated is not None and plan_index<len(plan) and plan[plan_index]['at_ms']<=estimated:
+                    item=plan[plan_index];payload=item['text'].encode('ascii');sock.sendall(payload)
+                    txlog.write(json.dumps({'utc':datetime.now(timezone.utc).isoformat(),'estimated_mcu_ms':estimated,**item})+'\n');txlog.flush();plan_index+=1
+                if not select.select([sock],[],[],0.002)[0]:continue
             try:data=sock.recv(65536)
             except socket.timeout:continue
             if not data:reason='transport_closed';break
@@ -80,13 +90,23 @@ def main():
                     if 't_ms' in d:
                         last_ms=d['t_ms']
                         if first_ms is None:first_ms=last_ms
+                        if anchor_ms is None or last_ms>=anchor_ms:anchor_ms=last_ms;anchor_wall=time.monotonic()
+                elif line.startswith(('ACK ','ZONE ','RESULT ')):
+                    d=fields(line)
+                    if 't_us' in d:
+                        stamp=d['t_us']/1000
+                        if anchor_ms is None or stamp>=anchor_ms:anchor_ms=stamp;anchor_wall=time.monotonic()
             if first_ms is not None and last_ms-first_ms>=a.target_ms+2000:
                 reason='mcu_target';break
-    finally:sock.close();raw.close();log.close()
+    finally:
+        sock.close();raw.close();log.close()
+        if txlog:txlog.close()
     result=validate(uart.decode('utf-8',errors='replace'),a.target_ms)
     result.update(meta,finished_utc=datetime.now(timezone.utc).isoformat(),
                   wall_seconds=time.monotonic()-start,stop_reason=reason,
                   uart_sha256=hashlib.sha256(bytes(uart)).hexdigest())
+    if a.input_plan:
+        result.update(input_plan_sha256=hashlib.sha256(a.input_plan.read_bytes()).hexdigest(),planned_transmissions=len(plan),sent_transmissions=plan_index)
     if reason!='mcu_target':result['valid']=False;result['errors'].append(reason)
     (a.out/'S2.result.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     if a.wake_file and a.wake_file.exists():

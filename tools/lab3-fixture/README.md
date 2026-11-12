@@ -14,3 +14,5 @@ Mode0: idle; mode1: nominal one passage per60s, alternating direction; mode2: st
 The stand keeps RFC2217 48462, separate VCD and copied ELF/HEX with SHA256 in stand.json. Default root wokwi.toml retains4464. Native VCD channels: TX,RX,TRIGA,ECHOA,TRIGB,ECHOB,zone-change(PA4),export(PA10).
 
 Collector (launch detached before Start) stops on a continuous interval of MCU timestamps, writes raw transport, UART, run identity and S2.result.json. Host wall time never establishes the target. A read timeout is not success. After completion Stop is still needed for native VCD writeback.
+
+Mode4:30 cycles of10s, each with an occupied/locked threshold change and3000ms timeout, then ECHO loss/recovery while the threshold remains frozen. This isolates the missing timeout case: mode2's threshold-before-entry case is correctly not an occupied750mm zone. GPIO/firmware unchanged; separate input hash and capture required.
