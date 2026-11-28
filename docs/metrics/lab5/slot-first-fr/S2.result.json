@@ -1,0 +1,72 @@
+{
+  "valid": false,
+  "errors": [
+    "MCU interval 5986 < 47000",
+    "missing final stats/memory",
+    "wall_timeout"
+  ],
+  "target_mcu_ms": 47000,
+  "mcu_elapsed_ms": 5986,
+  "first_mcu_ms": 186,
+  "last_mcu_ms": 6172,
+  "max_gap_ms": 1001,
+  "boot_count": 1,
+  "stats": {},
+  "periods": {},
+  "memory": [],
+  "first_valid_us": {
+    "adc": 157000,
+    "A": 177000,
+    "bmp": 185000,
+    "B": 247000
+  },
+  "results": [
+    {
+      "t_us": 4448000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2627,
+      "b_ms": 3182,
+      "transit_ms": 555,
+      "valid": 7,
+      "kind": "complete"
+    }
+  ],
+  "acks": [
+    {
+      "t_us": 895000,
+      "rx_us": 895000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1196000,
+      "rx_us": 1196000,
+      "latency_us": 0,
+      "cmd": "erase-journal"
+    },
+    {
+      "t_us": 1895000,
+      "rx_us": 1895000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 6995000,
+      "rx_us": 6995000,
+      "latency_us": 0,
+      "cmd": "export"
+    }
+  ],
+  "complete_ab": 1,
+  "complete_ba": 0,
+  "started_utc": "2026-11-27T09:59:41.345630+00:00",
+  "elf_sha256": "2bf8a978ea4ed61bab622a6f27c6bda917a07db4a4d58efa1f25eb020ddae4f8",
+  "port": 48500,
+  "target_ms": 47000,
+  "finished_utc": "2026-11-27T10:01:36.727865+00:00",
+  "wall_seconds": 115.38206316700052,
+  "stop_reason": "wall_timeout",
+  "uart_sha256": "1ded739c76cb43a009c41487ca1f3d70d13990a8e7ce71a82cdf47c11225a01a"
+}

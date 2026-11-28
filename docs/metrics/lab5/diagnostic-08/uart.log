@@ -1,0 +1,68 @@
+BOOT product=LaneLedger lab=5 experiment=8 build=lane-diag
+PROBE kind=lower_runs_during_30ms i=0 elapsed_ms=0 t_ms=187
+PROBE kind=timeout_service i=1 elapsed_ms=30 t_ms=192
+PROBE kind=lower_runs_during_30ms i=1 elapsed_ms=0 t_ms=327
+PROBE kind=timeout_service i=2 elapsed_ms=30 t_ms=332
+PROBE kind=lower_runs_during_30ms i=2 elapsed_ms=0 t_ms=467
+PROBE kind=timeout_service i=3 elapsed_ms=30 t_ms=472
+PROBE kind=lower_runs_during_30ms i=3 elapsed_ms=0 t_ms=607
+PROBE kind=timeout_service i=4 elapsed_ms=30 t_ms=612
+PROBE kind=lower_runs_during_30ms i=4 elapsed_ms=0 t_ms=747
+PROBE kind=timeout_service i=5 elapsed_ms=30 t_ms=752
+PROBE kind=lower_runs_during_30ms i=5 elapsed_ms=0 t_ms=887
+PROBE kind=timeout_service i=6 elapsed_ms=30 t_ms=892
+PROBE kind=lower_runs_during_30ms i=6 elapsed_ms=0 t_ms=1027
+PROBE kind=timeout_service i=7 elapsed_ms=30 t_ms=1032
+PROBE kind=lower_runs_during_30ms i=7 elapsed_ms=0 t_ms=1168
+PROBE kind=timeout_service i=8 elapsed_ms=30 t_ms=1173
+PROBE kind=lower_runs_during_30ms i=8 elapsed_ms=0 t_ms=1309
+PROBE kind=timeout_service i=9 elapsed_ms=30 t_ms=1314
+PROBE kind=lower_runs_during_30ms i=9 elapsed_ms=0 t_ms=1450
+PROBE kind=timeout_service i=10 elapsed_ms=30 t_ms=1455
+PROBE kind=lower_runs_during_30ms i=10 elapsed_ms=0 t_ms=1591
+PROBE kind=timeout_service i=11 elapsed_ms=30 t_ms=1596
+PROBE kind=lower_runs_during_30ms i=11 elapsed_ms=0 t_ms=1732
+PROBE kind=timeout_service i=12 elapsed_ms=30 t_ms=1737
+PROBE kind=lower_runs_during_30ms i=12 elapsed_ms=0 t_ms=1873
+PROBE kind=timeout_service i=13 elapsed_ms=30 t_ms=1878
+PROBE kind=lower_runs_during_30ms i=13 elapsed_ms=0 t_ms=2014
+PROBE kind=timeout_service i=14 elapsed_ms=30 t_ms=2019
+PROBE kind=lower_runs_during_30ms i=14 elapsed_ms=0 t_ms=2155
+PROBE kind=timeout_service i=15 elapsed_ms=30 t_ms=2160
+PROBE kind=lower_runs_during_30ms i=15 elapsed_ms=0 t_ms=2296
+PROBE kind=timeout_service i=16 elapsed_ms=30 t_ms=2301
+PROBE kind=lower_runs_during_30ms i=16 elapsed_ms=0 t_ms=2437
+PROBE kind=timeout_service i=17 elapsed_ms=30 t_ms=2442
+PROBE kind=lower_runs_during_30ms i=17 elapsed_ms=0 t_ms=2578
+PROBE kind=timeout_service i=18 elapsed_ms=30 t_ms=2583
+PROBE kind=lower_runs_during_30ms i=18 elapsed_ms=0 t_ms=2719
+PROBE kind=timeout_service i=19 elapsed_ms=30 t_ms=2724
+PROBE kind=lower_runs_during_30ms i=19 elapsed_ms=0 t_ms=2860
+PROBE kind=timeout_service i=20 elapsed_ms=30 t_ms=2865
+PROBE kind=lower_runs_during_30ms i=20 elapsed_ms=0 t_ms=3001
+PROBE kind=timeout_service i=21 elapsed_ms=30 t_ms=3006
+PROBE kind=lower_runs_during_30ms i=21 elapsed_ms=0 t_ms=3142
+PROBE kind=timeout_service i=22 elapsed_ms=30 t_ms=3147
+PROBE kind=lower_runs_during_30ms i=22 elapsed_ms=0 t_ms=3283
+PROBE kind=timeout_service i=23 elapsed_ms=30 t_ms=3288
+PROBE kind=lower_runs_during_30ms i=23 elapsed_ms=0 t_ms=3424
+PROBE kind=timeout_service i=24 elapsed_ms=30 t_ms=3429
+PROBE kind=lower_runs_during_30ms i=24 elapsed_ms=0 t_ms=3565
+PROBE kind=timeout_service i=25 elapsed_ms=30 t_ms=3570
+PROBE kind=lower_runs_during_30ms i=25 elapsed_ms=0 t_ms=3706
+PROBE kind=timeout_service i=26 elapsed_ms=30 t_ms=3711
+PROBE kind=lower_runs_during_30ms i=26 elapsed_ms=0 t_ms=3847
+PROBE kind=timeout_service i=27 elapsed_ms=30 t_ms=3852
+PROBE kind=lower_runs_during_30ms i=27 elapsed_ms=0 t_ms=3988
+PROBE kind=timeout_service i=28 elapsed_ms=30 t_ms=3993
+PROBE kind=lower_runs_during_30ms i=28 elapsed_ms=0 t_ms=4129
+PROBE kind=timeout_service i=29 elapsed_ms=30 t_ms=4134
+PROBE kind=lower_runs_during_30ms i=29 elapsed_ms=0 t_ms=4270
+PROBE kind=timeout_service i=30 elapsed_ms=30 t_ms=4275
+TASK name=logger priority=1 state=0 runtime_ms=6 free_words=176 total_ms=4385
+TASK name=IDLE priority=0 state=1 runtime_ms=3144 free_words=108 total_ms=4385
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=182 total_ms=4385
+TASK name=medium priority=2 state=2 runtime_ms=0 free_words=166 total_ms=4385
+TASK name=sensor priority=3 state=2 runtime_ms=1224 free_words=153 total_ms=4385
+OS tick_hz=1000 tick_calls=4415 switches=126 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples

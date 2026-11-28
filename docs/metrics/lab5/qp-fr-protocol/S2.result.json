@@ -1,0 +1,350 @@
+{
+  "valid": true,
+  "errors": [],
+  "target_mcu_ms": 47000,
+  "mcu_elapsed_ms": 49911,
+  "first_mcu_ms": 186,
+  "last_mcu_ms": 50097,
+  "max_gap_ms": 2035,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 1140,
+      "min_us": 20,
+      "avg_us": 34,
+      "max_us": 51
+    },
+    "ping": {
+      "name": "ping",
+      "n": 654,
+      "min_us": 5000,
+      "avg_us": 9006,
+      "max_us": 30000
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 90,
+      "min_us": 101,
+      "avg_us": 2188,
+      "max_us": 15062
+    },
+    "route": {
+      "name": "route",
+      "n": 658,
+      "min_us": 6,
+      "avg_us": 12,
+      "max_us": 63
+    },
+    "store": {
+      "name": "store",
+      "n": 8,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "command": {
+      "name": "command",
+      "n": 20,
+      "min_us": 1199,
+      "avg_us": 2636,
+      "max_us": 4376
+    },
+    "log": {
+      "name": "log",
+      "n": 8,
+      "min_us": 1427,
+      "avg_us": 1535,
+      "max_us": 1627
+    },
+    "loop": {
+      "name": "loop",
+      "n": 805,
+      "min_us": 12,
+      "avg_us": 66,
+      "max_us": 1117
+    },
+    "reply": {
+      "name": "reply",
+      "n": 21,
+      "min_us": 0,
+      "avg_us": 6476,
+      "max_us": 61000
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 1169,
+      "min_us": 40000,
+      "avg_us": 40000,
+      "max_us": 40000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 670,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 47,
+      "min_us": 1000000,
+      "avg_us": 1000000,
+      "max_us": 1000000,
+      "late_us": 0,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 47287,
+      "stack": 548,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 10,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 157000,
+    "A": 177000,
+    "bmp": 185000,
+    "B": 247000
+  },
+  "results": [
+    {
+      "t_us": 4457000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2627,
+      "b_ms": 3182,
+      "transit_ms": 555,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 8517000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 7242,
+      "b_ms": 6542,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 12497000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 10747,
+      "b_ms": 11162,
+      "transit_ms": 415,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 16557000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 15222,
+      "b_ms": 14662,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 20477000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 18727,
+      "b_ms": 19142,
+      "transit_ms": 415,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 24537000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 23342,
+      "b_ms": 22642,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 28387000,
+      "stored": 0,
+      "id": 0,
+      "dir": 0,
+      "a_ms": 27267,
+      "b_ms": 0,
+      "transit_ms": 0,
+      "valid": 1,
+      "kind": "echo"
+    },
+    {
+      "t_us": 36302000,
+      "stored": 0,
+      "id": 0,
+      "dir": 0,
+      "a_ms": 33287,
+      "b_ms": 0,
+      "transit_ms": 0,
+      "valid": 1,
+      "kind": "timeout"
+    }
+  ],
+  "acks": [
+    {
+      "t_us": 895000,
+      "rx_us": 895000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1195000,
+      "rx_us": 1195000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1895000,
+      "rx_us": 1895000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2875000,
+      "rx_us": 2875000,
+      "latency_us": 0,
+      "cmd": "erase-journal"
+    },
+    {
+      "t_us": 3495000,
+      "rx_us": 3495000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 6995000,
+      "rx_us": 6995000,
+      "latency_us": 0,
+      "cmd": "export"
+    },
+    {
+      "t_us": 14996000,
+      "rx_us": 14995000,
+      "latency_us": 1000,
+      "cmd": "export"
+    },
+    {
+      "t_us": 22997000,
+      "rx_us": 22996000,
+      "latency_us": 1000,
+      "cmd": "export"
+    },
+    {
+      "t_us": 26596000,
+      "rx_us": 26596000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 27696000,
+      "rx_us": 27696000,
+      "latency_us": 0,
+      "cmd": "threshold"
+    },
+    {
+      "t_us": 28396000,
+      "rx_us": 28396000,
+      "latency_us": 0,
+      "cmd": "threshold"
+    },
+    {
+      "t_us": 28496000,
+      "rx_us": 28496000,
+      "latency_us": 0,
+      "cmd": "zones"
+    },
+    {
+      "t_us": 29796000,
+      "rx_us": 29796000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 29996000,
+      "rx_us": 29996000,
+      "latency_us": 0,
+      "cmd": "threshold"
+    },
+    {
+      "t_us": 30496000,
+      "rx_us": 30496000,
+      "latency_us": 0,
+      "cmd": "zones"
+    },
+    {
+      "t_us": 41057000,
+      "rx_us": 40996000,
+      "latency_us": 61000,
+      "cmd": "status"
+    },
+    {
+      "t_us": 41997000,
+      "rx_us": 41997000,
+      "latency_us": 0,
+      "cmd": "reset-session"
+    },
+    {
+      "t_us": 42296000,
+      "rx_us": 42296000,
+      "latency_us": 0,
+      "cmd": "status"
+    },
+    {
+      "t_us": 42597000,
+      "rx_us": 42596000,
+      "latency_us": 1000,
+      "cmd": "export"
+    },
+    {
+      "t_us": 45747000,
+      "rx_us": 45696000,
+      "latency_us": 51000,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 46517000,
+      "rx_us": 46496000,
+      "latency_us": 21000,
+      "cmd": "QSTAT"
+    }
+  ],
+  "complete_ab": 3,
+  "complete_ba": 3,
+  "started_utc": "2026-11-27T10:31:13.500018+00:00",
+  "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+  "port": 48500,
+  "target_ms": 47000,
+  "finished_utc": "2026-11-27T10:32:07.832492+00:00",
+  "wall_seconds": 54.33239570900059,
+  "stop_reason": "mcu_target",
+  "uart_sha256": "40a7fa35279aaa145ab48fd50810c3a3e1c209d219912518ce6b59a8500ff537"
+}

@@ -1,0 +1,38 @@
+BOOT product=LaneLedger lab=5 experiment=16 build=lane-diag
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+STARVE ms=200 posts=2021 lower_runs=0
+TASK name=logger priority=1 state=0 runtime_ms=30 free_words=176 total_ms=9251
+TASK name=IDLE priority=0 state=1 runtime_ms=3120 free_words=108 total_ms=9251
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=182 total_ms=9251
+TASK name=medium priority=2 state=2 runtime_ms=0 free_words=166 total_ms=9251
+TASK name=sensor priority=3 state=2 runtime_ms=6090 free_words=153 total_ms=9251
+OS tick_hz=1000 tick_calls=9281 switches=126 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples

@@ -1,0 +1,38 @@
+BOOT product=LaneLedger lab=5 experiment=3 build=lane-diag
+PROBE kind=resource i=1 elapsed_ms=5 t_ms=162
+PROBE kind=resource i=2 elapsed_ms=5 t_ms=713
+PROBE kind=resource i=3 elapsed_ms=5 t_ms=1264
+PROBE kind=resource i=4 elapsed_ms=5 t_ms=1815
+PROBE kind=resource i=5 elapsed_ms=5 t_ms=2366
+PROBE kind=resource i=6 elapsed_ms=5 t_ms=2917
+PROBE kind=resource i=7 elapsed_ms=5 t_ms=3468
+PROBE kind=resource i=8 elapsed_ms=5 t_ms=4019
+PROBE kind=resource i=9 elapsed_ms=5 t_ms=4570
+PROBE kind=resource i=10 elapsed_ms=5 t_ms=5121
+PROBE kind=resource i=11 elapsed_ms=5 t_ms=5672
+PROBE kind=resource i=12 elapsed_ms=5 t_ms=6223
+PROBE kind=resource i=13 elapsed_ms=5 t_ms=6774
+PROBE kind=resource i=14 elapsed_ms=5 t_ms=7325
+PROBE kind=resource i=15 elapsed_ms=5 t_ms=7876
+PROBE kind=resource i=16 elapsed_ms=5 t_ms=8427
+PROBE kind=resource i=17 elapsed_ms=5 t_ms=8978
+PROBE kind=resource i=18 elapsed_ms=5 t_ms=9529
+PROBE kind=resource i=19 elapsed_ms=5 t_ms=10080
+PROBE kind=resource i=20 elapsed_ms=5 t_ms=10631
+PROBE kind=resource i=21 elapsed_ms=5 t_ms=11182
+PROBE kind=resource i=22 elapsed_ms=5 t_ms=11733
+PROBE kind=resource i=23 elapsed_ms=5 t_ms=12284
+PROBE kind=resource i=24 elapsed_ms=5 t_ms=12835
+PROBE kind=resource i=25 elapsed_ms=5 t_ms=13386
+PROBE kind=resource i=26 elapsed_ms=5 t_ms=13937
+PROBE kind=resource i=27 elapsed_ms=5 t_ms=14488
+PROBE kind=resource i=28 elapsed_ms=5 t_ms=15039
+PROBE kind=resource i=29 elapsed_ms=5 t_ms=15590
+PROBE kind=resource i=30 elapsed_ms=5 t_ms=16141
+TASK name=logger priority=1 state=0 runtime_ms=0 free_words=175 total_ms=16691
+TASK name=IDLE priority=0 state=1 runtime_ms=10650 free_words=107 total_ms=16691
+TASK name=sensor priority=3 state=2 runtime_ms=132 free_words=152 total_ms=16691
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=157 total_ms=16691
+TASK name=medium priority=2 state=2 runtime_ms=5898 free_words=149 total_ms=16691
+OS tick_hz=1000 tick_calls=16722 switches=426 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples

@@ -1,0 +1,169 @@
+{
+  "valid": true,
+  "errors": [],
+  "target_mcu_ms": 310000,
+  "mcu_elapsed_ms": 312987,
+  "first_mcu_ms": 186,
+  "last_mcu_ms": 313173,
+  "max_gap_ms": 1001,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 7697,
+      "min_us": 31,
+      "avg_us": 32,
+      "max_us": 41
+    },
+    "ping": {
+      "name": "ping",
+      "n": 4398,
+      "min_us": 10000,
+      "avg_us": 10000,
+      "max_us": 10000
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 616,
+      "min_us": 1371,
+      "avg_us": 1949,
+      "max_us": 15059
+    },
+    "route": {
+      "name": "route",
+      "n": 4399,
+      "min_us": 5,
+      "avg_us": 10,
+      "max_us": 24
+    },
+    "store": {
+      "name": "store",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "command": {
+      "name": "command",
+      "n": 4,
+      "min_us": 1503,
+      "avg_us": 3057,
+      "max_us": 4367
+    },
+    "log": {
+      "name": "log",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "loop": {
+      "name": "loop",
+      "n": 30800,
+      "min_us": 12,
+      "avg_us": 20,
+      "max_us": 15959
+    },
+    "reply": {
+      "name": "reply",
+      "n": 4,
+      "min_us": 0,
+      "avg_us": 1000,
+      "max_us": 2000
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 7698,
+      "min_us": 40000,
+      "avg_us": 40000,
+      "max_us": 40000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 4399,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 307,
+      "min_us": 1000000,
+      "avg_us": 1000000,
+      "max_us": 1000000,
+      "late_us": 0,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 5122,
+      "stack": 448,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 20,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 308128,
+      "stack": 448,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 6,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 156000,
+    "A": 177000,
+    "bmp": 185000,
+    "B": 247000
+  },
+  "results": [],
+  "acks": [
+    {
+      "t_us": 4995000,
+      "rx_us": 4995000,
+      "latency_us": 0,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 4998000,
+      "rx_us": 4996000,
+      "latency_us": 2000,
+      "cmd": "status"
+    },
+    {
+      "t_us": 308002000,
+      "rx_us": 308001000,
+      "latency_us": 1000,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 308003000,
+      "rx_us": 308002000,
+      "latency_us": 1000,
+      "cmd": "status"
+    }
+  ],
+  "complete_ab": 0,
+  "complete_ba": 0,
+  "started_utc": "2026-11-26T22:48:57.762687+00:00",
+  "elf_sha256": "78fb29e0973014abca0281223b9bd8ea588038ca131d45f9dc1121463a5ebc72",
+  "port": 48500,
+  "target_ms": 310000,
+  "finished_utc": "2026-11-26T22:54:14.574468+00:00",
+  "wall_seconds": 316.8107918750029,
+  "stop_reason": "mcu_target",
+  "uart_sha256": "548bb0231865b96417cc3f87f00ed70a6c2138809d6df39ff0af7c2b9a6b688a"
+}

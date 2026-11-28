@@ -1,0 +1,99 @@
+{
+  "valid": false,
+  "errors": [
+    "fatal firmware diagnostic",
+    "MCU interval 590531 < 750000",
+    "final metrics snapshot is stale",
+    "firmware_fatal",
+    "Incompletely transmitted input plan"
+  ],
+  "elf_sha256": "3290bd22782c49bfdc9469ae5465af76fffb178dc34ae7159ac527deeacad6b2",
+  "mcu_elapsed_ms": 590531,
+  "boot": [
+    "BOOT product=LaneLedger lab=5 build=lane-qp-v7 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 590.69147698,
+  "periods": {
+    "alternating_period_us": {
+      "n": 8436,
+      "min": 69882.225,
+      "avg": 69998.53966927454,
+      "max": 70128.9,
+      "p99": 70044.85
+    },
+    "trig_a_period_us": {
+      "n": 4218,
+      "min": 139914.075,
+      "avg": 139997.07933854908,
+      "max": 140084.975,
+      "p99": 140016.175
+    },
+    "trig_b_period_us": {
+      "n": 4217,
+      "min": 139861.375,
+      "avg": 139997.07232629834,
+      "max": 140127.4,
+      "p99": 140050.625
+    },
+    "reply_first_line_us": {
+      "n": 207,
+      "min": 6999.3,
+      "avg": 555139.6881642512,
+      "max": 2973595.625,
+      "p99": 1703450.1
+    },
+    "reply_mcu_us": {
+      "n": 207,
+      "min": 0,
+      "avg": 532850.2415458937,
+      "max": 2966000,
+      "p99": 1692000
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 11305,
+      "min_us": 37000,
+      "avg_us": 40000,
+      "max_us": 43000,
+      "late_us": 3000,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 6465,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 452,
+      "min_us": 1000000,
+      "avg_us": 1000000,
+      "max_us": 1000000,
+      "late_us": 0,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 157000,
+    "B": 247000,
+    "A": 2137000,
+    "bmp": 2184000
+  },
+  "last_mem": {
+    "t_ms": 453352,
+    "stack": 524,
+    "stack_reserved": 1024,
+    "heap_arena": 0,
+    "heap_used": 0,
+    "load_permille": 29,
+    "rx_drop": 34968,
+    "ore": 0
+  }
+}

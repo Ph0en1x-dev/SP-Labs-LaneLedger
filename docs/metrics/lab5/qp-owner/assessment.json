@@ -1,0 +1,99 @@
+{
+  "valid": false,
+  "errors": [
+    "MCU interval 37986 < 145000",
+    "final metrics snapshot is stale",
+    "wall_timeout",
+    "Insufficient independent TRIG A pulses",
+    "Insufficient independent TRIG B pulses"
+  ],
+  "elf_sha256": "4b80b471e7f8a2cf3bb6a4c105776ffd09a3bbb71ab13bac5ec5523924b20173",
+  "mcu_elapsed_ms": 37986,
+  "boot": [
+    "BOOT product=LaneLedger lab=5 build=lane-qp-v10 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 38.18259488,
+  "periods": {
+    "alternating_period_us": {
+      "n": 543,
+      "min": 69861.55,
+      "avg": 69998.58314917127,
+      "max": 70134.775,
+      "p99": 70040.8
+    },
+    "trig_a_period_us": {
+      "n": 271,
+      "min": 139954.3,
+      "avg": 139997.12859778598,
+      "max": 140062.35,
+      "p99": 140016.425
+    },
+    "trig_b_period_us": {
+      "n": 271,
+      "min": 139860.1,
+      "avg": 139996.77066420665,
+      "max": 140134.075,
+      "p99": 140046.875
+    },
+    "reply_first_line_us": {
+      "n": 27,
+      "min": 6371.275,
+      "avg": 10834.559259259258,
+      "max": 18452.5,
+      "p99": 18452.5
+    },
+    "reply_mcu_us": {
+      "n": 27,
+      "min": 0,
+      "avg": 1074.0740740740741,
+      "max": 3000,
+      "p99": 3000
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 23,
+      "min_us": 40000,
+      "avg_us": 40000,
+      "max_us": 40000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 13,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0,
+      "late_us": 0,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 157000,
+    "A": 177000,
+    "bmp": 185000,
+    "B": 247000
+  },
+  "last_mem": {
+    "t_ms": 1117,
+    "stack": 424,
+    "stack_reserved": 1024,
+    "heap_arena": 0,
+    "heap_used": 0,
+    "load_permille": 71,
+    "rx_drop": 0,
+    "ore": 0
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "sl-S1": {
+    "elf_sha256": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+    "firmware_hex_sha256": "5142f37fafe60d947a21c7bc0906d645892a9656f13c86009029004c267eeddd",
+    "uart_sha256": "bebb2fef00c7b1690a889465eeae76c9413ceef66578e7174c7dc713cfbe3253",
+    "captured_vcd": {
+      "raw": "269cc5ed7323e66d246e20641fb4a93b074674fb823e6fdb04336bebc6473b8b",
+      "gzip": "7f69d9a5e42288a7b7cbe951b6b80aa18a3a082a3c0d82a50efee087edac666e"
+    },
+    "capture_file": "captures/lab5/sl-S1.vcd.gz",
+    "metrics_folder": "metrics/lab5/sl-S1",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 310000
+  },
+  "rt-S1": {
+    "elf_sha256": "6d9288a5dce882ad34365a4c28f20f9a8f72c42efc1b1d1fb0ec1693f926aaa6",
+    "firmware_hex_sha256": "d77603994788901115f0e374554dcb2ff8b33cedae506e5fb5135933a273a094",
+    "uart_sha256": "c292d173c7e061ffe24e39bb8cae241172005af2e0f0df248f8c0b5b4147c90a",
+    "captured_vcd": {
+      "raw": "12e895124565a8579ab1c94ac9300f2fdf1b48e952aadc1f00f5bb065b10ad10",
+      "gzip": "98932dc06b06d2b76643b199496a5437c96fbe7996e74dabf036661ba853020e"
+    },
+    "capture_file": "captures/lab5/rt-S1.vcd.gz",
+    "metrics_folder": "metrics/lab5/rt-S1",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 310000
+  },
+  "qp-S1": {
+    "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+    "firmware_hex_sha256": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+    "uart_sha256": "4bb3a4eda673408918f76e2ac184ebf2a6b655feab0717d491d20f6c05ebcc00",
+    "captured_vcd": {
+      "raw": "0ee74b04940bc356d6ffbcc3ee87c8749e0cb589d28404fa5a5783209ef48668",
+      "gzip": "7b9f3b177c9460f6b4d2f44441ed04fa5a0d22b786c4c4936a23d1e8fbe2bf09"
+    },
+    "capture_file": "captures/lab5/qp-S1.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-S1",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 310000
+  },
+  "qp-S1-early": {
+    "elf_sha256": "78fb29e0973014abca0281223b9bd8ea588038ca131d45f9dc1121463a5ebc72",
+    "firmware_hex_sha256": "ac0d3db13717555b27826e3febed4062520192382dc67261a5639023f8f3c7c8",
+    "uart_sha256": "548bb0231865b96417cc3f87f00ed70a6c2138809d6df39ff0af7c2b9a6b688a",
+    "captured_vcd": {
+      "raw": "f0b6fceaf5ec6b482b56629093299174def76d314d4ea9ca6bada0494d35735d",
+      "gzip": "0563f5075fdbef7397cc4855a19b4055b79ff20fa27f5132efc063d82a0b589d"
+    },
+    "capture_file": "captures/lab5/qp-S1-early.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-S1-early",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 310000
+  },
+  "qp-S3": {
+    "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+    "firmware_hex_sha256": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+    "uart_sha256": "a455351223d04d7817b7ea24f1efea9a4e373a03a520b63d5d26a6dbfbce80ca",
+    "captured_vcd": {
+      "raw": "7c51baef399644e632f52efe88b62566be2f5d9dac6c4c31522927c5a84ec393",
+      "gzip": "2cf114deb859d7ba52faebed2dc4e6f4ffb35786a1c3b9d08782519c08d3eaba"
+    },
+    "capture_file": "captures/lab5/qp-S3.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-S3",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 750000
+  },
+  "qp-S3-early": {
+    "elf_sha256": "78fb29e0973014abca0281223b9bd8ea588038ca131d45f9dc1121463a5ebc72",
+    "firmware_hex_sha256": "ac0d3db13717555b27826e3febed4062520192382dc67261a5639023f8f3c7c8",
+    "uart_sha256": "cb323ce3b11e7a44330a348ba02456e87f4243b7dcf27e2cbdf83ff2738bc6cd",
+    "captured_vcd": {
+      "raw": "522bd5c731442f8d8f5dbdd06ddbb0f58eaa475dbd1697697cf224a3f0223bbf",
+      "gzip": "6fd0e7ddde32878772bba79dda42f05979e5478a3da45334c27de970a14ae283"
+    },
+    "capture_file": "captures/lab5/qp-S3-early.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-S3-early",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 750000
+  },
+  "sl-S3": {
+    "elf_sha256": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+    "firmware_hex_sha256": "5142f37fafe60d947a21c7bc0906d645892a9656f13c86009029004c267eeddd",
+    "uart_sha256": "c866256eb4b802cfffcf31c2b0eb6d4e6ff851e137d8fd7b51ca5f52e1a319cc",
+    "captured_vcd": {
+      "raw": "3971afc100622c6f8b3f6942d7e61cd7cafe44a4b8a98865ddb1379a1f0e996a",
+      "gzip": "962bfcf49a283458ae0060859d8d0f72e2bf5e777a48c84cf1e0bfd94bd10c06"
+    },
+    "capture_file": "captures/lab5/sl-S3.vcd.gz",
+    "metrics_folder": "metrics/lab5/sl-S3",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 750000
+  },
+  "qp-rehearsal": {
+    "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+    "firmware_hex_sha256": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+    "uart_sha256": "dbdb01734815ad2c63e2fa04899b12e4f506dab2f4316bab9331b07422eff744",
+    "captured_vcd": {
+      "raw": "ea9fbfc4e592a10f14a9e74a708662a4140d8a76a33b085fd22543c9ff6e8ff3",
+      "gzip": "acba6bdb10a8fa5522a6ae85de00552d53f9208cbdbee9da837c272bc428f351"
+    },
+    "capture_file": "captures/lab5/qp-rehearsal.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-rehearsal",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 240000
+  },
+  "qp-fr": {
+    "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+    "firmware_hex_sha256": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+    "uart_sha256": "3a6838cbc63210bb1267dc1e8e6092b41f345e77c30fd07cb4f2a8ad9f00965a",
+    "captured_vcd": {
+      "raw": "5cd067aa77c9566eedc4093ac03ca553888eb8da5baf7ac9938c545c9edccd00",
+      "gzip": "ff4fa06b1ba7ddb4e41372765bd4ab5030d2075199423323536416e0f1521c1b"
+    },
+    "capture_file": "captures/lab5/qp-fr.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-fr",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 47000
+  },
+  "qp-1000Hz": {
+    "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+    "firmware_hex_sha256": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+    "uart_sha256": "0451005df5bb0ca94c1d4fbafc116e57cc7aa34b7ced637cd84b1c2ee4c8fbf9",
+    "captured_vcd": {
+      "raw": "6b3aade0f2d50b9b670e9ab0bf9726a557a5f0aab93e8230181b5f4cd7730065",
+      "gzip": "65e33fc6c15d2b9d292c87d8ff2af293d11d6a98c0e92351003b66baa50de38d"
+    },
+    "capture_file": "captures/lab5/qp-1000Hz.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-1000Hz",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 180000
+  },
+  "qp-200Hz": {
+    "elf_sha256": "b24eb9abca30682c78d7ba921e601e1c5f88a103c08b6720f6a5bc16739340b5",
+    "firmware_hex_sha256": "ffa5377b130df9aea3ecd6e05a42e82fd5b3b9410037e0387b30b79f54252d6e",
+    "uart_sha256": "27466fec7a1e2c6f2cd5d2dc38fad0baffccd681180d9d684e8dd66b8c90f9dc",
+    "captured_vcd": {
+      "raw": "85aed88ce9e04f51523a4c87f056867ce04ccad02347d6b413663f6562275c1a",
+      "gzip": "5531c95282d626be03fb32022c5d7c61ad1313a12f494d673f9e144630c2f99d"
+    },
+    "capture_file": "captures/lab5/qp-200Hz.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-200Hz",
+    "channel_mode": "os-primary",
+    "tick": 200,
+    "target_mcu_ms": 180000
+  },
+  "qp-100Hz": {
+    "elf_sha256": "1158a25583a7670ca46457a3af009fd9cbbede8e6b5f2ae689f5b05a6d757074",
+    "firmware_hex_sha256": "e083fbfa5a6fcf528cb6aed8e74f532c91ad32ff8f3fbbd0a1f12cfa93b4bda5",
+    "uart_sha256": "7a5e96bff2c7a83ba231062b333d8222ed4977b68d246aabc3024f0e7ca6b5a9",
+    "captured_vcd": {
+      "raw": "ea8039d5a5e77ec55b34aba0858006eb4a5a4941d3974039cc251085a4f09999",
+      "gzip": "ad783abd2adb65d5670b48c823a7d845f3a7c97ed0f8751c49b7b2a947246302"
+    },
+    "capture_file": "captures/lab5/qp-100Hz.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-100Hz",
+    "channel_mode": "os-primary",
+    "tick": 100,
+    "target_mcu_ms": 180000
+  },
+  "diagnostic-01": {
+    "elf_sha256": "dd897860a223826252514243fc9a03a5fe689d7496c0c38e0f4bc36f66497b5b",
+    "firmware_hex_sha256": "5e2e5cc273e5d50859175c1042aeee1a1f1056b1498d25ff563641c1f0436c77",
+    "uart_sha256": "d651aa1fee731c4b78e7a4a38ae83ad98752a1f9fafa45e27dcc1db156cd9b5d",
+    "captured_vcd": {
+      "raw": "c356b39a168004c5c1f25020933e9cf624199a3abbc8fd8bb93631a6e756303a",
+      "gzip": "a53065f3f22b7ef370236b07166c0492b3ee3ea059fac5cb1434e9c7c943b423"
+    },
+    "capture_file": "captures/lab5/diagnostic-01.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-01",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-02": {
+    "elf_sha256": "22c529ddf9201aa29b983b71bbedd4ed5e36959d8c28aeb75b367f08cdae66f2",
+    "firmware_hex_sha256": "924a5ad76c1bdfeb92bf9908cc63cf182a6e564657f63f6a1fe072ce7d9c6ef1",
+    "uart_sha256": "c47cb1965a3bc02e2208921baa9128c06cc4bb3583c3e7b67e3f04fa7fbd03ce",
+    "captured_vcd": {
+      "raw": "fb1adb7ede7ab07fcefc3db88efdf14d97300a255736b814e778624abe469540",
+      "gzip": "d498f2f603e853e305ec9414ac88ff27059a7fc287242202da221a56ce72f334"
+    },
+    "capture_file": "captures/lab5/diagnostic-02.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-02",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-03": {
+    "elf_sha256": "6d91c98fc4ea2e8d7fdda5f0cb6f57dd403e2bdd54a6cd00c8d54d6abf32912a",
+    "firmware_hex_sha256": "46f3f6a4d7a7678ce79de79e6279d4c879c306fad4cf2ef1495fcdca414fbfdd",
+    "uart_sha256": "4d2dcd0c4774850a340ee23e01f46cc2fa6bd4bc03b552a8df877aaae973cc2e",
+    "captured_vcd": {
+      "raw": "0d25985bba9db57c20f1256ea54dc55836174a30e816df28e08ff0f4d68b01c9",
+      "gzip": "3086a39e6d1423ed0c82335497e1799be74e306260d45890a45a6628086b21ff"
+    },
+    "capture_file": "captures/lab5/diagnostic-03.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-03",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-04": {
+    "elf_sha256": "1a5cdbb3011f9d04c21b034b63ebb02674cb36a58efb4619630b36f340ce0fac",
+    "firmware_hex_sha256": "1f0b8e9d836c146c125c5768fe09258e2dade52aa1f56093d471f86096390fdf",
+    "uart_sha256": "63657a880b09302e826737cd56d9a3de7f6149036344af45c420b4cc49dad88b",
+    "captured_vcd": {
+      "raw": "31fc9317588f4c1fb80dd8c132f26097bcc46f44f253a9f15078e2a7fef9a85e",
+      "gzip": "e78656ea5ad7fe61b6da74a2f00706060476d353f967ed74d6fb6d389f7408f1"
+    },
+    "capture_file": "captures/lab5/diagnostic-04.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-04",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-05": {
+    "elf_sha256": "74552e1b5bbe3fa95a255c9e194b9bba5c6ceee364cbcb09137d7cef7e926680",
+    "firmware_hex_sha256": "fe2a6e603a55a846574c29816a995f9de3dff247a7c9fc4f87d79738c4bfbce0",
+    "uart_sha256": "fc0eeb7e271955b87516852c90a46b7339aeec86434318600ff24e7266942904",
+    "captured_vcd": {
+      "raw": "b9ea630adcaa5a9a540fd51abdc3f448e10c8f80a5a824f55d50ef4c3fb5da1b",
+      "gzip": "ad5f11ce44f0b6c365c86adb08cb89f293bc2428e96bb41243d83e9b0b4030fd"
+    },
+    "capture_file": "captures/lab5/diagnostic-05.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-05",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-06": {
+    "elf_sha256": "ca75bf3350ee616b0455a9d8090212bab7aa15893661ceb5f52da955efbf01e3",
+    "firmware_hex_sha256": "29456cd79fa042fac3d54130f076e15668cd16df6fe867b34db3dd70c88c8e6e",
+    "uart_sha256": "3fec4344212b822f86176a5c05e85c94054b445ad49e46ac70ae6bc95a4889c6",
+    "captured_vcd": {
+      "raw": "f00efa1bfa39eabe50f73ec376567a024c179ffb236a565237623b363736368e",
+      "gzip": "754d8f7aa2bfe332f5f4bfdd708bda53223d5ef139468fa7ce5086fdbba6d87c"
+    },
+    "capture_file": "captures/lab5/diagnostic-06.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-06",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-07": {
+    "elf_sha256": "d248a13e6200129b49b6605fc3b6a27af3b62014757b9b7b17f5cf440262da99",
+    "firmware_hex_sha256": "b2cad4a457931bd10c58b3ce07c34a55b5e4b24acfe88c2d092988ed2a32abdd",
+    "uart_sha256": "2fabeaa3db99363f5aedbff6678b128ef5fab796d778f1ce8536562ceb2492e9",
+    "captured_vcd": {
+      "raw": "289e4744b9b4c140c0759a5594db8e3b89c7db72c39b25fa2d5f81e46e97ca17",
+      "gzip": "9368710711519845f55708cadc0a1aa7baf1a854f5e0452f99fe5c237be2ce0f"
+    },
+    "capture_file": "captures/lab5/diagnostic-07.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-07",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-08": {
+    "elf_sha256": "e520c7ab153fa684fd11a3677f5f25858008bf0d2dffb843b7eb4a82ecdd5485",
+    "firmware_hex_sha256": "9951e201aee5eb860d4036444569d004ce8dcf7cffbb682e75170bc115002529",
+    "uart_sha256": "2c07c3ff98ea7c10c559ac4d735895ec32f6ba6af44bc83fcbe480a93ccdcf56",
+    "captured_vcd": {
+      "raw": "abcbab8b407031d1b5b2704ce0e1ee41a24385409d7b06372697e9fc4e124e8f",
+      "gzip": "9e295598cc2471f03e90e2dc29d6eeb2df9832ed2b75704333f33131ebb05d1d"
+    },
+    "capture_file": "captures/lab5/diagnostic-08.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-08",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-09": {
+    "elf_sha256": "b847a8149c2a18a56f21c72b60a93886a5ee92330e3d70f03d3dd3d3b85308dd",
+    "firmware_hex_sha256": "9853c035a04cdd4916098b982bfa4e9ce080bab67f4eddc6534b86ed1dedd587",
+    "uart_sha256": "58d562be74f0bea70eb67172dfb2c27224156c442b2824e743acd28618c8ab58",
+    "captured_vcd": {
+      "raw": "f5bdbf44ced87a2f643df3151a4cc946a65d66b43aa595a07d78b7c90c191b76",
+      "gzip": "d28b71ca2d5dccebe7a43e6a8b664dec76bcbb9cbb84585e85bcfdd4fdd0df01"
+    },
+    "capture_file": "captures/lab5/diagnostic-09.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-09",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-10": {
+    "elf_sha256": "5ce6b9a588ab5eebe3bc62a49cbd85e0eec86e6d48fbdc102b8dea3dfed563d0",
+    "firmware_hex_sha256": "ce5617712a4dad22710f30114ef8e948b9d2c7361c1e9e1902201f227b21171b",
+    "uart_sha256": "470dd8483d8edc38eac1e1c0d89b9d1b280eb107c35fed1b8168601bf18d05aa",
+    "captured_vcd": {
+      "raw": "17295b2adf34d9f0c8c288111fd4e5e0112f2f2c160e82bd2b5095e4a20d0a8d",
+      "gzip": "3c4fd1f993a54e59e01ecdc039f0c3f186f18ced83853b41bdf56a6095c05004"
+    },
+    "capture_file": "captures/lab5/diagnostic-10.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-10",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-11": {
+    "elf_sha256": "77c015f95412687daeb69d653b8faa8c9988857174d4676b8f56fc97aaf96492",
+    "firmware_hex_sha256": "ae8b9b73648db10395ca7d4cbd50f79039968bd788ccb8dfa1a8d96123ce5137",
+    "uart_sha256": "845c380e67e1a1669b2cca791f9c62589e97af58d0062bd9586365547a4ede9b",
+    "captured_vcd": {
+      "raw": "5a452118f4d173950d0daeb4bc41c601c322dc94701f486bc39e787d1950c932",
+      "gzip": "9a4fe17af727c466932073a88a9d8942de97bf7d9b8aa91317e840d0f453775e"
+    },
+    "capture_file": "captures/lab5/diagnostic-11.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-11",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-12": {
+    "elf_sha256": "904bb665f149939753007b89f45e6376b9fe0d952e4ca12be682f7b6e268f109",
+    "firmware_hex_sha256": "1387f6532de8f73df578ea79df072e4bb779ee0a02c6db873692f012ee594fff",
+    "uart_sha256": "c76dfeda691221c214c813bb82af07b07485d9143992bbcaac83e9dcf432a4d2",
+    "captured_vcd": {
+      "raw": "caf828f79ed0e2306cfd3fdf003938d3b52bfde0365ce379b56a6dba4a1ebbbc",
+      "gzip": "a43547e921bdb0b86c219d1ddb6b673ddcf9ff5330114abcd0e27ebc563f50ee"
+    },
+    "capture_file": "captures/lab5/diagnostic-12.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-12",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-13": {
+    "elf_sha256": "1754a90f3bf7a4954a680fb420ef4ba219ea9cc7f0cd0ef42aabe89f48d15a5c",
+    "firmware_hex_sha256": "14e0da70bf84230218f28ca9e859577cb0bdca2a0c6b9e40f4fa4f0ad4d5625b",
+    "uart_sha256": "f495eb81e3522551d1632e0b7653db586c32a6e1ac2c1f7a5c7caddef9b62c18",
+    "captured_vcd": {
+      "raw": "703551507a31518e99dfe8ba5d22dcafd4f8fc949676712f59ce487f1df5c050",
+      "gzip": "00927164c48674e3eab55cbfa03563123db784c8d3ba7aeaa9fffbda15206eea"
+    },
+    "capture_file": "captures/lab5/diagnostic-13.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-13",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "marker-1": {
+    "elf_sha256": "fef4042c913c370f8c70a010303667d808f57ed2814022702271493025998a20",
+    "firmware_hex_sha256": "3a2ee8433063e8a362b78a007c8628f19dcdcc92d102ecd34a4993e603a428f4",
+    "uart_sha256": "8b610baf69707989cc87c6c74f225d51687be0e339e5975bbae49c569e24e628",
+    "captured_vcd": {
+      "raw": "7fefb755f3c0d9e829497e709ac2e8dd08a56ac3b4667ee0e4a65ae6178d2905",
+      "gzip": "06fabd48291d2c7b59a58492a398f078ab4de977d257b1164644fa9cb81abe7b"
+    },
+    "capture_file": "captures/lab5/marker-1.vcd.gz",
+    "metrics_folder": "metrics/lab5/marker-1",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "marker-2": {
+    "elf_sha256": "b0d05ba7b4cba3c43264b75606206505b7dde4efc6dad4ad8dbab4b258d06b4e",
+    "firmware_hex_sha256": "5837afaf377e58bc93d6d23ca465574621d947be87559e7ced00fc8cb5029d0b",
+    "uart_sha256": "c47cb1965a3bc02e2208921baa9128c06cc4bb3583c3e7b67e3f04fa7fbd03ce",
+    "captured_vcd": {
+      "raw": "d95c8af843445cda2dff453f1519071c2b0ce5f0be06c131caba4e3f2789f6ee",
+      "gzip": "cd0e5432656fc81b2820334ab5538dc634554134a861715d3cd4338c1ad793ff"
+    },
+    "capture_file": "captures/lab5/marker-2.vcd.gz",
+    "metrics_folder": "metrics/lab5/marker-2",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "marker-3": {
+    "elf_sha256": "62eb7b12a6baafd139a26da5adb262b91167bc2eac5b84fc5a79cea4b5b4392f",
+    "firmware_hex_sha256": "30b70fa6672fb5972a6ddd5b37f06b43163a76f6b3a5bbcf024964ede9528c22",
+    "uart_sha256": "4d2dcd0c4774850a340ee23e01f46cc2fa6bd4bc03b552a8df877aaae973cc2e",
+    "captured_vcd": {
+      "raw": "b4b84eaf56f28d013748ae6a63fa8941599d869d01911adb3d52e305557e4187",
+      "gzip": "727322dbd8d349a5a05e436e1c45be673403f3f32ae76c1721ec0eea81b826a4"
+    },
+    "capture_file": "captures/lab5/marker-3.vcd.gz",
+    "metrics_folder": "metrics/lab5/marker-3",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "diagnostic-16": {
+    "elf_sha256": "b5abb402b8d5ae6456bf007a78be20a3befaf81a27f303b5050b41b4b65bec16",
+    "firmware_hex_sha256": "9606d850541c954808b42af75a27bbca4ba581ca9bfac8bd4ba5c52532d26473",
+    "uart_sha256": "6527fcfccfdd8914c105937b7c98fc869f71d2d105117cc71d6b88dc83ec2d52",
+    "captured_vcd": {
+      "raw": "202070988d1ff429d3333aebbb49c25ec5960999b96b93f71f2f6ca8e66a075e",
+      "gzip": "667746bf562a5665884bc3f19c8d21b173f916c1e29f7720eb9300948801f26b"
+    },
+    "capture_file": "captures/lab5/diagnostic-16.vcd.gz",
+    "metrics_folder": "metrics/lab5/diagnostic-16",
+    "channel_mode": "os-primary",
+    "tick": 1000,
+    "target_mcu_ms": 0
+  },
+  "qp-owner": {
+    "elf_sha256": "4b80b471e7f8a2cf3bb6a4c105776ffd09a3bbb71ab13bac5ec5523924b20173",
+    "firmware_hex_sha256": "adc2eb20c2edede5dc9199299bbbcdcf840466389eb725c96f877f0dc8b878e8",
+    "uart_sha256": "1d2e716e367f801cabb5921b230d43a935de5aa9a9618f3790c963d772b04158",
+    "captured_vcd": {
+      "raw": "13c06fab92e32fa9b4256d1ee6714e01fc5f1989c909f76ada4743a00ced7121",
+      "gzip": "78494739608c4434e44403eda56163a9018f06c0df2763c08ec6ba403a8a2383"
+    },
+    "capture_file": "captures/lab5/qp-owner.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-owner",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 145000
+  },
+  "qp-mutex": {
+    "elf_sha256": "2b2755b20e09ec0b532f054b862703af5da854583e22e668b29426da06d6623d",
+    "firmware_hex_sha256": "4aea24c5acf8d4bb8b0a0ff9b3300f14a01135bf6c6bf87ce44745d8652b596f",
+    "uart_sha256": "096731cb83d191f28ae22caebb663b9f3fe7aeef227f1b520a1546452e5d9543",
+    "captured_vcd": {
+      "raw": "978d90b914518b790e3b333500e26a8fc719c6ce9419035ddc7e9a4d07ab64eb",
+      "gzip": "dc4893603bc331c7781aaec0a143cc3ea94dfbc09492c530193b32a1172fec83"
+    },
+    "capture_file": "captures/lab5/qp-mutex.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-mutex",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 145000
+  },
+  "qp-fr-v5-no-erase": {
+    "elf_sha256": "c24d15d5cef8b07c1a5e625cfaaf12b7838d3f9f3635daa82f716e6ebe9e9f3f",
+    "firmware_hex_sha256": "3ca118483385f1c68a0753400db32731172d69eb34cc250c01fed10eb93a6894",
+    "uart_sha256": "234d7fd6896a761217d2bb1d1fd921a4235fa3fab4f0fc6308e1679efee24063",
+    "captured_vcd": {
+      "raw": "1a66c8d21dd5356316384c44a90bac66bc3cefb336b2df6246b76b8ef197a9e6",
+      "gzip": "179f3b6c4d4a97272d47ce69b5b655112d6764befbd0cec410c168f431aee3a9"
+    },
+    "capture_file": "captures/lab5/qp-fr-v5-no-erase.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-fr-v5-no-erase",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 47000
+  },
+  "qp-fr-protocol": {
+    "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+    "firmware_hex_sha256": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+    "uart_sha256": "40a7fa35279aaa145ab48fd50810c3a3e1c209d219912518ce6b59a8500ff537",
+    "captured_vcd": {
+      "raw": "350a0304e2958be1013349e4dec21cdc8383f2f61ff7dec09079b9b8ff5db68e",
+      "gzip": "a577b46cdf2a919f15b1c6f020cd2b0b756cb48ba08902af61ad461b13296c16"
+    },
+    "capture_file": "captures/lab5/qp-fr-protocol.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-fr-protocol",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 47000
+  },
+  "qp-v5-S3": {
+    "elf_sha256": "c24d15d5cef8b07c1a5e625cfaaf12b7838d3f9f3635daa82f716e6ebe9e9f3f",
+    "firmware_hex_sha256": "3ca118483385f1c68a0753400db32731172d69eb34cc250c01fed10eb93a6894",
+    "uart_sha256": "65ffc28d909e296fdebd4f4b1ed3e6a8294594d46de31880db5d6d3bff3b38b6",
+    "captured_vcd": {
+      "raw": "1a9c324a61120b19c8299ec200e12c4cd0c053ee82698e25811df36261a0b570",
+      "gzip": "f4385922c92fb12da73d9be7bcf4e2bea67fc9b37b660e016b14563abdae4dea"
+    },
+    "capture_file": "captures/lab5/qp-v5-S3.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v5-S3",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 750000
+  },
+  "qp-v5-S1": {
+    "elf_sha256": "c24d15d5cef8b07c1a5e625cfaaf12b7838d3f9f3635daa82f716e6ebe9e9f3f",
+    "firmware_hex_sha256": "3ca118483385f1c68a0753400db32731172d69eb34cc250c01fed10eb93a6894",
+    "uart_sha256": "7225b8789091c38dc6750b00ea0e19823aa8689b1d6a78535b791cd88877bdd2",
+    "captured_vcd": {
+      "raw": "5390b85740682d7b91a8a0b5be173a363c87ada5d7f09f8ecb0c594785fbfe9b",
+      "gzip": "da5c0a6a471969ac1fff46b341347c81f5f4264a1b5a8b8875be997b3707bdc5"
+    },
+    "capture_file": "captures/lab5/qp-v5-S1.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v5-S1",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 310000
+  },
+  "qp-v5-rehearsal": {
+    "elf_sha256": "c24d15d5cef8b07c1a5e625cfaaf12b7838d3f9f3635daa82f716e6ebe9e9f3f",
+    "firmware_hex_sha256": "3ca118483385f1c68a0753400db32731172d69eb34cc250c01fed10eb93a6894",
+    "uart_sha256": "9b01ca5459266901dfd53cc9035a5cd6365270427ca656a6aacb92e6fa9b7b68",
+    "captured_vcd": {
+      "raw": "772b87b3be2e5c475553be1a6ecb69d07e1771de87886e80c1dc365789975821",
+      "gzip": "e3938b07b3c2613496f497708f954b16a3589402535361abd7e50a00603622bb"
+    },
+    "capture_file": "captures/lab5/qp-v5-rehearsal.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v5-rehearsal",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 240000
+  },
+  "qp-v5-fr": {
+    "elf_sha256": "c24d15d5cef8b07c1a5e625cfaaf12b7838d3f9f3635daa82f716e6ebe9e9f3f",
+    "firmware_hex_sha256": "3ca118483385f1c68a0753400db32731172d69eb34cc250c01fed10eb93a6894",
+    "uart_sha256": "b1438cbfe41a9b9bf77d43e1d232b7c3d132f2d18c82712bc08e07fef69bc792",
+    "captured_vcd": {
+      "raw": "7cb2e3036658fff0eede84a7adbe5a68e95de1e5d9740599d0660dd69abc4be2",
+      "gzip": "082399cf84ada2ad11a4b7174d421cd97c7386c49aeafb6c644d1b8dc82f4d02"
+    },
+    "capture_file": "captures/lab5/qp-v5-fr.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v5-fr",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 47000
+  },
+  "qp-v7-S3": {
+    "elf_sha256": "3290bd22782c49bfdc9469ae5465af76fffb178dc34ae7159ac527deeacad6b2",
+    "firmware_hex_sha256": "56d85f84dbd67dd65d4ab6d41c14c2258f4e09ca801e3461adfb52636faf7a69",
+    "uart_sha256": "0b0b81245b0f86e27a66daace1445ba3d3df8f166b29569f08439acf428ae595",
+    "captured_vcd": {
+      "raw": "7557d97338f10510d97112819e7148d8657deb09bd9b97fa3807f9add9229270",
+      "gzip": "0ab6a4562fdc24b745c56620e507085df5289b67e0b3b706c6d79461d57fac65"
+    },
+    "capture_file": "captures/lab5/qp-v7-S3.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v7-S3",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 750000
+  },
+  "qp-v7-S1": {
+    "elf_sha256": "3290bd22782c49bfdc9469ae5465af76fffb178dc34ae7159ac527deeacad6b2",
+    "firmware_hex_sha256": "56d85f84dbd67dd65d4ab6d41c14c2258f4e09ca801e3461adfb52636faf7a69",
+    "uart_sha256": "f74113457a98438025646c54b32e95ab4225637cbd83fa5bc71f0c0978e362d3",
+    "captured_vcd": {
+      "raw": "cb997ea3b0638917b2968e7df92b13928980055def0b066413580caf08a28dcb",
+      "gzip": "b19b8d063c88d66f3a32232e974d4a7e56566f9625458df8033b2f9777fcb021"
+    },
+    "capture_file": "captures/lab5/qp-v7-S1.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v7-S1",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 310000
+  },
+  "qp-v7-rehearsal": {
+    "elf_sha256": "3290bd22782c49bfdc9469ae5465af76fffb178dc34ae7159ac527deeacad6b2",
+    "firmware_hex_sha256": "56d85f84dbd67dd65d4ab6d41c14c2258f4e09ca801e3461adfb52636faf7a69",
+    "uart_sha256": "d1f73733f8f3fcf1dd7c46ed58e6a8ca1047b3add498a42c02821c12cc99e255",
+    "captured_vcd": {
+      "raw": "661c187f009132ba3314426210caac140cf5f250d43e9ee6fc70c025b549bf8f",
+      "gzip": "162cd85715d03ab3dabb85adf757078956ac7d694f4803719ffe8d43499b7c7e"
+    },
+    "capture_file": "captures/lab5/qp-v7-rehearsal.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v7-rehearsal",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 240000
+  },
+  "qp-v7-fr": {
+    "elf_sha256": "3290bd22782c49bfdc9469ae5465af76fffb178dc34ae7159ac527deeacad6b2",
+    "firmware_hex_sha256": "56d85f84dbd67dd65d4ab6d41c14c2258f4e09ca801e3461adfb52636faf7a69",
+    "uart_sha256": "82998e3cc8a00254417f8db6a3f88ec8d73bafe74c0358e27a7d361d956a2b77",
+    "captured_vcd": {
+      "raw": "991b79488e4e5393ffbf9ad364f807ab2164639880bc70c104c4af99a9b69e36",
+      "gzip": "2f94a1623dbae4c0fdc134b3d18ec9249c2edd8157f26d0e625020187271d1db"
+    },
+    "capture_file": "captures/lab5/qp-v7-fr.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-v7-fr",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 47000
+  },
+  "pool-first-fr": {
+    "elf_sha256": "bb20dbb9829fd3c274e8182eef97c111a1db106f0ace4a857c13446c8aa6d0d9",
+    "firmware_hex_sha256": "221268449deff12add69c9d87d3ca8a500df773930f00afd53cd6ee58c319cda",
+    "uart_sha256": "5b8abaeef7f38856d084afcd364f1c11b05cf9e43a96de0b30e85ee81780a271",
+    "captured_vcd": {
+      "raw": "1aaef852504fcd1b6851d55605320929922dd89e6f7936738273315fd3e4f4ac",
+      "gzip": "29009f580a9c97d603ef96ff1246c234873d9816065d5b45131359deb095865a"
+    },
+    "capture_file": "captures/lab5/pool-first-fr.vcd.gz",
+    "metrics_folder": "metrics/lab5/pool-first-fr",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 47000
+  },
+  "pool-first-s1": {
+    "elf_sha256": "bb20dbb9829fd3c274e8182eef97c111a1db106f0ace4a857c13446c8aa6d0d9",
+    "firmware_hex_sha256": "221268449deff12add69c9d87d3ca8a500df773930f00afd53cd6ee58c319cda",
+    "uart_sha256": "5b8abaeef7f38856d084afcd364f1c11b05cf9e43a96de0b30e85ee81780a271",
+    "captured_vcd": {
+      "raw": "8d1c84b659dd44ecd251ab6646417b13d7d4b982b51a4e2d398391a87b078b09",
+      "gzip": "ee64ed85834729932dbe721bfcf7cae6df4caa28604f5e54bd91d6e5d5652832"
+    },
+    "capture_file": "captures/lab5/pool-first-s1.vcd.gz",
+    "metrics_folder": "metrics/lab5/pool-first-s1",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 310000
+  },
+  "slot-first-fr": {
+    "elf_sha256": "2bf8a978ea4ed61bab622a6f27c6bda917a07db4a4d58efa1f25eb020ddae4f8",
+    "firmware_hex_sha256": "94ba2e34055c2f7c6820f345a19cff40e0577e229d706b215ca09b8e5025c1d8",
+    "uart_sha256": "1ded739c76cb43a009c41487ca1f3d70d13990a8e7ce71a82cdf47c11225a01a",
+    "captured_vcd": {
+      "raw": "bf45d23c1d52f556ebb64cf6073354cf20a15f166f5e946167f915acc3d78e3d",
+      "gzip": "4d2cf31fa3a3a5fd27fc376f04e3e2670f078ffff294bc4f6fc405e5ecb0d1ff"
+    },
+    "capture_file": "captures/lab5/slot-first-fr.vcd.gz",
+    "metrics_folder": "metrics/lab5/slot-first-fr",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 47000
+  },
+  "slot-first-s3": {
+    "elf_sha256": "2bf8a978ea4ed61bab622a6f27c6bda917a07db4a4d58efa1f25eb020ddae4f8",
+    "firmware_hex_sha256": "94ba2e34055c2f7c6820f345a19cff40e0577e229d706b215ca09b8e5025c1d8",
+    "uart_sha256": "bf3baec722976e7df84780c4dbfb9b2e65a5174bbcd130df5d8e7a112d9722b1",
+    "captured_vcd": {
+      "raw": "cad9ead307115057509c4f248b2a908fa70085824245a464ebfdeafb6aabf84c",
+      "gzip": "e4e4b31ae03265cfacfb83756ef2c7b4c3c185ac53399c42f0a836596881badc"
+    },
+    "capture_file": "captures/lab5/slot-first-s3.vcd.gz",
+    "metrics_folder": "metrics/lab5/slot-first-s3",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 750000
+  },
+  "control-v7-owner": {
+    "elf_sha256": "c7720433ef0c8c43862acf9745d6c81ba4476876f825867f20a3ca4ca3fe4658",
+    "firmware_hex_sha256": "74f70ef4136a3479eddc910601877c9e9f3027058bb64cf519ec22ebb2b543a1",
+    "uart_sha256": "b265fcf3255cf3842c0ec0f2c8df5631aef0231fba5fd77819c3db0fec0ead36",
+    "captured_vcd": {
+      "raw": "3ea208a8c47e13ed64c9b606abb293535302b66999b90250cc657c620d19e523",
+      "gzip": "c3e9f822f712cebee638f5e3bda7ac691673b76c9194d0b76f1610a4e39b8302"
+    },
+    "capture_file": "captures/lab5/control-v7-owner.vcd.gz",
+    "metrics_folder": "metrics/lab5/control-v7-owner",
+    "channel_mode": "application",
+    "tick": 1000,
+    "target_mcu_ms": 145000
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "vcd_end_s": 313.188337105,
+  "capture_end_s": 313.59786375,
+  "collector_window_clipped": true,
+  "metrics": {
+    "trig_a_width_us": {
+      "n": 2236,
+      "min": 13.575,
+      "avg": 14.064680232558139,
+      "max": 15.0,
+      "p99": 15.0
+    },
+    "echo_a_width_us": {
+      "n": 2236,
+      "min": 8999.975,
+      "avg": 9000.00102862254,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_a_period_us": {
+      "n": 2235,
+      "min": 139978.75,
+      "avg": 139997.09403803133,
+      "max": 140015.425,
+      "p99": 140012.35
+    },
+    "trig_b_width_us": {
+      "n": 2236,
+      "min": 13.525,
+      "avg": 14.058799194991055,
+      "max": 15.0,
+      "p99": 15.0
+    },
+    "echo_b_width_us": {
+      "n": 2236,
+      "min": 8999.975,
+      "avg": 9000.001140429338,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_b_period_us": {
+      "n": 2235,
+      "min": 139978.675,
+      "avg": 139997.08338926177,
+      "max": 140015.5,
+      "p99": 140012.8
+    },
+    "alternating_period_us": {
+      "n": 4471,
+      "min": 69980.0,
+      "avg": 69998.54700849921,
+      "max": 70022.3,
+      "p99": 70013.975
+    },
+    "export_duration_us": {
+      "n": 0
+    },
+    "zone_gpio_vs_mcu_offset_us": {
+      "n": 2,
+      "min": 4815.800000000047,
+      "avg": 4815.900000000023,
+      "max": 4816.0,
+      "p99": 4816.0
+    },
+    "reply_wire_us": {
+      "n": 3,
+      "min": 1869.4444444580079,
+      "avg": 163414.55277778688,
+      "max": 258066.21944444466,
+      "p99": 258066.21944444466
+    },
+    "reply_first_line_us": {
+      "n": 3,
+      "min": 8129.8,
+      "avg": 169995.55000000002,
+      "max": 264620.275,
+      "p99": 264620.275
+    },
+    "reply_mcu_us": {
+      "n": 3,
+      "min": 0,
+      "avg": 161666.66666666666,
+      "max": 257000,
+      "p99": 257000
+    },
+    "reply_wire_minus_mcu_us": {
+      "n": 3,
+      "min": 1066.219444444665,
+      "avg": 1747.8861111202302,
+      "max": 2307.994444458018,
+      "p99": 2307.994444458018
+    }
+  },
+  "zone_pairs": [
+    {
+      "gpio_vcd_ns": 471816000,
+      "uart_vcd_ns": 474225250,
+      "mcu_us": 467000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4816.0
+    },
+    {
+      "gpio_vcd_ns": 541815800,
+      "uart_vcd_ns": 544243250,
+      "mcu_us": 537000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4815.800000000047
+    }
+  ],
+  "validated_ordinal_zone_alignment": false,
+  "command_pairs": [
+    {
+      "command": "status",
+      "rx_newline_start_ns": 5001041725,
+      "ack_start_ns": 5259194750,
+      "wire_reply_us": 258066.21944444466,
+      "wire_first_line_us": 264620.275,
+      "mcu_reply_us": 257000
+    },
+    {
+      "command": "stats",
+      "rx_newline_start_ns": 308000434050,
+      "ack_start_ns": 308002390300,
+      "wire_reply_us": 1869.4444444580079,
+      "wire_first_line_us": 8129.8,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 308001041725,
+      "ack_start_ns": 308231436525,
+      "wire_reply_us": 230307.99444445802,
+      "wire_first_line_us": 237236.575,
+      "mcu_reply_us": 228000
+    }
+  ],
+  "distance_changes": [],
+  "export_wire": [],
+  "independent_period_comparison": {
+    "MCU_period": {
+      "name": "ping",
+      "n": 4398,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "VCD_same_releases_us": {
+      "n": 4398,
+      "min": 69980.125,
+      "avg": 69998.54365620737,
+      "max": 70022.3,
+      "p99": 70013.8
+    }
+  },
+  "limits": [
+    "VCD1ns event quantization is not physical sampling resolution.",
+    "wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.",
+    "Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay."
+  ],
+  "tx_bytes": 33922,
+  "rx_bytes": 27,
+  "tx_boots": 1
+}

@@ -1,0 +1,5 @@
+digraph G {graph [bgcolor="white",pad=.1,nodesep=.28,ranksep=.38];node [shape=box,style="rounded",fontname="Arial",fontsize=13]; edge [fontname="Arial",fontsize=10];rankdir=LR;
+irq[label="EXTI / USART2"];range[label="Range · p3\nA/B, ADC, маршрут"];climate[label="Climate · p2\nGPIO I²C, BMP180"];ledger[label="Ledger · p1\nUART, журнал"];
+irq->range[label=" комірка ECHO "];irq->ledger[label=" RX_LINE "];
+climate->range[label=" TEMP_RESULT "];climate->ledger[label=" TEMP_RESULT "];
+range->ledger[label=" FRAME, ROUTE_RESULT "];ledger->range[label=" RESET_COUNTS "];}

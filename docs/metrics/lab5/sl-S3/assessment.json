@@ -1,0 +1,93 @@
+{
+  "valid": true,
+  "errors": [],
+  "elf_sha256": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+  "mcu_elapsed_ms": 752085,
+  "boot": [
+    "BOOT product=LaneLedger lab=3 build=ac494d636571-common mcu=C031C6 sysclk=48000000 timer=HAL-ms-common records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 752.24821383,
+  "periods": {
+    "alternating_period_us": {
+      "n": 10034,
+      "min": 69010.95,
+      "avg": 74951.97651734104,
+      "max": 1058773.15,
+      "p99": 100394.75
+    },
+    "trig_a_period_us": {
+      "n": 5017,
+      "min": 139006.875,
+      "avg": 149903.95303468208,
+      "max": 1321665.225,
+      "p99": 249928.275
+    },
+    "trig_b_period_us": {
+      "n": 5016,
+      "min": 139003.85,
+      "avg": 149904.94452751198,
+      "max": 1624058.225,
+      "p99": 252200.8
+    },
+    "reply_first_line_us": {
+      "n": 256,
+      "min": 6918.8,
+      "avg": 14428.466796875,
+      "max": 118308.85,
+      "p99": 81568.125
+    },
+    "reply_mcu_us": {
+      "n": 256,
+      "min": 0,
+      "avg": 7093.75,
+      "max": 111000,
+      "p99": 73000
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 16992,
+      "min_us": 39000,
+      "avg_us": 44011,
+      "max_us": 1144000,
+      "late_us": 1104000,
+      "missed": 961
+    },
+    "ping": {
+      "name": "ping",
+      "n": 9974,
+      "min_us": 69000,
+      "avg_us": 74978,
+      "max_us": 1058000,
+      "late_us": 988000,
+      "missed": 504
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 736,
+      "min_us": 999000,
+      "avg_us": 1015052,
+      "max_us": 1999000,
+      "late_us": 999000,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 166000,
+    "B": 257000,
+    "A": 2007000,
+    "bmp": 2208000
+  },
+  "last_mem": {
+    "t_ms": 748113,
+    "stack": 944,
+    "stack_reserved": 2048,
+    "heap_arena": 1032,
+    "heap_used": 1032,
+    "load_permille": 252,
+    "rx_drop": 40532,
+    "ore": 0
+  }
+}

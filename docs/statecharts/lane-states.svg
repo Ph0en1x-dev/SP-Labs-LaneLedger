@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 419"><rect width="100%" height="100%" fill="white"/>
+<rect x="2" y="3" width="476" height="125" rx="5" fill="none" stroke="#252525" stroke-width=".8"/>
+<text x="240" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#161616">Range · active</text>
+<rect x="15" y="37" width="57" height="45" rx="7" fill="none" stroke="#252525" stroke-width=".8"/>
+<rect x="408" y="37" width="57" height="45" rx="7" fill="none" stroke="#252525" stroke-width=".8"/>
+<text x="43" y="63" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#161616">idle</text>
+<text x="436" y="63" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#161616">wait</text>
+<polyline points="72,48 408,48 403,45 408,48 403,51" fill="none" stroke="#252525" stroke-width="1"/>
+<text x="240" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">TRIGGER / запуск обраної зони</text>
+<polyline points="408,76 72,76 77,73 72,76 77,79" fill="none" stroke="#252525" stroke-width="1"/>
+<text x="240" y="71" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">EXPIRE / прийнято ECHO або спливли 30 мс</text>
+<text x="240" y="99" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">wait: якщо ECHO ще немає, наступна перевірка через 5 мс.</text>
+<text x="240" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#161616">TRIGGER у wait та EXPIRE в idle не змінюють стан.</text>
+<rect x="2" y="133" width="476" height="125" rx="5" fill="none" stroke="#252525" stroke-width=".8"/>
+<text x="240" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#161616">Climate · GPIO I²C</text>
+<rect x="15" y="167" width="57" height="45" rx="7" fill="none" stroke="#252525" stroke-width=".8"/>
+<rect x="408" y="167" width="57" height="45" rx="7" fill="none" stroke="#252525" stroke-width=".8"/>
+<text x="43" y="193" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#161616">idle</text>
+<text x="436" y="193" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#161616">wait</text>
+<polyline points="72,178 408,178 403,175 408,178 403,181" fill="none" stroke="#252525" stroke-width="1"/>
+<text x="240" y="173" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">REQUEST_TEMP / успішний старт BMP</text>
+<polyline points="408,206 72,206 77,203 72,206 77,209" fill="none" stroke="#252525" stroke-width="1"/>
+<text x="240" y="201" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">CONVERTED / читання після 7 мс</text>
+<text x="240" y="229" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">idle: помилка обміну → повідомлення з ознакою fallback.</text>
+<text x="240" y="246" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#161616">У wait повторний REQUEST_TEMP, в idle пізній CONVERTED ігноруються.</text>
+<rect x="2" y="263" width="476" height="125" rx="5" fill="none" stroke="#252525" stroke-width=".8"/>
+<text x="240" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#161616">Ledger · active</text>
+<rect x="15" y="297" width="57" height="45" rx="7" fill="none" stroke="#252525" stroke-width=".8"/>
+<rect x="408" y="297" width="57" height="45" rx="7" fill="none" stroke="#252525" stroke-width=".8"/>
+<text x="43" y="323" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#161616">idle</text>
+<text x="436" y="323" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#161616">writing</text>
+<polyline points="72,308 408,308 403,305 408,308 403,311" fill="none" stroke="#252525" stroke-width="1"/>
+<text x="240" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">ROUTE_RESULT або дозволене стирання</text>
+<polyline points="408,336 72,336 77,333 72,336 77,339" fill="none" stroke="#252525" stroke-width="1"/>
+<text x="240" y="331" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">WRITE_POLL / завершення чи помилка</text>
+<text x="240" y="359" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">writing: наступна порція після перевірки стану Flash.</text>
+<text x="240" y="376" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#161616">У writing новий маршрут отримує помилку; WRITE_POLL в idle ігнорується.</text>
+<text x="240" y="409" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" fill="#161616">Початковий стан кожного AO — idle. Окремих дій entry та exit немає.</text>
+</svg>

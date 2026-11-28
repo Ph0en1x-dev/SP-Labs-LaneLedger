@@ -1,0 +1,55 @@
+{
+  "valid": false,
+  "errors": [
+    "fatal firmware diagnostic",
+    "MCU interval 0 < 310000",
+    "missing final stats/memory",
+    "firmware_fatal",
+    "Insufficient independent TRIG A pulses",
+    "Insufficient independent TRIG B pulses",
+    "Native UART trace did not cover the collector terminal row"
+  ],
+  "elf_sha256": "bb20dbb9829fd3c274e8182eef97c111a1db106f0ace4a857c13446c8aa6d0d9",
+  "mcu_elapsed_ms": 0,
+  "boot": [
+    "BOOT product=LaneLedger lab=5 build=lane-qp-v9 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 0.599673375,
+  "periods": {
+    "alternating_period_us": {
+      "n": 6,
+      "min": 69956.3,
+      "avg": 69999.5875,
+      "max": 70047.05,
+      "p99": 70047.05
+    },
+    "trig_a_period_us": {
+      "n": 3,
+      "min": 139997.075,
+      "avg": 139999.17500000002,
+      "max": 140003.35,
+      "p99": 140003.35
+    },
+    "trig_b_period_us": {
+      "n": 2,
+      "min": 139954.85,
+      "avg": 139996.83750000002,
+      "max": 140038.825,
+      "p99": 140038.825
+    },
+    "reply_first_line_us": {
+      "n": 0
+    },
+    "reply_mcu_us": {
+      "n": 0
+    }
+  },
+  "uart_timing": {},
+  "first_correct_us": {
+    "adc": 157000,
+    "A": 177000,
+    "bmp": 185000
+  },
+  "last_mem": null
+}

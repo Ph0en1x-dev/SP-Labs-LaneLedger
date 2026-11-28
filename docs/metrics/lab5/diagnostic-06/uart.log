@@ -1,0 +1,9 @@
+BOOT product=LaneLedger lab=5 experiment=6 build=lane-diag
+LIMIT irq_accept=0 irq_reject=0 pool_accept=1 pool_reject=1 pool_min=0
+TASK name=logger priority=1 state=0 runtime_ms=0 free_words=158 total_ms=169
+TASK name=IDLE priority=0 state=1 runtime_ms=151 free_words=107 total_ms=169
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=179 total_ms=169
+TASK name=sensor priority=3 state=2 runtime_ms=0 free_words=195 total_ms=169
+TASK name=medium priority=2 state=2 runtime_ms=0 free_words=163 total_ms=169
+OS tick_hz=1000 tick_calls=198 switches=8 heap_total=0 heap_free=0 heap_min=0
+DIAG done limit

@@ -1,0 +1,38 @@
+BOOT product=LaneLedger lab=5 experiment=10 build=lane-diag
+STACK sample=1 free_words=63
+STACK sample=2 free_words=24
+STACK sample=3 free_words=24
+STACK sample=4 free_words=24
+STACK sample=5 free_words=24
+STACK sample=6 free_words=24
+STACK sample=7 free_words=24
+STACK sample=8 free_words=24
+STACK sample=9 free_words=24
+STACK sample=10 free_words=24
+STACK sample=11 free_words=24
+STACK sample=12 free_words=24
+STACK sample=13 free_words=24
+STACK sample=14 free_words=24
+STACK sample=15 free_words=24
+STACK sample=16 free_words=24
+STACK sample=17 free_words=24
+STACK sample=18 free_words=24
+STACK sample=19 free_words=24
+STACK sample=20 free_words=24
+STACK sample=21 free_words=24
+STACK sample=22 free_words=24
+STACK sample=23 free_words=24
+STACK sample=24 free_words=24
+STACK sample=25 free_words=24
+STACK sample=26 free_words=24
+STACK sample=27 free_words=24
+STACK sample=28 free_words=24
+STACK sample=29 free_words=24
+STACK sample=30 free_words=24
+TASK name=logger priority=1 state=0 runtime_ms=0 free_words=177 total_ms=3160
+TASK name=IDLE priority=0 state=1 runtime_ms=3060 free_words=107 total_ms=3160
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=181 total_ms=3160
+TASK name=medium priority=2 state=2 runtime_ms=0 free_words=165 total_ms=3160
+TASK name=sensor priority=3 state=2 runtime_ms=90 free_words=24 total_ms=3160
+OS tick_hz=1000 tick_calls=3190 switches=126 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples

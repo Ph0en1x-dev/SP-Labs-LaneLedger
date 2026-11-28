@@ -1,0 +1,28 @@
+{
+  "capture": "captures/lab5/qp-1000Hz.vcd.gz",
+  "method": "PB3 plus 2×PB6, collapsed changes with equal nanosecond timestamp, two existing distinct levels of executing AO directly bracket a higher priority task; GPIO cannot identify the processed signal.",
+  "sample": [
+    [
+      10040194500,
+      3
+    ],
+    [
+      10040937400,
+      1
+    ],
+    [
+      10041137000,
+      3
+    ],
+    [
+      10042006000,
+      1
+    ]
+  ],
+  "tag_names": {
+    "0": "idle",
+    "1": "range",
+    "2": "climate",
+    "3": "ledger"
+  }
+}

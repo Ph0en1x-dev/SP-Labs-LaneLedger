@@ -1,0 +1,193 @@
+{
+  "normal": {
+    "planned": 60,
+    "n": 13,
+    "exact_during_active_export": 0,
+    "first_entry_during_active_export": 0,
+    "consistent_uart_fields": 13,
+    "observed_ms": {
+      "n": 13,
+      "min": 415,
+      "median": 555,
+      "max": 700,
+      "mean": 589.6153846153846
+    },
+    "signed_input_error_ms": {
+      "n": 13,
+      "min": -185,
+      "median": -45,
+      "max": 100,
+      "mean": -10.384615384615385
+    },
+    "signed_gpio_error_ms": {
+      "n": 13,
+      "min": -74.99455,
+      "median": -74.99112500000001,
+      "max": 70.00937499999998,
+      "mean": -8.069015384615401
+    },
+    "samples": [
+      {
+        "window": 1,
+        "dir": 1,
+        "result_ms": 415,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 415,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 489.99275,
+        "input_error_ms": -185,
+        "gpio_error_ms": -74.99275
+      },
+      {
+        "window": 2,
+        "dir": 2,
+        "result_ms": 560,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 560,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 489.99325,
+        "input_error_ms": -40,
+        "gpio_error_ms": 70.00675000000001
+      },
+      {
+        "window": 3,
+        "dir": 1,
+        "result_ms": 415,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 415,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 489.99455,
+        "input_error_ms": -185,
+        "gpio_error_ms": -74.99455
+      },
+      {
+        "window": 4,
+        "dir": 2,
+        "result_ms": 700,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 700,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.991875,
+        "input_error_ms": 100,
+        "gpio_error_ms": 70.00812499999995
+      },
+      {
+        "window": 5,
+        "dir": 1,
+        "result_ms": 555,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 555,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.991875,
+        "input_error_ms": -45,
+        "gpio_error_ms": -74.99187500000005
+      },
+      {
+        "window": 6,
+        "dir": 2,
+        "result_ms": 700,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 700,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.991125,
+        "input_error_ms": 100,
+        "gpio_error_ms": 70.00887499999999
+      },
+      {
+        "window": 7,
+        "dir": 1,
+        "result_ms": 555,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 555,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.991875,
+        "input_error_ms": -45,
+        "gpio_error_ms": -74.99187500000005
+      },
+      {
+        "window": 8,
+        "dir": 2,
+        "result_ms": 700,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 700,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.990625,
+        "input_error_ms": 100,
+        "gpio_error_ms": 70.00937499999998
+      },
+      {
+        "window": 9,
+        "dir": 1,
+        "result_ms": 555,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 555,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.991125,
+        "input_error_ms": -45,
+        "gpio_error_ms": -74.99112500000001
+      },
+      {
+        "window": 10,
+        "dir": 2,
+        "result_ms": 700,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 700,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.991875,
+        "input_error_ms": 100,
+        "gpio_error_ms": 70.00812499999995
+      },
+      {
+        "window": 11,
+        "dir": 1,
+        "result_ms": 555,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 555,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.992525,
+        "input_error_ms": -45,
+        "gpio_error_ms": -74.992525
+      },
+      {
+        "window": 12,
+        "dir": 2,
+        "result_ms": 700,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 700,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.991,
+        "input_error_ms": 100,
+        "gpio_error_ms": 70.00900000000001
+      },
+      {
+        "window": 13,
+        "dir": 1,
+        "result_ms": 555,
+        "export_active_on_first_entry": false,
+        "entry_difference_ms": 555,
+        "scripted_ms": 600,
+        "confirmed_gpio_ms": 629.99275,
+        "input_error_ms": -45,
+        "gpio_error_ms": -74.99275
+      }
+    ]
+  },
+  "export": {
+    "planned": 35,
+    "n": 0,
+    "exact_during_active_export": 0,
+    "first_entry_during_active_export": 0,
+    "consistent_uart_fields": 0,
+    "observed_ms": {
+      "n": 0
+    },
+    "signed_input_error_ms": {
+      "n": 0
+    },
+    "signed_gpio_error_ms": {
+      "n": 0
+    },
+    "samples": []
+  },
+  "method": "Exact single complete direction per 4000-ms input window. Entry offsets 400 and 1000 ms. Native PA4 edges classified using zone UART. Signed error = recorded transit minus reference."
+}

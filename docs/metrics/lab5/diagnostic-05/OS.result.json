@@ -1,0 +1,12 @@
+{
+  "reason": "diagnostic_terminal",
+  "finished_utc": "2026-11-26T22:47:54.831073+00:00",
+  "boot_count": 1,
+  "done": false,
+  "fatal": [
+    "FATAL qp=qf_port id=630"
+  ],
+  "elf_sha256": "74552e1b5bbe3fa95a255c9e194b9bba5c6ceee364cbcb09137d7cef7e926680",
+  "uart_sha256": "fc0eeb7e271955b87516852c90a46b7339aeec86434318600ff24e7266942904",
+  "note": "Timing from MCU/VCD only; wall timeout is an incomplete experiment."
+}

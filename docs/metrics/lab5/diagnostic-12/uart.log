@@ -1,0 +1,98 @@
+BOOT product=LaneLedger lab=5 experiment=12 build=lane-diag
+PROBE kind=log_done i=1 elapsed_ms=80 t_ms=237
+PROBE kind=alarm_wait i=1 elapsed_ms=79 t_ms=241
+ALARM pending=1
+PROBE kind=log_done i=2 elapsed_ms=80 t_ms=441
+PROBE kind=alarm_wait i=2 elapsed_ms=79 t_ms=445
+ALARM pending=1
+PROBE kind=log_done i=3 elapsed_ms=80 t_ms=645
+PROBE kind=alarm_wait i=3 elapsed_ms=79 t_ms=649
+ALARM pending=1
+PROBE kind=log_done i=4 elapsed_ms=80 t_ms=849
+PROBE kind=alarm_wait i=4 elapsed_ms=79 t_ms=853
+ALARM pending=1
+PROBE kind=log_done i=5 elapsed_ms=80 t_ms=1053
+PROBE kind=alarm_wait i=5 elapsed_ms=79 t_ms=1057
+ALARM pending=1
+PROBE kind=log_done i=6 elapsed_ms=80 t_ms=1257
+PROBE kind=alarm_wait i=6 elapsed_ms=79 t_ms=1261
+ALARM pending=1
+PROBE kind=log_done i=7 elapsed_ms=80 t_ms=1461
+PROBE kind=alarm_wait i=7 elapsed_ms=79 t_ms=1465
+ALARM pending=1
+PROBE kind=log_done i=8 elapsed_ms=80 t_ms=1665
+PROBE kind=alarm_wait i=8 elapsed_ms=79 t_ms=1669
+ALARM pending=1
+PROBE kind=log_done i=9 elapsed_ms=80 t_ms=1869
+PROBE kind=alarm_wait i=9 elapsed_ms=79 t_ms=1873
+ALARM pending=1
+PROBE kind=log_done i=10 elapsed_ms=80 t_ms=2073
+PROBE kind=alarm_wait i=10 elapsed_ms=79 t_ms=2077
+ALARM pending=1
+PROBE kind=log_done i=11 elapsed_ms=80 t_ms=2277
+PROBE kind=alarm_wait i=11 elapsed_ms=79 t_ms=2281
+ALARM pending=1
+PROBE kind=log_done i=12 elapsed_ms=80 t_ms=2481
+PROBE kind=alarm_wait i=12 elapsed_ms=79 t_ms=2485
+ALARM pending=1
+PROBE kind=log_done i=13 elapsed_ms=80 t_ms=2685
+PROBE kind=alarm_wait i=13 elapsed_ms=79 t_ms=2689
+ALARM pending=1
+PROBE kind=log_done i=14 elapsed_ms=80 t_ms=2889
+PROBE kind=alarm_wait i=14 elapsed_ms=79 t_ms=2893
+ALARM pending=1
+PROBE kind=log_done i=15 elapsed_ms=80 t_ms=3093
+PROBE kind=alarm_wait i=15 elapsed_ms=79 t_ms=3097
+ALARM pending=1
+PROBE kind=log_done i=16 elapsed_ms=80 t_ms=3297
+PROBE kind=alarm_wait i=16 elapsed_ms=79 t_ms=3301
+ALARM pending=1
+PROBE kind=log_done i=17 elapsed_ms=80 t_ms=3501
+PROBE kind=alarm_wait i=17 elapsed_ms=79 t_ms=3505
+ALARM pending=1
+PROBE kind=log_done i=18 elapsed_ms=80 t_ms=3705
+PROBE kind=alarm_wait i=18 elapsed_ms=79 t_ms=3709
+ALARM pending=1
+PROBE kind=log_done i=19 elapsed_ms=80 t_ms=3909
+PROBE kind=alarm_wait i=19 elapsed_ms=79 t_ms=3913
+ALARM pending=1
+PROBE kind=log_done i=20 elapsed_ms=80 t_ms=4113
+PROBE kind=alarm_wait i=20 elapsed_ms=79 t_ms=4117
+ALARM pending=1
+PROBE kind=log_done i=21 elapsed_ms=80 t_ms=4317
+PROBE kind=alarm_wait i=21 elapsed_ms=79 t_ms=4321
+ALARM pending=1
+PROBE kind=log_done i=22 elapsed_ms=80 t_ms=4521
+PROBE kind=alarm_wait i=22 elapsed_ms=79 t_ms=4525
+ALARM pending=1
+PROBE kind=log_done i=23 elapsed_ms=80 t_ms=4725
+PROBE kind=alarm_wait i=23 elapsed_ms=79 t_ms=4729
+ALARM pending=1
+PROBE kind=log_done i=24 elapsed_ms=80 t_ms=4929
+PROBE kind=alarm_wait i=24 elapsed_ms=79 t_ms=4933
+ALARM pending=1
+PROBE kind=log_done i=25 elapsed_ms=80 t_ms=5133
+PROBE kind=alarm_wait i=25 elapsed_ms=79 t_ms=5137
+ALARM pending=1
+PROBE kind=log_done i=26 elapsed_ms=80 t_ms=5337
+PROBE kind=alarm_wait i=26 elapsed_ms=79 t_ms=5341
+ALARM pending=1
+PROBE kind=log_done i=27 elapsed_ms=80 t_ms=5541
+PROBE kind=alarm_wait i=27 elapsed_ms=79 t_ms=5545
+ALARM pending=1
+PROBE kind=log_done i=28 elapsed_ms=80 t_ms=5745
+PROBE kind=alarm_wait i=28 elapsed_ms=79 t_ms=5749
+ALARM pending=1
+PROBE kind=log_done i=29 elapsed_ms=80 t_ms=5949
+PROBE kind=alarm_wait i=29 elapsed_ms=79 t_ms=5953
+ALARM pending=1
+PROBE kind=log_done i=30 elapsed_ms=80 t_ms=6153
+PROBE kind=alarm_wait i=30 elapsed_ms=79 t_ms=6157
+ALARM pending=1
+TASK name=logger priority=1 state=0 runtime_ms=326 free_words=159 total_ms=6281
+TASK name=IDLE priority=0 state=1 runtime_ms=5944 free_words=108 total_ms=6281
+TASK name=sensor priority=3 state=2 runtime_ms=0 free_words=198 total_ms=6281
+TASK name=medium priority=2 state=2 runtime_ms=0 free_words=166 total_ms=6281
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=158 total_ms=6281
+OS tick_hz=1000 tick_calls=6311 switches=4896 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples

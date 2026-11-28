@@ -1,0 +1,3 @@
+BOOT product=LaneLedger lab=5 experiment=11 build=lane-diag
+STACK sample=1 free_words=31
+FATAL stack name=sensor

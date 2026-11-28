@@ -1,0 +1,92 @@
+{
+  "valid": false,
+  "errors": [
+    "MCU interval 62011 < 750000",
+    "final metrics snapshot is stale",
+    "transport_closed",
+    "Incompletely transmitted input plan",
+    "Insufficient independent TRIG A pulses",
+    "Insufficient independent TRIG B pulses"
+  ],
+  "elf_sha256": "2bf8a978ea4ed61bab622a6f27c6bda917a07db4a4d58efa1f25eb020ddae4f8",
+  "mcu_elapsed_ms": 62011,
+  "boot": [
+    "BOOT product=LaneLedger lab=5 build=lane-qp-v8 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 62.18194113,
+  "periods": {
+    "alternating_period_us": {
+      "n": 885,
+      "min": 69951.75,
+      "avg": 69998.58553672317,
+      "max": 70041.05,
+      "p99": 70041.05
+    },
+    "trig_a_period_us": {
+      "n": 442,
+      "min": 139977.475,
+      "avg": 139997.07562217195,
+      "max": 140015.775,
+      "p99": 140002.825
+    },
+    "trig_b_period_us": {
+      "n": 442,
+      "min": 139950.25,
+      "avg": 139997.08444570136,
+      "max": 140044.575,
+      "p99": 140043.35
+    },
+    "reply_first_line_us": {
+      "n": 0
+    },
+    "reply_mcu_us": {
+      "n": 0
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 124,
+      "min_us": 40000,
+      "avg_us": 40000,
+      "max_us": 40000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 70,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 4,
+      "min_us": 1000000,
+      "avg_us": 1000000,
+      "max_us": 1000000,
+      "late_us": 0,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 157000,
+    "B": 247000,
+    "A": 2137000,
+    "bmp": 2184000
+  },
+  "last_mem": {
+    "t_ms": 5149,
+    "stack": 456,
+    "stack_reserved": 1024,
+    "heap_arena": 0,
+    "heap_used": 0,
+    "load_permille": 17,
+    "rx_drop": 0,
+    "ore": 0
+  }
+}

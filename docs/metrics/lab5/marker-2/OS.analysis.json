@@ -1,0 +1,43 @@
+{
+  "window_ns": [
+    3084750,
+    19252683575
+  ],
+  "capture_end_ns": 19666726250,
+  "metrics": {
+    "tick_pulse_us": {
+      "n": 19243,
+      "min": 15.75,
+      "avg": 23.590292573922984,
+      "max": 77.5,
+      "p99": 25.75
+    },
+    "tick_period_us": {
+      "n": 19242,
+      "min": 985.225,
+      "avg": 999.9791588712193,
+      "max": 1014.925,
+      "p99": 1000.0
+    },
+    "tick_window_share_pct": 2.358220574500726,
+    "marker_pulse_us": {
+      "n": 30,
+      "min": 79819.35,
+      "avg": 79820.73666666666,
+      "max": 79822.5,
+      "p99": 79822.5
+    }
+  },
+  "task_tag_shares": {},
+  "trace_export_280_281s": [],
+  "decoded_terminal": [
+    "DIAG done samples"
+  ],
+  "limits": [
+    "Native1ns event timestamps are simulator events, not physical sampling accuracy.",
+    "PB5 covers the kernel tick call, excludes our wrapper, HAL tick and outer exception entry/exit.",
+    "Task tags charge IRQ and scheduler work to the interrupted/current tag; they are not pure useful CPU time.",
+    "Tick share overlaps task-tag shares and must not be added to them.",
+    "HAL-ms runtime may quantize short intervals to zero; marker pulse/VCD is the fine method."
+  ]
+}

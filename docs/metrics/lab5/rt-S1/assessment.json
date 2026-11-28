@@ -1,0 +1,93 @@
+{
+  "valid": true,
+  "errors": [],
+  "elf_sha256": "6d9288a5dce882ad34365a4c28f20f9a8f72c42efc1b1d1fb0ec1693f926aaa6",
+  "mcu_elapsed_ms": 312973,
+  "boot": [
+    "BOOT product=LaneLedger lab=4 build=378688fe77d1 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 313.188337105,
+  "periods": {
+    "alternating_period_us": {
+      "n": 4471,
+      "min": 69980.0,
+      "avg": 69998.54700849921,
+      "max": 70022.3,
+      "p99": 70013.975
+    },
+    "trig_a_period_us": {
+      "n": 2235,
+      "min": 139978.75,
+      "avg": 139997.09403803133,
+      "max": 140015.425,
+      "p99": 140012.35
+    },
+    "trig_b_period_us": {
+      "n": 2235,
+      "min": 139978.675,
+      "avg": 139997.08338926177,
+      "max": 140015.5,
+      "p99": 140012.8
+    },
+    "reply_first_line_us": {
+      "n": 3,
+      "min": 8129.8,
+      "avg": 169995.55000000002,
+      "max": 264620.275,
+      "p99": 264620.275
+    },
+    "reply_mcu_us": {
+      "n": 3,
+      "min": 0,
+      "avg": 161666.66666666666,
+      "max": 257000,
+      "p99": 257000
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 7698,
+      "min_us": 39000,
+      "avg_us": 40000,
+      "max_us": 41000,
+      "late_us": 1000,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 4398,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 307,
+      "min_us": 994000,
+      "avg_us": 1000000,
+      "max_us": 1006000,
+      "late_us": 6000,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 166000,
+    "A": 187000,
+    "bmp": 205000,
+    "B": 257000
+  },
+  "last_mem": {
+    "t_ms": 308130,
+    "stack": 624,
+    "stack_reserved": 1024,
+    "heap_arena": 1032,
+    "heap_used": 1032,
+    "load_permille": 160,
+    "rx_drop": 0,
+    "ore": 0
+  }
+}

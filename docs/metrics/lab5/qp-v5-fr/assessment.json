@@ -1,0 +1,63 @@
+{
+  "valid": false,
+  "errors": [
+    "fatal firmware diagnostic",
+    "MCU interval 1986 < 47000",
+    "missing final stats/memory",
+    "firmware_fatal",
+    "Insufficient independent TRIG A pulses",
+    "Insufficient independent TRIG B pulses"
+  ],
+  "elf_sha256": "c24d15d5cef8b07c1a5e625cfaaf12b7838d3f9f3635daa82f716e6ebe9e9f3f",
+  "mcu_elapsed_ms": 1986,
+  "boot": [
+    "BOOT product=LaneLedger lab=5 build=lane-qp-v5 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 2.183005105,
+  "periods": {
+    "alternating_period_us": {
+      "n": 28,
+      "min": 69945.75,
+      "avg": 69998.97321428571,
+      "max": 70063.5,
+      "p99": 70063.5
+    },
+    "trig_a_period_us": {
+      "n": 14,
+      "min": 139944.25,
+      "avg": 139997.94642857142,
+      "max": 140062.25,
+      "p99": 140062.25
+    },
+    "trig_b_period_us": {
+      "n": 13,
+      "min": 139944.25,
+      "avg": 139993.07692307694,
+      "max": 140007.8,
+      "p99": 140007.8
+    },
+    "reply_first_line_us": {
+      "n": 2,
+      "min": 6362.875,
+      "avg": 6789.4375,
+      "max": 7216.0,
+      "p99": 7216.0
+    },
+    "reply_mcu_us": {
+      "n": 2,
+      "min": 0,
+      "avg": 0,
+      "max": 0,
+      "p99": 0
+    }
+  },
+  "uart_timing": {},
+  "first_correct_us": {
+    "adc": 156000,
+    "A": 177000,
+    "bmp": 185000,
+    "B": 247000
+  },
+  "last_mem": null
+}

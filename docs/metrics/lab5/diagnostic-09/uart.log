@@ -1,0 +1,68 @@
+BOOT product=LaneLedger lab=5 experiment=9 build=lane-diag
+PROBE kind=timeout_service i=1 elapsed_ms=0 t_ms=162
+LATE ignored=1 accepted=0
+PROBE kind=timeout_service i=2 elapsed_ms=0 t_ms=262
+LATE ignored=2 accepted=0
+PROBE kind=timeout_service i=3 elapsed_ms=0 t_ms=362
+LATE ignored=3 accepted=0
+PROBE kind=timeout_service i=4 elapsed_ms=0 t_ms=462
+LATE ignored=4 accepted=0
+PROBE kind=timeout_service i=5 elapsed_ms=0 t_ms=562
+LATE ignored=5 accepted=0
+PROBE kind=timeout_service i=6 elapsed_ms=0 t_ms=662
+LATE ignored=6 accepted=0
+PROBE kind=timeout_service i=7 elapsed_ms=0 t_ms=762
+LATE ignored=7 accepted=0
+PROBE kind=timeout_service i=8 elapsed_ms=0 t_ms=862
+LATE ignored=8 accepted=0
+PROBE kind=timeout_service i=9 elapsed_ms=0 t_ms=962
+LATE ignored=9 accepted=0
+PROBE kind=timeout_service i=10 elapsed_ms=0 t_ms=1062
+LATE ignored=10 accepted=0
+PROBE kind=timeout_service i=11 elapsed_ms=0 t_ms=1162
+LATE ignored=11 accepted=0
+PROBE kind=timeout_service i=12 elapsed_ms=0 t_ms=1262
+LATE ignored=12 accepted=0
+PROBE kind=timeout_service i=13 elapsed_ms=0 t_ms=1362
+LATE ignored=13 accepted=0
+PROBE kind=timeout_service i=14 elapsed_ms=0 t_ms=1462
+LATE ignored=14 accepted=0
+PROBE kind=timeout_service i=15 elapsed_ms=0 t_ms=1562
+LATE ignored=15 accepted=0
+PROBE kind=timeout_service i=16 elapsed_ms=0 t_ms=1662
+LATE ignored=16 accepted=0
+PROBE kind=timeout_service i=17 elapsed_ms=0 t_ms=1762
+LATE ignored=17 accepted=0
+PROBE kind=timeout_service i=18 elapsed_ms=0 t_ms=1862
+LATE ignored=18 accepted=0
+PROBE kind=timeout_service i=19 elapsed_ms=0 t_ms=1962
+LATE ignored=19 accepted=0
+PROBE kind=timeout_service i=20 elapsed_ms=0 t_ms=2062
+LATE ignored=20 accepted=0
+PROBE kind=timeout_service i=21 elapsed_ms=0 t_ms=2162
+LATE ignored=21 accepted=0
+PROBE kind=timeout_service i=22 elapsed_ms=0 t_ms=2262
+LATE ignored=22 accepted=0
+PROBE kind=timeout_service i=23 elapsed_ms=0 t_ms=2362
+LATE ignored=23 accepted=0
+PROBE kind=timeout_service i=24 elapsed_ms=0 t_ms=2462
+LATE ignored=24 accepted=0
+PROBE kind=timeout_service i=25 elapsed_ms=0 t_ms=2562
+LATE ignored=25 accepted=0
+PROBE kind=timeout_service i=26 elapsed_ms=0 t_ms=2662
+LATE ignored=26 accepted=0
+PROBE kind=timeout_service i=27 elapsed_ms=0 t_ms=2762
+LATE ignored=27 accepted=0
+PROBE kind=timeout_service i=28 elapsed_ms=0 t_ms=2862
+LATE ignored=28 accepted=0
+PROBE kind=timeout_service i=29 elapsed_ms=0 t_ms=2962
+LATE ignored=29 accepted=0
+PROBE kind=timeout_service i=30 elapsed_ms=0 t_ms=3062
+LATE ignored=30 accepted=0
+TASK name=logger priority=1 state=0 runtime_ms=0 free_words=177 total_ms=3161
+TASK name=IDLE priority=0 state=1 runtime_ms=2919 free_words=107 total_ms=3161
+TASK name=medium priority=2 state=2 runtime_ms=0 free_words=165 total_ms=3161
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=159 total_ms=3161
+TASK name=sensor priority=3 state=2 runtime_ms=231 free_words=152 total_ms=3161
+OS tick_hz=1000 tick_calls=3191 switches=276 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples

@@ -1,0 +1,93 @@
+{
+  "vcd_end_s": 0.599673375,
+  "capture_end_s": 0.599673375,
+  "collector_window_clipped": false,
+  "metrics": {
+    "trig_a_width_us": {
+      "n": 4,
+      "min": 13.25,
+      "avg": 13.5625,
+      "max": 14.5,
+      "p99": 14.5
+    },
+    "echo_a_width_us": {
+      "n": 3,
+      "min": 9000.0,
+      "avg": 9000.0,
+      "max": 9000.0,
+      "p99": 9000.0
+    },
+    "trig_a_period_us": {
+      "n": 3,
+      "min": 139997.075,
+      "avg": 139999.17500000002,
+      "max": 140003.35,
+      "p99": 140003.35
+    },
+    "trig_b_width_us": {
+      "n": 3,
+      "min": 13.25,
+      "avg": 13.666666666666666,
+      "max": 14.5,
+      "p99": 14.5
+    },
+    "echo_b_width_us": {
+      "n": 3,
+      "min": 9000.0,
+      "avg": 9000.0,
+      "max": 9000.0,
+      "p99": 9000.0
+    },
+    "trig_b_period_us": {
+      "n": 2,
+      "min": 139954.85,
+      "avg": 139996.83750000002,
+      "max": 140038.825,
+      "p99": 140038.825
+    },
+    "alternating_period_us": {
+      "n": 6,
+      "min": 69956.3,
+      "avg": 69999.5875,
+      "max": 70047.05,
+      "p99": 70047.05
+    },
+    "export_duration_us": {
+      "n": 0
+    },
+    "zone_gpio_vs_mcu_offset_us": {
+      "n": 0
+    },
+    "reply_wire_us": {
+      "n": 0
+    },
+    "reply_first_line_us": {
+      "n": 0
+    },
+    "reply_mcu_us": {
+      "n": 0
+    },
+    "reply_wire_minus_mcu_us": {
+      "n": 0
+    }
+  },
+  "zone_pairs": [],
+  "validated_ordinal_zone_alignment": false,
+  "command_pairs": [],
+  "distance_changes": [],
+  "export_wire": [],
+  "independent_period_comparison": {
+    "MCU_period": {},
+    "VCD_same_releases_us": {
+      "n": 0
+    }
+  },
+  "limits": [
+    "VCD1ns event quantization is not physical sampling resolution.",
+    "wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.",
+    "Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay."
+  ],
+  "tx_bytes": 299,
+  "rx_bytes": 1,
+  "tx_boots": 1
+}

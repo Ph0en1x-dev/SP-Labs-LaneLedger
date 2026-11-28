@@ -1,0 +1,35 @@
+{
+  "valid": false,
+  "errors": [
+    "fatal firmware diagnostic",
+    "MCU interval 0 < 310000",
+    "missing final stats/memory",
+    "firmware_fatal"
+  ],
+  "target_mcu_ms": 310000,
+  "mcu_elapsed_ms": 0,
+  "first_mcu_ms": null,
+  "last_mcu_ms": null,
+  "max_gap_ms": 0,
+  "boot_count": 1,
+  "stats": {},
+  "periods": {},
+  "memory": [],
+  "first_valid_us": {
+    "adc": 157000,
+    "A": 177000,
+    "bmp": 185000
+  },
+  "results": [],
+  "acks": [],
+  "complete_ab": 0,
+  "complete_ba": 0,
+  "started_utc": "2026-11-27T10:19:47.828649+00:00",
+  "elf_sha256": "bb20dbb9829fd3c274e8182eef97c111a1db106f0ace4a857c13446c8aa6d0d9",
+  "port": 48500,
+  "target_ms": 310000,
+  "finished_utc": "2026-11-27T10:19:50.552116+00:00",
+  "wall_seconds": 2.7234695839997585,
+  "stop_reason": "firmware_fatal",
+  "uart_sha256": "5b8abaeef7f38856d084afcd364f1c11b05cf9e43a96de0b30e85ee81780a271"
+}

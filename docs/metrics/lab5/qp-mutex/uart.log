@@ -1,0 +1,8 @@
+init,adc=0
+init,cal=0
+BOOT product=LaneLedger lab=5 build=lane-qp-v10 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128
+FIRST sensor=adc t_us=157000
+FIRST sensor=A t_us=177000
+FIRST sensor=bmp t_us=185000
+BUS_WAIT n=1 max_ms=0 sum_ms=0 mutex=1
+FATAL qp=qep_hsm id=310 t_ms=196 rq=0 cq=0 lq=0 pool=18 irq=0 current=ledger

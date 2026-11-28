@@ -1,0 +1,298 @@
+{
+  "valid": false,
+  "errors": [
+    "MCU interval 62011 < 750000",
+    "final metrics snapshot is stale",
+    "transport_closed"
+  ],
+  "target_mcu_ms": 750000,
+  "mcu_elapsed_ms": 62011,
+  "first_mcu_ms": 161,
+  "last_mcu_ms": 62172,
+  "max_gap_ms": 1024,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 122,
+      "min_us": 36,
+      "avg_us": 36,
+      "max_us": 37
+    },
+    "ping": {
+      "name": "ping",
+      "n": 70,
+      "min_us": 10000,
+      "avg_us": 14000,
+      "max_us": 30000
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 8,
+      "min_us": 103,
+      "avg_us": 3111,
+      "max_us": 14330
+    },
+    "route": {
+      "name": "route",
+      "n": 70,
+      "min_us": 6,
+      "avg_us": 11,
+      "max_us": 15
+    },
+    "store": {
+      "name": "store",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "command": {
+      "name": "command",
+      "n": 2,
+      "min_us": 1095,
+      "avg_us": 2520,
+      "max_us": 3945
+    },
+    "log": {
+      "name": "log",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "loop": {
+      "name": "loop",
+      "n": 504,
+      "min_us": 12,
+      "avg_us": 33,
+      "max_us": 1106
+    },
+    "reply": {
+      "name": "reply",
+      "n": 2,
+      "min_us": 0,
+      "avg_us": 500,
+      "max_us": 1000
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 124,
+      "min_us": 40000,
+      "avg_us": 40000,
+      "max_us": 40000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 70,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 4,
+      "min_us": 1000000,
+      "avg_us": 1000000,
+      "max_us": 1000000,
+      "late_us": 0,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 5149,
+      "stack": 456,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 17,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 157000,
+    "B": 247000,
+    "A": 2137000,
+    "bmp": 2184000
+  },
+  "results": [
+    {
+      "t_us": 12428000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 10747,
+      "b_ms": 11162,
+      "transit_ms": 415,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 16487000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 15222,
+      "b_ms": 14662,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 20408000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 18727,
+      "b_ms": 19142,
+      "transit_ms": 415,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 24467000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 23342,
+      "b_ms": 22642,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 28388000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 26707,
+      "b_ms": 27262,
+      "transit_ms": 555,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 32447000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 31322,
+      "b_ms": 30622,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 36368000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 34687,
+      "b_ms": 35242,
+      "transit_ms": 555,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 40427000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 39302,
+      "b_ms": 38602,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 44348000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 42667,
+      "b_ms": 43222,
+      "transit_ms": 555,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 48547000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 47282,
+      "b_ms": 46582,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 52468000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 50647,
+      "b_ms": 51202,
+      "transit_ms": 555,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 56527000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 55262,
+      "b_ms": 54562,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 60448000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 58627,
+      "b_ms": 59182,
+      "transit_ms": 555,
+      "valid": 7,
+      "kind": "complete"
+    }
+  ],
+  "acks": [
+    {
+      "t_us": 5011000,
+      "rx_us": 5011000,
+      "latency_us": 0,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 5012000,
+      "rx_us": 5011000,
+      "latency_us": 1000,
+      "cmd": "status"
+    }
+  ],
+  "complete_ab": 7,
+  "complete_ba": 6,
+  "started_utc": "2026-11-27T10:08:13.315403+00:00",
+  "elf_sha256": "2bf8a978ea4ed61bab622a6f27c6bda917a07db4a4d58efa1f25eb020ddae4f8",
+  "port": 48500,
+  "target_ms": 750000,
+  "finished_utc": "2026-11-27T10:12:08.425718+00:00",
+  "wall_seconds": 235.109952625,
+  "stop_reason": "transport_closed",
+  "uart_sha256": "bf3baec722976e7df84780c4dbfb9b2e65a5174bbcd130df5d8e7a112d9722b1",
+  "input_plan_sha256": "d6ccb57663c0a01bd4009c1c129001db455fc1f79d3777336e9bdf93e0f10569",
+  "planned_transmissions": 7572,
+  "sent_transmissions": 1
+}

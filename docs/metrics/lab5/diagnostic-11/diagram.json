@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "author": "LaneLedger",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "board-bmp180",
+      "id": "air",
+      "top": 110,
+      "left": 415,
+      "attrs": {
+        "temperature": "24"
+      }
+    },
+    {
+      "type": "chip-fixture",
+      "id": "fixture",
+      "top": -200,
+      "left": -200,
+      "attrs": {
+        "mode": "0"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "trace",
+      "top": 300,
+      "left": -300,
+      "attrs": {
+        "bufferSize": "30000000"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "air:VCC",
+      "nucleo:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "air:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "air:SCL",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "air:SDA",
+      "nucleo:PB9",
+      "orange",
+      []
+    ],
+    [
+      "fixture:TRIGA",
+      "nucleo:PA6",
+      "green",
+      []
+    ],
+    [
+      "fixture:ECHOA",
+      "nucleo:PA7",
+      "green",
+      []
+    ],
+    [
+      "fixture:TRIGB",
+      "nucleo:PB0.1",
+      "green",
+      []
+    ],
+    [
+      "fixture:ECHOB",
+      "nucleo:PB10",
+      "green",
+      []
+    ],
+    [
+      "fixture:ADC",
+      "nucleo:PA0",
+      "green",
+      []
+    ],
+    [
+      "fixture:SDA",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "fixture:TX",
+      "nucleo:PA3",
+      "green",
+      []
+    ],
+    [
+      "trace:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB5",
+      "trace:D0",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB3",
+      "trace:D1",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB6",
+      "trace:D2",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB7",
+      "trace:D3",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA9",
+      "trace:D4",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA8",
+      "trace:D5",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "trace:D6",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "trace:D7",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

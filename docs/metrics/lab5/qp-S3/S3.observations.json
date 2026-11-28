@@ -1,0 +1,1212 @@
+{
+  "scenario_counts": {
+    "normal_routes": {
+      "complete": 60,
+      "ambiguous": 0,
+      "return": 0,
+      "timeout": 0,
+      "echo": 0,
+      "sequence": 0,
+      "AB": 30,
+      "BA": 30,
+      "stored": 0
+    },
+    "special_inputs": {
+      "complete": 0,
+      "ambiguous": 0,
+      "return": 2,
+      "timeout": 0,
+      "echo": 1,
+      "sequence": 1,
+      "AB": 0,
+      "BA": 0,
+      "stored": 0
+    },
+    "export_routes": {
+      "complete": 35,
+      "ambiguous": 0,
+      "return": 0,
+      "timeout": 0,
+      "echo": 0,
+      "sequence": 0,
+      "AB": 18,
+      "BA": 17,
+      "stored": 0
+    },
+    "threshold_echo_timeout": {
+      "complete": 0,
+      "ambiguous": 0,
+      "return": 0,
+      "timeout": 20,
+      "echo": 19,
+      "sequence": 0,
+      "AB": 0,
+      "BA": 0,
+      "stored": 0
+    }
+  },
+  "repetition_check": {
+    "normal": {
+      "total": 60,
+      "exact": 60,
+      "repetitions": [
+        {
+          "window_begin_ms": 10000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 14000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 18000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 22000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 26000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 30000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 34000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 38000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 42000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 46000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 50000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 54000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 58000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 62000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 66000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 70000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 74000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 78000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 82000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 86000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 90000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 94000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 98000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 102000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 106000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 110000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 114000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 118000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 122000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 126000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 130000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 134000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 138000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 142000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 146000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 150000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 154000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 158000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 162000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 166000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 170000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 174000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 178000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 182000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 186000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 190000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 194000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 198000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 202000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 206000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 210000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 214000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 218000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 222000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 226000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 230000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 234000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 238000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 242000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 246000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        }
+      ]
+    },
+    "under_export_input": {
+      "total": 35,
+      "exact": 35,
+      "repetitions": [
+        {
+          "window_begin_ms": 280000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 284000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 288000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 292000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 296000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 300000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 304000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 308000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 312000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 316000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 320000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 324000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 328000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 332000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 336000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 340000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 344000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 348000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 352000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 356000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 360000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 364000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 368000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 372000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 376000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 380000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 384000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 388000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 392000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 396000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 400000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 404000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 408000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 412000,
+          "expected_direction": 2,
+          "completed_directions": [
+            2
+          ],
+          "other_kinds": [],
+          "exact": true
+        },
+        {
+          "window_begin_ms": 416000,
+          "expected_direction": 1,
+          "completed_directions": [
+            1
+          ],
+          "other_kinds": [],
+          "exact": true
+        }
+      ]
+    }
+  },
+  "same_export_in_native_vcd": 5,
+  "timing": {
+    "trig_a_width_us": {
+      "n": 4612,
+      "min": 12.775,
+      "avg": 13.592026235906332,
+      "max": 22.8,
+      "p99": 14.5
+    },
+    "echo_a_width_us": {
+      "n": 4413,
+      "min": 2999.975,
+      "avg": 6744.392420122365,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_a_period_us": {
+      "n": 4611,
+      "min": 139932.875,
+      "avg": 139997.29651377143,
+      "max": 140998.525,
+      "p99": 140016.2
+    },
+    "trig_b_width_us": {
+      "n": 4612,
+      "min": 12.675,
+      "avg": 13.591511274934952,
+      "max": 22.8,
+      "p99": 14.5
+    },
+    "echo_b_width_us": {
+      "n": 4612,
+      "min": 2999.975,
+      "avg": 7904.597419774501,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_b_period_us": {
+      "n": 4611,
+      "min": 139882.075,
+      "avg": 139997.2901160269,
+      "max": 140947.85,
+      "p99": 140048.8
+    },
+    "alternating_period_us": {
+      "n": 9223,
+      "min": 69886.975,
+      "avg": 69998.64824352163,
+      "max": 70950.55,
+      "p99": 70040.8
+    },
+    "export_duration_us": {
+      "n": 6,
+      "min": 18830855.55,
+      "avg": 28183108.7875,
+      "max": 48012552.15,
+      "p99": 48012552.15
+    },
+    "zone_gpio_vs_mcu_offset_us": {
+      "n": 514,
+      "min": -8069.799999952316,
+      "avg": -614.3918774328213,
+      "max": 5358.0,
+      "p99": 5113.75
+    },
+    "reply_wire_us": {
+      "n": 212,
+      "min": 1435.8444444580077,
+      "avg": 491400.4090670995,
+      "max": 2681595.319444458,
+      "p99": 1742016.544444458
+    },
+    "reply_first_line_us": {
+      "n": 212,
+      "min": 7016.35,
+      "avg": 497495.0275943396,
+      "max": 2687643.725,
+      "p99": 1748437.525
+    },
+    "reply_mcu_us": {
+      "n": 212,
+      "min": 0,
+      "avg": 480863.2075471698,
+      "max": 2680000,
+      "p99": 1725000
+    },
+    "reply_wire_minus_mcu_us": {
+      "n": 212,
+      "min": 398.7194444580091,
+      "avg": 10537.201519929706,
+      "max": 47917.319444458,
+      "p99": 47228.019444457954
+    },
+    "zone_normal_reaction_ms": {
+      "n": 240,
+      "min": 145.800775,
+      "avg": 217.92474729166668,
+      "max": 289.36785,
+      "p99": 288.202
+    },
+    "zone_export_reaction_ms": {
+      "n": 140,
+      "min": 148.872275,
+      "avg": 217.59601678571428,
+      "max": 286.4821,
+      "p99": 285.577175
+    }
+  },
+  "uart_load": [
+    {
+      "planned_hz": 5,
+      "ack_start_mcu_us": {
+        "n": 25,
+        "min": 221000,
+        "avg": 1314800,
+        "max": 2384000
+      },
+      "status_before": {
+        "t_ms": 419759,
+        "rx_drop": 2225,
+        "ore": 0,
+        "tx_faults": 0
+      },
+      "last_status_before_end": {
+        "t_ms": 424823,
+        "rx_drop": 2225,
+        "ore": 0,
+        "tx_faults": 0
+      }
+    },
+    {
+      "planned_hz": 20,
+      "ack_start_mcu_us": {
+        "n": 100,
+        "min": 0,
+        "avg": 13850,
+        "max": 125000
+      },
+      "status_before": {
+        "t_ms": 424823,
+        "rx_drop": 2225,
+        "ore": 0,
+        "tx_faults": 0
+      },
+      "last_status_before_end": {
+        "t_ms": 429980,
+        "rx_drop": 2225,
+        "ore": 0,
+        "tx_faults": 0
+      }
+    },
+    {
+      "planned_hz": 100,
+      "ack_start_mcu_us": {
+        "n": 121,
+        "min": 0,
+        "avg": 587859.5041322313,
+        "max": 1050000
+      },
+      "status_before": {
+        "t_ms": 429980,
+        "rx_drop": 2225,
+        "ore": 0,
+        "tx_faults": 0
+      },
+      "last_status_before_end": {
+        "t_ms": 434956,
+        "rx_drop": 3877,
+        "ore": 0,
+        "tx_faults": 0
+      }
+    },
+    {
+      "planned_hz": 1000,
+      "ack_start_mcu_us": {
+        "n": 73,
+        "min": 198000,
+        "avg": 1121465.7534246575,
+        "max": 8885000
+      },
+      "status_before": {
+        "t_ms": 434956,
+        "rx_drop": 3877,
+        "ore": 0,
+        "tx_faults": 0
+      },
+      "last_status_before_end": {
+        "t_ms": 439290,
+        "rx_drop": 30601,
+        "ore": 0,
+        "tx_faults": 0
+      }
+    }
+  ],
+  "threshold_fault_latency": {
+    "fault_20Hz": {
+      "mcu_ack_start_us": {
+        "n": 30,
+        "min": 0,
+        "avg": 3733.3333333333335,
+        "max": 49000
+      },
+      "native_ack_first_line_us": {
+        "n": 30,
+        "min": 7297.95,
+        "avg": 11289.3825,
+        "max": 55631.8
+      }
+    },
+    "healthy_20Hz": {
+      "mcu_ack_start_us": {
+        "n": 30,
+        "min": 0,
+        "avg": 5000,
+        "max": 50000
+      },
+      "native_ack_first_line_us": {
+        "n": 30,
+        "min": 7300.375,
+        "avg": 12664.19,
+        "max": 57821.15
+      }
+    }
+  },
+  "bmp_fault_samples": [
+    {
+      "t_ms": 271217,
+      "rc": "io",
+      "id": 55,
+      "fallback": 1,
+      "sample_ms": 271161
+    },
+    {
+      "t_ms": 272197,
+      "rc": "io",
+      "id": 55,
+      "fallback": 1,
+      "sample_ms": 272161
+    },
+    {
+      "t_ms": 273257,
+      "rc": "io",
+      "id": 55,
+      "fallback": 1,
+      "sample_ms": 273161
+    },
+    {
+      "t_ms": 274297,
+      "rc": "io",
+      "id": 55,
+      "fallback": 1,
+      "sample_ms": 274161
+    }
+  ],
+  "bmp_recovered": {
+    "t_ms": 275277,
+    "rc": "ok",
+    "id": 55,
+    "fallback": 0,
+    "sample_ms": 275184
+  },
+  "threshold_locked_mismatched_requested": 22,
+  "readback": {
+    "exports": 35,
+    "max_valid_persistent": 0,
+    "max_ram_recent": 64,
+    "raw_persistent_record_lines": 0
+  },
+  "final_status": {
+    "t_ms": 645573,
+    "A": "free",
+    "B": "free",
+    "bmp": "ok",
+    "id": 55,
+    "temp_dc": 240,
+    "fallback": 0,
+    "adc": "ok",
+    "raw": 2048,
+    "requested": 750,
+    "active": 750,
+    "lock": 0,
+    "ab": 0,
+    "ba": 0,
+    "results": 138,
+    "records": 0,
+    "damaged": 128,
+    "store_errors": 138,
+    "rx_drop": 35971,
+    "ore": 0,
+    "tx_faults": 0
+  },
+  "latest_queue": null,
+  "planned_transmissions": 7572,
+  "sent_transmissions": 7550,
+  "scope": "Fixture phase labels use configured times. STATUS values are cumulative observations with their own exact stamps; full line is a separate wire measurement."
+}

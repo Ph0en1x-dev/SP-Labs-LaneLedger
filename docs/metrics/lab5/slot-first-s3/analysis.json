@@ -1,0 +1,969 @@
+{
+  "vcd_end_s": 62.18194113,
+  "capture_end_s": 63.177811025,
+  "collector_window_clipped": true,
+  "metrics": {
+    "trig_a_width_us": {
+      "n": 443,
+      "min": 12.775,
+      "avg": 13.586794582392777,
+      "max": 22.625,
+      "p99": 14.5
+    },
+    "echo_a_width_us": {
+      "n": 429,
+      "min": 3000.0,
+      "avg": 7447.553088578088,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_a_period_us": {
+      "n": 442,
+      "min": 139977.475,
+      "avg": 139997.07562217195,
+      "max": 140015.775,
+      "p99": 140002.825
+    },
+    "trig_b_width_us": {
+      "n": 443,
+      "min": 12.775,
+      "avg": 13.634424379232506,
+      "max": 21.55,
+      "p99": 14.5
+    },
+    "echo_b_width_us": {
+      "n": 443,
+      "min": 2999.975,
+      "avg": 7496.614559819413,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_b_period_us": {
+      "n": 442,
+      "min": 139950.25,
+      "avg": 139997.08444570136,
+      "max": 140044.575,
+      "p99": 140043.35
+    },
+    "alternating_period_us": {
+      "n": 885,
+      "min": 69951.75,
+      "avg": 69998.58553672317,
+      "max": 70041.05,
+      "p99": 70041.05
+    },
+    "export_duration_us": {
+      "n": 0
+    },
+    "zone_gpio_vs_mcu_offset_us": {
+      "n": 54,
+      "min": 4129.0,
+      "avg": 4679.529629629203,
+      "max": 5373.275000000023,
+      "p99": 5373.275000000023
+    },
+    "reply_wire_us": {
+      "n": 0
+    },
+    "reply_first_line_us": {
+      "n": 0
+    },
+    "reply_mcu_us": {
+      "n": 0
+    },
+    "reply_wire_minus_mcu_us": {
+      "n": 0
+    },
+    "zone_normal_reaction_ms": {
+      "n": 52,
+      "min": 146.98745,
+      "avg": 215.69203028846155,
+      "max": 281.6818,
+      "p99": 281.6818
+    },
+    "zone_export_reaction_ms": {
+      "n": 0
+    }
+  },
+  "zone_pairs": [
+    {
+      "gpio_vcd_ns": 532373275,
+      "uart_vcd_ns": 533617000,
+      "mcu_us": 527000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 5373.275000000023
+    },
+    {
+      "gpio_vcd_ns": 2422335750,
+      "uart_vcd_ns": 2423606250,
+      "mcu_us": 2417000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 5335.75
+    },
+    {
+      "gpio_vcd_ns": 10677212250,
+      "uart_vcd_ns": 10678640025,
+      "mcu_us": 10672000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 5212.25
+    },
+    {
+      "gpio_vcd_ns": 11167205000,
+      "uart_vcd_ns": 11169430500,
+      "mcu_us": 11162000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 5205.0
+    },
+    {
+      "gpio_vcd_ns": 11802182250,
+      "uart_vcd_ns": 11803599775,
+      "mcu_us": 11797000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 5182.25
+    },
+    {
+      "gpio_vcd_ns": 12432129000,
+      "uart_vcd_ns": 12433549750,
+      "mcu_us": 12427000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 5129.0
+    },
+    {
+      "gpio_vcd_ns": 14667077250,
+      "uart_vcd_ns": 14668475750,
+      "mcu_us": 14662000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 5077.25
+    },
+    {
+      "gpio_vcd_ns": 15157070500,
+      "uart_vcd_ns": 15158434000,
+      "mcu_us": 15152000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 5070.5
+    },
+    {
+      "gpio_vcd_ns": 15792056750,
+      "uart_vcd_ns": 15793391500,
+      "mcu_us": 15787000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 5056.75
+    },
+    {
+      "gpio_vcd_ns": 16422045250,
+      "uart_vcd_ns": 16423362250,
+      "mcu_us": 16417000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 5045.25
+    },
+    {
+      "gpio_vcd_ns": 18656992900,
+      "uart_vcd_ns": 18658354750,
+      "mcu_us": 18652000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4992.89999999851
+    },
+    {
+      "gpio_vcd_ns": 19146987450,
+      "uart_vcd_ns": 19148376000,
+      "mcu_us": 19142000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4987.449999999255
+    },
+    {
+      "gpio_vcd_ns": 19781974475,
+      "uart_vcd_ns": 19783294750,
+      "mcu_us": 19777000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4974.47500000149
+    },
+    {
+      "gpio_vcd_ns": 20411962350,
+      "uart_vcd_ns": 20413395500,
+      "mcu_us": 20407000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4962.35000000149
+    },
+    {
+      "gpio_vcd_ns": 22646910525,
+      "uart_vcd_ns": 22648315000,
+      "mcu_us": 22642000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4910.52499999851
+    },
+    {
+      "gpio_vcd_ns": 23276902400,
+      "uart_vcd_ns": 23278272250,
+      "mcu_us": 23272000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4902.39999999851
+    },
+    {
+      "gpio_vcd_ns": 23771890600,
+      "uart_vcd_ns": 23773235000,
+      "mcu_us": 23767000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4890.60000000149
+    },
+    {
+      "gpio_vcd_ns": 24401920975,
+      "uart_vcd_ns": 24403351500,
+      "mcu_us": 24397000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4920.97500000149
+    },
+    {
+      "gpio_vcd_ns": 26636826650,
+      "uart_vcd_ns": 26638192525,
+      "mcu_us": 26632000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4826.64999999851
+    },
+    {
+      "gpio_vcd_ns": 27266818525,
+      "uart_vcd_ns": 27268213500,
+      "mcu_us": 27262000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4818.52499999851
+    },
+    {
+      "gpio_vcd_ns": 27761849975,
+      "uart_vcd_ns": 27763285000,
+      "mcu_us": 27757000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4849.97500000149
+    },
+    {
+      "gpio_vcd_ns": 28391796100,
+      "uart_vcd_ns": 28393231500,
+      "mcu_us": 28387000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4796.10000000149
+    },
+    {
+      "gpio_vcd_ns": 30626744275,
+      "uart_vcd_ns": 30628160000,
+      "mcu_us": 30622000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4744.27499999851
+    },
+    {
+      "gpio_vcd_ns": 31256735400,
+      "uart_vcd_ns": 31258113500,
+      "mcu_us": 31252000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4735.39999999851
+    },
+    {
+      "gpio_vcd_ns": 31751724350,
+      "uart_vcd_ns": 31753073000,
+      "mcu_us": 31747000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4724.35000000149
+    },
+    {
+      "gpio_vcd_ns": 32381712975,
+      "uart_vcd_ns": 32383045250,
+      "mcu_us": 32377000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4712.97500000149
+    },
+    {
+      "gpio_vcd_ns": 34616660400,
+      "uart_vcd_ns": 34618028000,
+      "mcu_us": 34612000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4660.39999999851
+    },
+    {
+      "gpio_vcd_ns": 35246652275,
+      "uart_vcd_ns": 35248045500,
+      "mcu_us": 35242000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4652.27499999851
+    },
+    {
+      "gpio_vcd_ns": 35881681800,
+      "uart_vcd_ns": 35883118500,
+      "mcu_us": 35877000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4681.79999999702
+    },
+    {
+      "gpio_vcd_ns": 36371630350,
+      "uart_vcd_ns": 36373067750,
+      "mcu_us": 36367000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4630.35000000149
+    },
+    {
+      "gpio_vcd_ns": 38606578525,
+      "uart_vcd_ns": 38607991775,
+      "mcu_us": 38602000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4578.52499999851
+    },
+    {
+      "gpio_vcd_ns": 39236569150,
+      "uart_vcd_ns": 39237910900,
+      "mcu_us": 39232000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4569.14999999851
+    },
+    {
+      "gpio_vcd_ns": 39871556175,
+      "uart_vcd_ns": 39872908150,
+      "mcu_us": 39867000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4556.17499999702
+    },
+    {
+      "gpio_vcd_ns": 40361588475,
+      "uart_vcd_ns": 40363025500,
+      "mcu_us": 40357000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4588.47500000149
+    },
+    {
+      "gpio_vcd_ns": 42596494900,
+      "uart_vcd_ns": 42597835625,
+      "mcu_us": 42592000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4494.89999999851
+    },
+    {
+      "gpio_vcd_ns": 43226486025,
+      "uart_vcd_ns": 43227852000,
+      "mcu_us": 43222000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4486.02499999851
+    },
+    {
+      "gpio_vcd_ns": 43861473800,
+      "uart_vcd_ns": 43862811275,
+      "mcu_us": 43857000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4473.79999999702
+    },
+    {
+      "gpio_vcd_ns": 44351463600,
+      "uart_vcd_ns": 44352903825,
+      "mcu_us": 44347000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4463.60000000149
+    },
+    {
+      "gpio_vcd_ns": 46586411775,
+      "uart_vcd_ns": 46587794500,
+      "mcu_us": 46582000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4411.77499999851
+    },
+    {
+      "gpio_vcd_ns": 47216403650,
+      "uart_vcd_ns": 47217749875,
+      "mcu_us": 47212000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4403.64999999851
+    },
+    {
+      "gpio_vcd_ns": 47851389925,
+      "uart_vcd_ns": 47852745900,
+      "mcu_us": 47847000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4389.92499999702
+    },
+    {
+      "gpio_vcd_ns": 48481420300,
+      "uart_vcd_ns": 48482865025,
+      "mcu_us": 48477000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4420.29999999702
+    },
+    {
+      "gpio_vcd_ns": 50576327750,
+      "uart_vcd_ns": 50577671000,
+      "mcu_us": 50572000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4327.75
+    },
+    {
+      "gpio_vcd_ns": 51206320275,
+      "uart_vcd_ns": 51207678500,
+      "mcu_us": 51202000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4320.27499999851
+    },
+    {
+      "gpio_vcd_ns": 51841349250,
+      "uart_vcd_ns": 51842792250,
+      "mcu_us": 51837000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4349.25
+    },
+    {
+      "gpio_vcd_ns": 52471295250,
+      "uart_vcd_ns": 52472735000,
+      "mcu_us": 52467000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4295.25
+    },
+    {
+      "gpio_vcd_ns": 54566245500,
+      "uart_vcd_ns": 54567623500,
+      "mcu_us": 54562000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4245.5
+    },
+    {
+      "gpio_vcd_ns": 55196236500,
+      "uart_vcd_ns": 55197585750,
+      "mcu_us": 55192000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4236.5
+    },
+    {
+      "gpio_vcd_ns": 55831223500,
+      "uart_vcd_ns": 55832580750,
+      "mcu_us": 55827000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4223.5
+    },
+    {
+      "gpio_vcd_ns": 56461212250,
+      "uart_vcd_ns": 56462549250,
+      "mcu_us": 56457000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4212.25
+    },
+    {
+      "gpio_vcd_ns": 58556161500,
+      "uart_vcd_ns": 58557505750,
+      "mcu_us": 58552000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4161.5
+    },
+    {
+      "gpio_vcd_ns": 59186154250,
+      "uart_vcd_ns": 59187524500,
+      "mcu_us": 59182000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4154.25
+    },
+    {
+      "gpio_vcd_ns": 59821141250,
+      "uart_vcd_ns": 59822480000,
+      "mcu_us": 59817000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4141.25
+    },
+    {
+      "gpio_vcd_ns": 60451129000,
+      "uart_vcd_ns": 60452572500,
+      "mcu_us": 60447000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4129.0
+    }
+  ],
+  "validated_ordinal_zone_alignment": true,
+  "command_pairs": [],
+  "distance_changes": [
+    {
+      "input_ns": 10400000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 10677212250,
+      "latency_ms": 277.21225,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 11000000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 11167205000,
+      "latency_ms": 167.205,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 11600000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 11802182250,
+      "latency_ms": 202.18225,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 12200000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 12432129000,
+      "latency_ms": 232.129,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 14400000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 14667077250,
+      "latency_ms": 267.07725,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 15000000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 15157070500,
+      "latency_ms": 157.0705,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 15600000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 15792056750,
+      "latency_ms": 192.05675,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 16200000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 16422045250,
+      "latency_ms": 222.04525,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 18400000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 18656992900,
+      "latency_ms": 256.9929,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 19000000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 19146987450,
+      "latency_ms": 146.98745,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 19600000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 19781974475,
+      "latency_ms": 181.974475,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 20200000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 20411962350,
+      "latency_ms": 211.96235,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 22400000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 22646910525,
+      "latency_ms": 246.910525,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 23000000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 23276902400,
+      "latency_ms": 276.9024,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 23600000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 23771890600,
+      "latency_ms": 171.8906,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 24200000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 24401920975,
+      "latency_ms": 201.920975,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 26400000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 26636826650,
+      "latency_ms": 236.82665,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 27000000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 27266818525,
+      "latency_ms": 266.818525,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 27600000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 27761849975,
+      "latency_ms": 161.849975,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 28200000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 28391796100,
+      "latency_ms": 191.7961,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 30400000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 30626744275,
+      "latency_ms": 226.744275,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 31000000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 31256735400,
+      "latency_ms": 256.7354,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 31600000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 31751724350,
+      "latency_ms": 151.72435,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 32200000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 32381712975,
+      "latency_ms": 181.712975,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 34400000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 34616660400,
+      "latency_ms": 216.6604,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 35000000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 35246652275,
+      "latency_ms": 246.652275,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 35600000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 35881681800,
+      "latency_ms": 281.6818,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 36200000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 36371630350,
+      "latency_ms": 171.63035,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 38400000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 38606578525,
+      "latency_ms": 206.578525,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 39000000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 39236569150,
+      "latency_ms": 236.56915,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 39600000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 39871556175,
+      "latency_ms": 271.556175,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 40200000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 40361588475,
+      "latency_ms": 161.588475,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 42400000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 42596494900,
+      "latency_ms": 196.4949,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 43000000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 43226486025,
+      "latency_ms": 226.486025,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 43600000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 43861473800,
+      "latency_ms": 261.4738,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 44200000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 44351463600,
+      "latency_ms": 151.4636,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 46400000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 46586411775,
+      "latency_ms": 186.411775,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 47000000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 47216403650,
+      "latency_ms": 216.40365,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 47600000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 47851389925,
+      "latency_ms": 251.389925,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 48200000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 48481420300,
+      "latency_ms": 281.4203,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 50400000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 50576327750,
+      "latency_ms": 176.32775,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 51000000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 51206320275,
+      "latency_ms": 206.320275,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 51600000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 51841349250,
+      "latency_ms": 241.34925,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 52200000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 52471295250,
+      "latency_ms": 271.29525,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 54400000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 54566245500,
+      "latency_ms": 166.2455,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 55000000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 55196236500,
+      "latency_ms": 196.2365,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 55600000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 55831223500,
+      "latency_ms": 231.2235,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 56200000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 56461212250,
+      "latency_ms": 261.21225,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 58400000000,
+      "side": "A",
+      "state": "present",
+      "response_ns": 58556161500,
+      "latency_ms": 156.1615,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 59000000000,
+      "side": "B",
+      "state": "present",
+      "response_ns": 59186154250,
+      "latency_ms": 186.15425,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 59600000000,
+      "side": "A",
+      "state": "free",
+      "response_ns": 59821141250,
+      "latency_ms": 221.14125,
+      "phase": "normal"
+    },
+    {
+      "input_ns": 60200000000,
+      "side": "B",
+      "state": "free",
+      "response_ns": 60451129000,
+      "latency_ms": 251.129,
+      "phase": "normal"
+    }
+  ],
+  "export_wire": [],
+  "independent_period_comparison": {
+    "MCU_period": {
+      "name": "ping",
+      "n": 70,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "VCD_same_releases_us": {
+      "n": 70,
+      "min": 69956.05,
+      "avg": 69998.66857142857,
+      "max": 70040.3,
+      "p99": 70040.3
+    }
+  },
+  "limits": [
+    "VCD1ns event quantization is not physical sampling resolution.",
+    "wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.",
+    "Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay."
+  ],
+  "tx_bytes": 12717,
+  "rx_bytes": 14,
+  "tx_boots": 1
+}

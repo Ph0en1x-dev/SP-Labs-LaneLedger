@@ -1,0 +1,652 @@
+{
+  "valid": true,
+  "errors": [],
+  "target_mcu_ms": 180000,
+  "mcu_elapsed_ms": 182012,
+  "first_mcu_ms": 156,
+  "last_mcu_ms": 182168,
+  "max_gap_ms": 1023,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 4447,
+      "min_us": 34,
+      "avg_us": 35,
+      "max_us": 59
+    },
+    "ping": {
+      "name": "ping",
+      "n": 2542,
+      "min_us": 10000,
+      "avg_us": 10110,
+      "max_us": 30000
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 354,
+      "min_us": 101,
+      "avg_us": 1863,
+      "max_us": 14009
+    },
+    "route": {
+      "name": "route",
+      "n": 2542,
+      "min_us": 5,
+      "avg_us": 12,
+      "max_us": 62
+    },
+    "store": {
+      "name": "store",
+      "n": 42,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "command": {
+      "name": "command",
+      "n": 5,
+      "min_us": 1045,
+      "avg_us": 2553,
+      "max_us": 4146
+    },
+    "log": {
+      "name": "log",
+      "n": 42,
+      "min_us": 1513,
+      "avg_us": 1645,
+      "max_us": 1751
+    },
+    "loop": {
+      "name": "loop",
+      "n": 17806,
+      "min_us": 12,
+      "avg_us": 21,
+      "max_us": 16562
+    },
+    "reply": {
+      "name": "reply",
+      "n": 5,
+      "min_us": 0,
+      "avg_us": 1600,
+      "max_us": 5000
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 4449,
+      "min_us": 40000,
+      "avg_us": 40000,
+      "max_us": 40000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 2542,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 178,
+      "min_us": 1000000,
+      "avg_us": 1000000,
+      "max_us": 1000000,
+      "late_us": 0,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 5145,
+      "stack": 448,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 26,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 178168,
+      "stack": 448,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 18,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 175000,
+    "B": 245000,
+    "A": 2135000,
+    "bmp": 2177000
+  },
+  "results": [
+    {
+      "t_us": 12426000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 10745,
+      "b_ms": 11165,
+      "transit_ms": 420,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 16486000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 15225,
+      "b_ms": 14665,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 20407000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 18725,
+      "b_ms": 19145,
+      "transit_ms": 420,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 24466000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 23345,
+      "b_ms": 22645,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 28387000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 26705,
+      "b_ms": 27265,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 32446000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 31325,
+      "b_ms": 30625,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 36367000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 34685,
+      "b_ms": 35245,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 40426000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 39305,
+      "b_ms": 38605,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 44487000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 42665,
+      "b_ms": 43225,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 48546000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 47285,
+      "b_ms": 46585,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 52467000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 50645,
+      "b_ms": 51205,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 56526000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 55265,
+      "b_ms": 54565,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 60447000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 58625,
+      "b_ms": 59185,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 64506000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 63245,
+      "b_ms": 62685,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 68427000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 66745,
+      "b_ms": 67165,
+      "transit_ms": 420,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 72486000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 71225,
+      "b_ms": 70665,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 76407000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 74725,
+      "b_ms": 75285,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 80466000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 79345,
+      "b_ms": 78645,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 84387000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 82705,
+      "b_ms": 83265,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 88446000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 87325,
+      "b_ms": 86625,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 92367000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 90685,
+      "b_ms": 91245,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 96426000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 95305,
+      "b_ms": 94605,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 100487000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 98665,
+      "b_ms": 99225,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 104546000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 103285,
+      "b_ms": 102585,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 108467000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 106645,
+      "b_ms": 107205,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 112526000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 111265,
+      "b_ms": 110565,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 116447000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 114625,
+      "b_ms": 115185,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 120506000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 119245,
+      "b_ms": 118685,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 124427000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 122745,
+      "b_ms": 123165,
+      "transit_ms": 420,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 128486000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 127225,
+      "b_ms": 126665,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 132407000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 130725,
+      "b_ms": 131285,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 136466000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 135345,
+      "b_ms": 134645,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 140387000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 138705,
+      "b_ms": 139265,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 144446000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 143325,
+      "b_ms": 142625,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 148367000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 146685,
+      "b_ms": 147245,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 152426000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 151305,
+      "b_ms": 150605,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 156487000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 154665,
+      "b_ms": 155225,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 160546000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 159285,
+      "b_ms": 158585,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 164467000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 162645,
+      "b_ms": 163205,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 168526000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 167265,
+      "b_ms": 166565,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 172447000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 170625,
+      "b_ms": 171185,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 176506000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 175245,
+      "b_ms": 174685,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 180427000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 178745,
+      "b_ms": 179165,
+      "transit_ms": 420,
+      "valid": 7,
+      "kind": "complete"
+    }
+  ],
+  "acks": [
+    {
+      "t_us": 5012000,
+      "rx_us": 5012000,
+      "latency_us": 0,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 5013000,
+      "rx_us": 5012000,
+      "latency_us": 1000,
+      "cmd": "status"
+    },
+    {
+      "t_us": 178020000,
+      "rx_us": 178020000,
+      "latency_us": 0,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 178022000,
+      "rx_us": 178020000,
+      "latency_us": 2000,
+      "cmd": "status"
+    },
+    {
+      "t_us": 178026000,
+      "rx_us": 178021000,
+      "latency_us": 5000,
+      "cmd": "QSTAT"
+    }
+  ],
+  "complete_ab": 22,
+  "complete_ba": 21,
+  "started_utc": "2026-11-27T10:54:34.969216+00:00",
+  "elf_sha256": "1158a25583a7670ca46457a3af009fd9cbbede8e6b5f2ae689f5b05a6d757074",
+  "port": 48500,
+  "target_ms": 180000,
+  "finished_utc": "2026-11-27T10:57:40.740260+00:00",
+  "wall_seconds": 185.7707796249997,
+  "stop_reason": "mcu_target",
+  "uart_sha256": "7a5e96bff2c7a83ba231062b333d8222ed4977b68d246aabc3024f0e7ca6b5a9",
+  "input_plan_sha256": "466d0e7582e99d483b4f1482b78714e96ede3e4251226107f14211dd4939db47",
+  "planned_transmissions": 2,
+  "sent_transmissions": 2
+}

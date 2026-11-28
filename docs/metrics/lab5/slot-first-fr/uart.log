@@ -1,0 +1,30 @@
+init,adc=0
+init,cal=0
+BOOT product=LaneLedger lab=5 build=lane-qp-v8 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128
+FIRST sensor=adc t_us=157000
+BMP t_ms=186 rc=ok id=55 fallback=0 sample_ms=185
+FIRST sensor=A t_us=177000
+FIRST sensor=bmp t_us=185000
+FIRST sensor=B t_us=247000
+ZONE t_us=457000 side=A state=free mm=1556 active=750 lock=0
+ZONE t_us=527000 side=B state=free mm=1556 active=750 lock=0
+ACK t_us=895000 rx_us=895000 latency_us=0 cmd=status
+STATUS t_ms=896 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=2048 requested=750 active=750 lock=0 ab=0 ba=0 results=0 records=0 damaged=128 store_errors=0 rx_drop=0 ore=0 tx_faults=0
+BMP t_ms=1172 rc=ok id=55 fallback=0 sample_ms=1171
+ACK t_us=1196000 rx_us=1196000 latency_us=0 cmd=erase-journal
+ERASE empty=1 ok=0
+ACK t_us=1895000 rx_us=1895000 latency_us=0 cmd=status
+STATUS t_ms=1896 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=2048 requested=750 active=750 lock=0 ab=0 ba=0 results=0 records=0 damaged=128 store_errors=0 rx_drop=0 ore=0 tx_faults=0
+BMP t_ms=2172 rc=ok id=55 fallback=0 sample_ms=2171
+ZONE t_us=2552000 side=A state=present mm=519 active=750 lock=1
+BMP t_ms=3172 rc=ok id=55 fallback=0 sample_ms=3171
+ZONE t_us=3182000 side=B state=present mm=519 active=750 lock=1
+ZONE t_us=3817000 side=A state=free mm=1556 active=750 lock=1
+BMP t_ms=4173 rc=ok id=55 fallback=0 sample_ms=4172
+ZONE t_us=4447000 side=B state=free mm=1556 active=750 lock=0
+RESULT t_us=4448000 stored=0 pass id=0 dir=1 a_ms=2627 b_ms=3182 transit_ms=555 valid=7 kind=complete
+STATUS t_ms=5035 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=2048 requested=750 active=750 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1 rx_drop=0 ore=0 tx_faults=0
+BMP t_ms=5172 rc=ok id=55 fallback=0 sample_ms=5171
+BMP t_ms=6172 rc=ok id=55 fallback=0 sample_ms=6171
+ZONE t_us=6542000 side=B state=present mm=519 active=750 lock=1
+ACK t_us=6995000 rx_us=6995000 latency_us=0 cmd=export

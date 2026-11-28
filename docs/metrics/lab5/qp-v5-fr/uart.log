@@ -1,0 +1,20 @@
+init,adc=0
+init,cal=0
+BOOT product=LaneLedger lab=5 build=lane-qp-v5 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128
+FIRST sensor=adc t_us=156000
+BMP t_ms=186 rc=ok id=55 fallback=0 sample_ms=185
+FIRST sensor=A t_us=177000
+FIRST sensor=bmp t_us=185000
+FIRST sensor=B t_us=247000
+ZONE t_us=457000 side=A state=free mm=1556 active=750 lock=0
+ZONE t_us=527000 side=B state=free mm=1556 active=750 lock=0
+ACK t_us=895000 rx_us=895000 latency_us=0 cmd=status
+STATUS t_ms=896 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=2048 requested=750 active=750 lock=0 ab=0 ba=0 results=0 records=0 damaged=128 store_errors=0 rx_drop=0 ore=0 tx_faults=0
+BMP t_ms=1172 rc=ok id=55 fallback=0 sample_ms=1171
+ACK t_us=1196000 rx_us=1196000 latency_us=0 cmd=erase-journal
+ERASE empty=1 ok=0
+ACK t_us=1895000 rx_us=1895000 latency_us=0 cmd=status
+STATUS t_ms=1896 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=2048 requested=750 active=750 lock=0 ab=0 ba=0 results=0 records=0 damaged=128 store_errors=0 rx_drop=0 ore=0 tx_faults=0
+BMP t_ms=2172 rc=ok id=55 fallback=0 sample_ms=2171
+ZONE t_us=2552000 side=A state=present mm=519 active=750 lock=1
+FATAL qp=qf_time id=450 t_ms=3182 rq=0 cq=0 lq=0 pool=12 irq=0 current=ledger

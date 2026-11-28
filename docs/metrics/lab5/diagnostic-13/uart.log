@@ -1,0 +1,98 @@
+BOOT product=LaneLedger lab=5 experiment=13 build=lane-diag
+PROBE kind=alarm_wait i=1 elapsed_ms=0 t_ms=162
+ALARM pending=1
+PROBE kind=log_done i=1 elapsed_ms=80 t_ms=237
+PROBE kind=alarm_wait i=2 elapsed_ms=0 t_ms=282
+ALARM pending=1
+PROBE kind=log_done i=2 elapsed_ms=80 t_ms=357
+PROBE kind=alarm_wait i=3 elapsed_ms=0 t_ms=402
+ALARM pending=1
+PROBE kind=log_done i=3 elapsed_ms=80 t_ms=477
+PROBE kind=alarm_wait i=4 elapsed_ms=0 t_ms=522
+ALARM pending=1
+PROBE kind=log_done i=4 elapsed_ms=80 t_ms=597
+PROBE kind=alarm_wait i=5 elapsed_ms=0 t_ms=642
+ALARM pending=1
+PROBE kind=log_done i=5 elapsed_ms=80 t_ms=717
+PROBE kind=alarm_wait i=6 elapsed_ms=0 t_ms=762
+ALARM pending=1
+PROBE kind=log_done i=6 elapsed_ms=80 t_ms=837
+PROBE kind=alarm_wait i=7 elapsed_ms=0 t_ms=882
+ALARM pending=1
+PROBE kind=log_done i=7 elapsed_ms=80 t_ms=957
+PROBE kind=alarm_wait i=8 elapsed_ms=0 t_ms=1002
+ALARM pending=1
+PROBE kind=log_done i=8 elapsed_ms=80 t_ms=1077
+PROBE kind=alarm_wait i=9 elapsed_ms=0 t_ms=1122
+ALARM pending=1
+PROBE kind=log_done i=9 elapsed_ms=80 t_ms=1197
+PROBE kind=alarm_wait i=10 elapsed_ms=0 t_ms=1242
+ALARM pending=1
+PROBE kind=log_done i=10 elapsed_ms=80 t_ms=1317
+PROBE kind=alarm_wait i=11 elapsed_ms=0 t_ms=1362
+ALARM pending=1
+PROBE kind=log_done i=11 elapsed_ms=80 t_ms=1437
+PROBE kind=alarm_wait i=12 elapsed_ms=0 t_ms=1482
+ALARM pending=1
+PROBE kind=log_done i=12 elapsed_ms=80 t_ms=1557
+PROBE kind=alarm_wait i=13 elapsed_ms=0 t_ms=1602
+ALARM pending=1
+PROBE kind=log_done i=13 elapsed_ms=80 t_ms=1677
+PROBE kind=alarm_wait i=14 elapsed_ms=0 t_ms=1722
+ALARM pending=1
+PROBE kind=log_done i=14 elapsed_ms=80 t_ms=1797
+PROBE kind=alarm_wait i=15 elapsed_ms=0 t_ms=1842
+ALARM pending=1
+PROBE kind=log_done i=15 elapsed_ms=80 t_ms=1917
+PROBE kind=alarm_wait i=16 elapsed_ms=0 t_ms=1962
+ALARM pending=1
+PROBE kind=log_done i=16 elapsed_ms=80 t_ms=2037
+PROBE kind=alarm_wait i=17 elapsed_ms=0 t_ms=2082
+ALARM pending=1
+PROBE kind=log_done i=17 elapsed_ms=80 t_ms=2157
+PROBE kind=alarm_wait i=18 elapsed_ms=0 t_ms=2202
+ALARM pending=1
+PROBE kind=log_done i=18 elapsed_ms=80 t_ms=2277
+PROBE kind=alarm_wait i=19 elapsed_ms=0 t_ms=2322
+ALARM pending=1
+PROBE kind=log_done i=19 elapsed_ms=80 t_ms=2397
+PROBE kind=alarm_wait i=20 elapsed_ms=0 t_ms=2442
+ALARM pending=1
+PROBE kind=log_done i=20 elapsed_ms=80 t_ms=2517
+PROBE kind=alarm_wait i=21 elapsed_ms=0 t_ms=2562
+ALARM pending=1
+PROBE kind=log_done i=21 elapsed_ms=80 t_ms=2637
+PROBE kind=alarm_wait i=22 elapsed_ms=0 t_ms=2682
+ALARM pending=1
+PROBE kind=log_done i=22 elapsed_ms=80 t_ms=2757
+PROBE kind=alarm_wait i=23 elapsed_ms=0 t_ms=2802
+ALARM pending=1
+PROBE kind=log_done i=23 elapsed_ms=80 t_ms=2877
+PROBE kind=alarm_wait i=24 elapsed_ms=0 t_ms=2922
+ALARM pending=1
+PROBE kind=log_done i=24 elapsed_ms=80 t_ms=2997
+PROBE kind=alarm_wait i=25 elapsed_ms=0 t_ms=3042
+ALARM pending=1
+PROBE kind=log_done i=25 elapsed_ms=80 t_ms=3117
+PROBE kind=alarm_wait i=26 elapsed_ms=0 t_ms=3162
+ALARM pending=1
+PROBE kind=log_done i=26 elapsed_ms=80 t_ms=3237
+PROBE kind=alarm_wait i=27 elapsed_ms=0 t_ms=3282
+ALARM pending=1
+PROBE kind=log_done i=27 elapsed_ms=80 t_ms=3357
+PROBE kind=alarm_wait i=28 elapsed_ms=0 t_ms=3402
+ALARM pending=1
+PROBE kind=log_done i=28 elapsed_ms=80 t_ms=3477
+PROBE kind=alarm_wait i=29 elapsed_ms=0 t_ms=3522
+ALARM pending=1
+PROBE kind=log_done i=29 elapsed_ms=80 t_ms=3597
+PROBE kind=alarm_wait i=30 elapsed_ms=0 t_ms=3642
+ALARM pending=1
+PROBE kind=log_done i=30 elapsed_ms=80 t_ms=3717
+TASK name=logger priority=1 state=0 runtime_ms=180 free_words=161 total_ms=3761
+TASK name=IDLE priority=0 state=1 runtime_ms=3450 free_words=108 total_ms=3761
+TASK name=medium priority=2 state=2 runtime_ms=0 free_words=164 total_ms=3761
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=156 total_ms=3761
+TASK name=sensor priority=3 state=2 runtime_ms=120 free_words=151 total_ms=3761
+OS tick_hz=1000 tick_calls=3791 switches=216 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples

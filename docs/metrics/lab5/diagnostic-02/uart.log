@@ -1,0 +1,38 @@
+BOOT product=LaneLedger lab=5 experiment=2 build=lane-diag
+PROBE kind=resource i=1 elapsed_ms=80 t_ms=237
+PROBE kind=resource i=2 elapsed_ms=80 t_ms=871
+PROBE kind=resource i=3 elapsed_ms=80 t_ms=1505
+PROBE kind=resource i=4 elapsed_ms=80 t_ms=2139
+PROBE kind=resource i=5 elapsed_ms=80 t_ms=2773
+PROBE kind=resource i=6 elapsed_ms=80 t_ms=3407
+PROBE kind=resource i=7 elapsed_ms=80 t_ms=4041
+PROBE kind=resource i=8 elapsed_ms=80 t_ms=4675
+PROBE kind=resource i=9 elapsed_ms=80 t_ms=5309
+PROBE kind=resource i=10 elapsed_ms=80 t_ms=5943
+PROBE kind=resource i=11 elapsed_ms=80 t_ms=6578
+PROBE kind=resource i=12 elapsed_ms=80 t_ms=7213
+PROBE kind=resource i=13 elapsed_ms=80 t_ms=7848
+PROBE kind=resource i=14 elapsed_ms=80 t_ms=8483
+PROBE kind=resource i=15 elapsed_ms=80 t_ms=9118
+PROBE kind=resource i=16 elapsed_ms=80 t_ms=9753
+PROBE kind=resource i=17 elapsed_ms=80 t_ms=10388
+PROBE kind=resource i=18 elapsed_ms=80 t_ms=11023
+PROBE kind=resource i=19 elapsed_ms=80 t_ms=11658
+PROBE kind=resource i=20 elapsed_ms=80 t_ms=12293
+PROBE kind=resource i=21 elapsed_ms=80 t_ms=12928
+PROBE kind=resource i=22 elapsed_ms=80 t_ms=13563
+PROBE kind=resource i=23 elapsed_ms=80 t_ms=14198
+PROBE kind=resource i=24 elapsed_ms=80 t_ms=14833
+PROBE kind=resource i=25 elapsed_ms=80 t_ms=15468
+PROBE kind=resource i=26 elapsed_ms=80 t_ms=16103
+PROBE kind=resource i=27 elapsed_ms=80 t_ms=16738
+PROBE kind=resource i=28 elapsed_ms=80 t_ms=17373
+PROBE kind=resource i=29 elapsed_ms=80 t_ms=18008
+PROBE kind=resource i=30 elapsed_ms=80 t_ms=18643
+TASK name=logger priority=1 state=0 runtime_ms=2400 free_words=172 total_ms=19202
+TASK name=IDLE priority=0 state=1 runtime_ms=10650 free_words=108 total_ms=19202
+TASK name=bus priority=4 state=2 runtime_ms=7 free_words=180 total_ms=19202
+TASK name=sensor priority=3 state=2 runtime_ms=134 free_words=151 total_ms=19202
+TASK name=medium priority=2 state=2 runtime_ms=6007 free_words=157 total_ms=19202
+OS tick_hz=1000 tick_calls=19233 switches=216 heap_total=0 heap_free=0 heap_min=0
+DIAG done samples
