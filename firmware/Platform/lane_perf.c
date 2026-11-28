@@ -2,10 +2,14 @@
 #include "main.h"
 uint32_t lane_now_us(void)
 {
+#ifdef LANE_RTOS
+    return HAL_GetTick()*1000U; /* Atomic ms; sub-ms truth is native VCD. */
+#else
     uint32_t before,after,ticks;
     do { before=HAL_GetTick(); ticks=SysTick->VAL; after=HAL_GetTick(); }
     while (before!=after);
     return before*1000U + (SysTick->LOAD-ticks)/((SysTick->LOAD+1U)/1000U);
+#endif
 }
 void lane_stat_add(LaneStat *s,uint32_t value)
 {

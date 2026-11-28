@@ -8,8 +8,15 @@ import urllib.request
 def fields(line):
     return {k:int(v) if v.isdigit() else v for k,v in re.findall(r'(\w+)=([^\s]+)',line)}
 
+def save_result(path, result):
+    staging = path.with_suffix(".tmp")
+    staging.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
+    staging.replace(path)
+
 def validate(log, target):
-    lines=log.splitlines();times=[];boots=0;stats={};periods={};mem=[];results=[];ack=[];first={}
+    # recv() may include the start of a row after the final complete timestamp.
+    lines = log.rpartition("\n")[0].splitlines()
+    times=[];boots=0;stats={};periods={};mem=[];results=[];ack=[];first={}
     for line in lines:
         d=fields(line)
         if line.startswith('BOOT '):boots+=1
@@ -23,10 +30,12 @@ def validate(log, target):
     gaps=[b-a for a,b in zip(times,times[1:])]
     elapsed=times[-1]-times[0] if times else 0
     errors=[]
+    if any(line.startswith('FATAL ') for line in lines):errors.append('fatal firmware diagnostic')
     if boots!=1:errors.append(f'boot_count={boots}')
     if elapsed<target:errors.append(f'MCU interval {elapsed} < {target}')
     if any(x<0 or x>10000 for x in gaps):errors.append('MCU timestamp discontinuity')
     if not stats or not mem:errors.append('missing final stats/memory')
+    if mem and times and times[-1]-mem[-1]['t_ms']>10000:errors.append('final metrics snapshot is stale')
     if mem and any(m['stack']>=m['stack_reserved'] for m in mem):errors.append('stack exhausted')
     if len(mem)>=2 and mem[-1]['heap_used']!=mem[0]['heap_used']:errors.append('heap growth')
     return {'valid':not errors,'errors':errors,'target_mcu_ms':target,'mcu_elapsed_ms':elapsed,
@@ -56,7 +65,8 @@ def main():
     plan_index=0;anchor_ms=None;anchor_wall=None
     txlog=(a.out/'transmitted.jsonl').open('w') if plan else None
     raw=(a.out/'transport.raw').open('wb');log=(a.out/'uart.log').open('wb')
-    reason='wall_timeout'
+    reason='wall_timeout';transport_errno=None;checkpoint_written=False
+    receive=(a.out/'host-receive.jsonl').open('w')
     try:
         while time.monotonic()-start<a.max_wall_seconds:
             if plan:
@@ -68,6 +78,7 @@ def main():
             try:data=sock.recv(65536)
             except socket.timeout:continue
             if not data:reason='transport_closed';break
+            receive.write(json.dumps({'utc':datetime.now(timezone.utc).isoformat(),'monotonic_s':time.monotonic(),'bytes':len(data)})+'\n');receive.flush()
             raw.write(data);raw.flush();clean=bytearray()
             for b in data:
                 if telnet==0:
@@ -96,24 +107,40 @@ def main():
                     if 't_us' in d:
                         stamp=d['t_us']/1000
                         if anchor_ms is None or stamp>=anchor_ms:anchor_ms=stamp;anchor_wall=time.monotonic()
+            if a.target_ms>=3600000 and not checkpoint_written and first_ms is not None and last_ms-first_ms>=180000:
+                check=validate(uart.decode('utf-8',errors='replace'),180000)
+                # Periodic status is sufficient here; the final full stats arrive
+                # near the end of S2. Preserve this distinction in the checkpoint.
+                check['errors']=[e for e in check['errors'] if e!='final metrics snapshot is stale']
+                check['valid']=not check['errors']
+                check.update(checkpoint_utc=datetime.now(timezone.utc).isoformat(),stage='first3min',elf_sha256=meta['elf_sha256'],metrics_snapshot_kind='initial_only; full stats at end of S2')
+                save_result(a.out/'first3min.json',check);checkpoint_written=True
             if first_ms is not None and last_ms-first_ms>=a.target_ms+2000:
                 reason='mcu_target';break
+    except ConnectionError as error:
+        reason='transport_error'
+        transport_errno=error.errno
     finally:
-        sock.close();raw.close();log.close()
+        sock.close();raw.close();log.close();receive.close()
         if txlog:txlog.close()
     result=validate(uart.decode('utf-8',errors='replace'),a.target_ms)
     result.update(meta,finished_utc=datetime.now(timezone.utc).isoformat(),
                   wall_seconds=time.monotonic()-start,stop_reason=reason,
                   uart_sha256=hashlib.sha256(bytes(uart)).hexdigest())
+    if transport_errno is not None:
+        result['transport_errno']=transport_errno
     if a.input_plan:
         result.update(input_plan_sha256=hashlib.sha256(a.input_plan.read_bytes()).hexdigest(),planned_transmissions=len(plan),sent_transmissions=plan_index)
     if reason!='mcu_target':result['valid']=False;result['errors'].append(reason)
-    (a.out/'S2.result.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+    save_result(a.out/'S2.result.json',result)
     if a.wake_file and a.wake_file.exists():
         request=urllib.request.Request(a.wake_file.read_text().strip(),
             data=json.dumps({'event':'collector_done','out':str(a.out),'valid':result['valid']}).encode(),
-            headers={'Content-Type':'application/json'},method='POST')
-        try:urllib.request.urlopen(request,timeout=20).read()
+            headers={'Content-Type':'application/json','User-Agent':'LaneLedger-lab3-collector/1.0'},method='POST')
+        try:
+            with urllib.request.urlopen(request,timeout=20) as response:
+                response.read()
+                (a.out/'wake-delivery.json').write_text(json.dumps({'status':response.status,'utc':datetime.now(timezone.utc).isoformat()})+'\n')
         except Exception as e:(a.out/'wake-error.txt').write_text(type(e).__name__)
     print(json.dumps({'valid':result['valid'],'mcu_elapsed_ms':result['mcu_elapsed_ms'],'out':str(a.out)}),flush=True)
 if __name__=='__main__':main()

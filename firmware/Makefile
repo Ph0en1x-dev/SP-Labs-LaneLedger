@@ -30,7 +30,23 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+LAB ?= 4
+TICK_HZ ?= 1000
+DIAG ?= 0
+COMPARE ?= 0
+ifeq ($(LAB),4)
+BUILD_DIR ?= build-lab4-t$(TICK_HZ)-d$(DIAG)
+else
+ifeq ($(COMPARE),1)
+BUILD_DIR ?= build-lab3-common
+OPT = -Os -flto
+else
+BUILD_DIR ?= build-lab3
+endif
+endif
+ifeq ($(LAB),4)
+OPT = -Os -flto
+endif
 
 ######################################
 # source
@@ -38,7 +54,7 @@ BUILD_DIR = build
 # C sources
 C_SOURCES =  \
 Core/Src/main.c \
-Platform/lane_board.c \
+$(BOARD_SOURCE) \
 Devices/lane_sensors.c \
 App/zones.c \
 App/passage.c \
@@ -66,6 +82,19 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+ifeq ($(LAB),4)
+BOARD_SOURCE = Platform/lane_board.c
+RTOS = Middlewares/FreeRTOS
+C_SOURCES += $(RTOS)/tasks.c $(RTOS)/queue.c $(RTOS)/list.c $(RTOS)/portable/MemMang/heap_4.c $(RTOS)/portable/GCC/ARM_CM0/port.c $(RTOS)/portable/GCC/ARM_CM0/portasm.c Platform/lane_os.c Platform/lane_diag.c
+else
+ifeq ($(COMPARE),1)
+BOARD_SOURCE = Platform/lane_board_compare.c
+C_SOURCES := $(filter-out Platform/lane_perf.c,$(C_SOURCES)) Platform/lane_perf_compare.c
+else
+BOARD_SOURCE = Platform/lane_board_lab3.c
+endif
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -131,8 +160,15 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 
+ifeq ($(LAB),4)
+C_DEFS += -DLANE_RTOS=1 -DLANE_TICK_HZ=$(TICK_HZ) -DLANE_DIAG=$(DIAG)
+C_INCLUDES += -I$(RTOS)/include -I$(RTOS)/portable/GCC/ARM_CM0
+endif
+
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
+
+$(BUILD_DIR)/portasm.o $(BUILD_DIR)/port.o $(BUILD_DIR)/syscalls.o $(BUILD_DIR)/sysmem.o: CFLAGS += -fno-lto
 
 $(BUILD_DIR)/lane_board.o $(BUILD_DIR)/lane_sensors.o $(BUILD_DIR)/zones.o: EXTRA_WARN = -Wextra
 CFLAGS += -fstack-usage -Wstack-usage=768 $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall $(EXTRA_WARN) -fdata-sections -ffunction-sections
@@ -151,6 +187,9 @@ CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)"
 #######################################
 # link script
 LDSCRIPT = STM32C031C6Tx_FLASH.ld
+ifeq ($(LAB),4)
+LDSCRIPT = STM32C031C6Tx_RTOS.ld
+endif
 
 # libraries
 LIBS = -lc -lm -lnosys 

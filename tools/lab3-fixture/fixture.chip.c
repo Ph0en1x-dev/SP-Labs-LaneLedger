@@ -43,16 +43,16 @@ static void tick(void *ctx)
     pin_mode(sda,INPUT);
     pin_dac_write(dac,2.5f);
     mask(0);
-    if (mode==2U && ms<2000U) { unknown[0]=true;pin_mode(sda,OUTPUT_LOW); }
+    if ((mode==2U || mode==6U) && ms<2000U) { unknown[0]=true;pin_mode(sda,OUTPUT_LOW); }
     if ((mode==1U || mode==3U) && ms>=10000U) {
         unsigned cycle=(ms-10000U)/60000U;
         route((ms-10000U)%60000U,(cycle&1U)!=0);
     }
-    if (mode==2U && ms>=10000U && ms<250000U) {
+    if ((mode==2U || mode==6U) && ms>=10000U && ms<250000U) {
         unsigned cycle=(ms-10000U)/4000U;
         route((ms-10000U)%4000U,(cycle&1U)!=0);
     }
-    if (mode==2U && ms>=250000U && ms<280000U) {
+    if ((mode==2U || mode==6U) && ms>=250000U && ms<280000U) {
         unsigned t=ms-250000U;
         if (t<3000U) mask(t<500?0:t<2000?3:0);
         else if (t<7000U) mask(t<3500?0:t<4100?1:t<4700?3:t<5300?1:0);
@@ -62,7 +62,7 @@ static void tick(void *ctx)
         else if (t<25000U) pin_mode(sda,OUTPUT_LOW);
         else mask(0);
     }
-    if (mode==2U && ms>=280000U && ms<420000U) {
+    if ((mode==2U || mode==6U) && ms>=280000U && ms<420000U) {
         unsigned t=ms-280000U,cycle=t/4000U,phase=t%4000U;
         route(phase,(cycle&1U)!=0);
         /* Seeded phase offsets place physical zone entry during RAM export. */
@@ -70,13 +70,14 @@ static void tick(void *ctx)
         if (phase==export_phase) send("export\n");
         if (phase==3000U) send("zones\nthreshold\n");
     }
-    if (mode==2U && ms>=420000U && ms<440000U) {
+    if ((mode==2U || mode==6U) && ms>=420000U && ms<440000U) {
         unsigned t=ms-420000U;
         unsigned interval=t<5000?200:t<10000?50:t<15000?10:1;
         if (ms-last_command>=interval) { send("status\n");last_command=ms; }
     }
-    if (mode==4U && ms>=10000U && ms<310000U) {
-        unsigned phase=(ms-10000U)%10000U;
+    unsigned fault_start=mode==6U?450000U:10000U;
+    if ((mode==4U || mode==6U) && ms>=fault_start && ms<fault_start+300000U) {
+        unsigned phase=(ms-fault_start)%10000U;
         if (phase>=600U && phase<4500U) {
             mask(1);
             if (phase>=1200U) pin_dac_write(dac,0.0f);
@@ -88,11 +89,11 @@ static void tick(void *ctx)
         }
         if (phase==1400U || phase==6600U) send("threshold\nzones\nstatus\n");
     }
-    unsigned end=mode==1U?3600000U:mode==2U?450000U:mode==3U?240000U:310000U;
+    unsigned end=mode==6U?750000U:mode==1U?3600000U:mode==2U?450000U:mode==3U?240000U:310000U;
     if (!started && ms>=5000U) { send("stats\nstatus\n");started=true; }
     if (mode==1U && ms%60000U==30000U) send("status\n");
-    if (mode==2U && (ms==248000U || ms==278000U || ms==418000U)) send("stats\nstatus\n");
-    if (mode==2U && ms==445000U) send("reset-session\nstatus\nexport\n");
+    if ((mode==2U || mode==6U) && (ms==248000U || ms==278000U || ms==418000U)) send("stats\nstatus\n");
+    if ((mode==2U || mode==6U) && ms==445000U) send("reset-session\nstatus\nexport\n");
     if (!ended && ms>=end-2000U) { send("stats\nstatus\n");ended=true; }
 }
 void chip_init(void)

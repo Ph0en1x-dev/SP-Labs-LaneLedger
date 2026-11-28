@@ -1,3 +1,8 @@
+LAB ?= 4
+TICK_HZ ?= 1000
+DIAG ?= 0
+COMPARE ?= 0
+FW_SOURCE ?= 378688fe77d1
 IMAGE ?= laneledger-stm32c0:local
 
 .PHONY: image build clean
@@ -8,7 +13,7 @@ image:
 build: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all FW_SOURCE=$(shell git rev-parse --short=12 HEAD)
+		make -C firmware all LAB=$(LAB) TICK_HZ=$(TICK_HZ) DIAG=$(DIAG) COMPARE=$(COMPARE) FW_SOURCE=$(FW_SOURCE)
 
 clean:
 	$(MAKE) -C firmware clean

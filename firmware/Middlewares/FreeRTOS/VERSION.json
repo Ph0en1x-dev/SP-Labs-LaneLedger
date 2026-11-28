@@ -1,0 +1,7 @@
+{
+  "tag": "V11.1.0",
+  "source": "https://codeload.github.com/FreeRTOS/FreeRTOS-Kernel/tar.gz/refs/tags/V11.1.0",
+  "archive_sha256": "0e21928b3bcc4f9bcaf7333fb1c8c0299d97e2ec9e13e3faa2c5a7ac8a3bc573",
+  "port": "GCC/ARM_CM0",
+  "license": "MIT"
+}

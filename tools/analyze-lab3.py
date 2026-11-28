@@ -49,7 +49,19 @@ def uart_lines(data):
             yield first,last,text.decode('ascii',errors='replace').strip();text.clear()
 def main():
     p=argparse.ArgumentParser();p.add_argument('run',type=Path);p.add_argument('--plot',action='store_true');a=p.parse_args();root=a.run
-    rows,end=read_vcd(root/'capture.vcd');tx=uart(rows['tx']);rx=uart(rows['rx']);txlines=list(uart_lines(tx));rxlines=list(uart_lines(rx))
+    rows,end=read_vcd(root/'capture.vcd');capture_end=end
+    saved=json.loads((root/'S2.result.json').read_text())
+    full_lines=list(uart_lines(uart(rows['tx'])))
+    # The collector stops on a complete MCU-stamped line. Exclude GUI Stop tail.
+    terminal=[]
+    for start,line_end,line in full_lines:
+        m=re.match(r'(?:BMP|STATUS|MEM) t_ms=(\d+)',line)
+        if m and int(m[1])==saved.get('last_mcu_ms'):terminal.append(int(line_end+10e9/115200))
+    if terminal:
+        end=min(capture_end,max(terminal))
+        for name,(times,values) in rows.items():
+            n=bisect_right(times,end);rows[name]=(times[:n],values[:n])
+    tx=uart(rows['tx']);rx=uart(rows['rx']);txlines=list(uart_lines(tx));rxlines=list(uart_lines(rx))
     (root/'vcd-uart.log').write_text('\n'.join(s for _,_,s in txlines)+'\n')
     (root/'vcd-input.log').write_text('\n'.join(f'{t/1e9:.9f} {s}' for t,_,s in rxlines)+'\n')
     metrics={}
@@ -77,8 +89,22 @@ def main():
         m=re.search(r'^ZONE t_us=(\d+) side=([AB]) state=(\w+)',line)
         if m:zones.append({'uart_vcd_ns':t,'mcu_us':int(m[1]),'side':m[2],'state':m[3]})
     marks=list(rows['zone'][0]);paired=[]
-    for z,mark in zip(zones,marks):
-        # GPIO toggles immediately before formatting/transmitting each ZONE.
+    stand=json.loads((root/'stand.json').read_text()) if (root/'stand.json').exists() else {}
+    rtos=stand.get('lab')==4
+    offset=statistics.median([mark-z['mcu_us']*1000 for mark,z in zip(marks[:20],zones[:20])]) if rtos and zones and marks else 0
+    for z in zones:
+        if rtos:
+            expected=z['mcu_us']*1000+offset
+            i=bisect_right(marks,expected)
+            candidates=marks[max(0,i-1):min(len(marks),i+1)]
+            if not candidates:continue
+            mark=min(candidates,key=lambda t:abs(t-expected))
+            if abs(mark-expected)>2000000:continue
+        else:
+            i=bisect_right(marks,z['uart_vcd_ns'])-1
+            if i<0:continue
+            mark=marks[i]
+        # Lab3 toggles before output; Lab4 carries the producer timestamp through its queue.
         paired.append({'gpio_vcd_ns':mark,**z,'gpio_minus_mcu_us':mark/1e3-z['mcu_us']})
     metrics['zone_gpio_vs_mcu_offset_us']=summarize([x['gpio_minus_mcu_us'] for x in paired])
     # Pair command newlines on RX to ACK first start bit on TX, by FIFO and text.
@@ -88,22 +114,27 @@ def main():
         if not cmd:continue
         # Dropped repeated status commands in the flood have no request IDs.
         # Keep MCU rx_us as authority; cross-check uniquely paired short traffic.
-        if stand.get('mode')==2 and 420e9<=newline<444e9:continue
+        if stand.get('mode') in [2,6] and cmd=='status':continue
         for i in range(cursor,len(txlines)):
-            t,_,line=txlines[i]
-            if t>=newline and line.startswith('ACK ') and line.endswith('cmd='+cmd):
+            t,line_end,line=txlines[i]
+            # A lost command must not consume an ACK from minutes later.
+            # All non-flood command instances are at least four seconds apart;
+            # retain unmatched requests separately rather than inventing latency.
+            if newline<=t<newline+3000000000 and line.startswith('ACK ') and line.endswith('cmd='+cmd):
                 stamp=re.search(r'latency_us=(\d+)',line)
                 ack.append({'command':cmd,'rx_newline_start_ns':newline,'ack_start_ns':t,
                             'wire_reply_us':(t-(newline+10e9/115200))/1e3,
+                            'wire_first_line_us':(line_end-newline)/1e3,
                             'mcu_reply_us':int(stamp[1]) if stamp else None})
                 cursor=i+1;break
     metrics['reply_wire_us']=summarize([x['wire_reply_us'] for x in ack])
+    metrics['reply_first_line_us']=summarize([x['wire_first_line_us'] for x in ack])
     metrics['reply_mcu_us']=summarize([x['mcu_reply_us'] for x in ack if x['mcu_reply_us'] is not None])
     metrics['reply_wire_minus_mcu_us']=summarize([x['wire_reply_us']-x['mcu_reply_us'] for x in ack if x['mcu_reply_us'] is not None])
     # For every scheduled distance transition, choose the first confirmed matching
     # zone marker. The test C timer's get_sim_nanos uses this same VCD clock.
     changes=[]
-    if stand.get('mode')==2:
+    if stand.get('mode') in [2,6]:
         for base,count in [(10000,60),(280000,35)]:
             for cycle in range(count):
                 reverse=bool(cycle&1);order=['B','A'] if reverse else ['A','B'];start=base+cycle*4000
@@ -113,7 +144,7 @@ def main():
                     if matched:changes.append({'input_ns':t,'side':side,'state':st,'response_ns':matched['gpio_vcd_ns'],'latency_ms':(matched['gpio_vcd_ns']-t)/1e6,'phase':'normal' if base==10000 else 'export'})
         for phase in ['normal','export']:
             metrics['zone_'+phase+'_reaction_ms']=summarize([x['latency_ms'] for x in changes if x['phase']==phase])
-    out={'vcd_end_s':end/1e9,'metrics':metrics,'zone_pairs':paired,'command_pairs':ack,'distance_changes':changes,'export_wire':export_wire,'independent_period_comparison':comparison,
+    out={'vcd_end_s':end/1e9,'capture_end_s':capture_end/1e9,'collector_window_clipped':bool(terminal),'metrics':metrics,'zone_pairs':paired,'command_pairs':ack,'distance_changes':changes,'export_wire':export_wire,'independent_period_comparison':comparison,
          'limits':['VCD1ns event quantization is not physical sampling resolution.','wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.','Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay.'],
          'tx_bytes':len(tx),'rx_bytes':len(rx),'tx_boots':sum(s.startswith('BOOT ') for _,_,s in txlines)}
     (root/'analysis.json').write_text(json.dumps(out,indent=2)+'\n')
