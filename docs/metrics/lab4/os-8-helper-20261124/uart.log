@@ -1,0 +1,7 @@
+BOOT product=LaneLedger lab=4 diagnostic=8 build=378688fe77d1
+QUEUE attempts=100 accepted=4 lost=96 blocked_result=0 wait_ms=20 waiting=4
+TASK name=producer priority=3 state=0 runtime_ms=9 free_words=262 total_ms=40
+TASK name=IDLE priority=0 state=1 runtime_ms=20 free_words=107 total_ms=40
+TASK name=consumer priority=1 state=2 runtime_ms=0 free_words=231 total_ms=40
+OS tick_hz=1000 tick_calls=58 switches=4 heap_total=5632 heap_free=2112 heap_min=2112
+DIAG done queue

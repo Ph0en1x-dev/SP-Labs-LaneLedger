@@ -1,0 +1,1191 @@
+{
+  "valid": true,
+  "errors": [],
+  "target_mcu_ms": 3600000,
+  "mcu_elapsed_ms": 3602026,
+  "first_mcu_ms": 234,
+  "last_mcu_ms": 3602260,
+  "max_gap_ms": 1003,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 89264,
+      "min_us": 153,
+      "avg_us": 159,
+      "max_us": 3517
+    },
+    "ping": {
+      "name": "ping",
+      "n": 51103,
+      "min_us": 3432,
+      "avg_us": 9380,
+      "max_us": 17411
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 7196,
+      "min_us": 10374,
+      "avg_us": 10756,
+      "max_us": 66981
+    },
+    "route": {
+      "name": "route",
+      "n": 25551,
+      "min_us": 35,
+      "avg_us": 46,
+      "max_us": 87
+    },
+    "store": {
+      "name": "store",
+      "n": 60,
+      "min_us": 42,
+      "avg_us": 47,
+      "max_us": 50
+    },
+    "command": {
+      "name": "command",
+      "n": 62,
+      "min_us": 30846,
+      "avg_us": 33132,
+      "max_us": 106376
+    },
+    "log": {
+      "name": "log",
+      "n": 779,
+      "min_us": 12542,
+      "avg_us": 23437,
+      "max_us": 24461
+    },
+    "loop": {
+      "name": "loop",
+      "n": 22432200,
+      "min_us": 74,
+      "avg_us": 115,
+      "max_us": 106475
+    },
+    "reply": {
+      "name": "reply",
+      "n": 63,
+      "min_us": 45,
+      "avg_us": 1953,
+      "max_us": 115870
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 89263,
+      "min_us": 39011,
+      "avg_us": 40306,
+      "max_us": 133958,
+      "late_us": 93958,
+      "missed": 3
+    },
+    "ping": {
+      "name": "ping",
+      "n": 51102,
+      "min_us": 69008,
+      "avg_us": 70404,
+      "max_us": 173156,
+      "late_us": 103156,
+      "missed": 1
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 3597,
+      "min_us": 998916,
+      "avg_us": 1000022,
+      "max_us": 1017990,
+      "late_us": 17990,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 5091,
+      "stack": 768,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 169,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 3598175,
+      "stack": 896,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 164,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 166153,
+    "A": 248581,
+    "bmp": 262699,
+    "B": 318492
+  },
+  "results": [
+    {
+      "t_us": 12388414,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 10700,
+      "b_ms": 11262,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 72510942,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 71243,
+      "b_ms": 70551,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 132378628,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 130689,
+      "b_ms": 131251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 192511854,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 191243,
+      "b_ms": 190691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 252379643,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 250689,
+      "b_ms": 251251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 312511895,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 311243,
+      "b_ms": 310691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 372379658,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 370689,
+      "b_ms": 371251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 432511894,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 431243,
+      "b_ms": 430691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 492379694,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 490689,
+      "b_ms": 491251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 552511895,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 551243,
+      "b_ms": 550691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 612379626,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 610689,
+      "b_ms": 611251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 672511899,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 671243,
+      "b_ms": 670691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 732379702,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 730689,
+      "b_ms": 731251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 792511895,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 791243,
+      "b_ms": 790691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 852379657,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 850689,
+      "b_ms": 851251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 912511899,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 911243,
+      "b_ms": 910691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 972379665,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 970689,
+      "b_ms": 971251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1032511895,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1031243,
+      "b_ms": 1030691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1092380726,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1090689,
+      "b_ms": 1091251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1152513854,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1151243,
+      "b_ms": 1150691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1212383826,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1210689,
+      "b_ms": 1211251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1272516854,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1271243,
+      "b_ms": 1270691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1332385819,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1330689,
+      "b_ms": 1331251,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1392518894,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1391243,
+      "b_ms": 1390691,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1452458828,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1450762,
+      "b_ms": 1451184,
+      "transit_ms": 422,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1512451852,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1511316,
+      "b_ms": 1510624,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1572410699,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1570722,
+      "b_ms": 1571284,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1632523853,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1631249,
+      "b_ms": 1630697,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1692393825,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1690695,
+      "b_ms": 1691257,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1752459033,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1751322,
+      "b_ms": 1750630,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1812467051,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1810768,
+      "b_ms": 1811190,
+      "transit_ms": 422,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1872529854,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1871255,
+      "b_ms": 1870703,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1932398758,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 1930701,
+      "b_ms": 1931263,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 1992464144,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 1991328,
+      "b_ms": 1990636,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2052471790,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2050774,
+      "b_ms": 2051196,
+      "transit_ms": 422,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2112463854,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2111328,
+      "b_ms": 2110636,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2172403835,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2170707,
+      "b_ms": 2171269,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2232536895,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2231261,
+      "b_ms": 2230709,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2292496758,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2290668,
+      "b_ms": 2291230,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2352542852,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2351268,
+      "b_ms": 2350716,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2412410794,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2410714,
+      "b_ms": 2411276,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2472542938,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2471268,
+      "b_ms": 2470716,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2532410758,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2530714,
+      "b_ms": 2531276,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2592495853,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2591369,
+      "b_ms": 2590677,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2652484755,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2650787,
+      "b_ms": 2651209,
+      "transit_ms": 422,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2712477144,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2711341,
+      "b_ms": 2710649,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2772435723,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2770747,
+      "b_ms": 2771309,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2832549852,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2831274,
+      "b_ms": 2830722,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2892528819,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 2890691,
+      "b_ms": 2891262,
+      "transit_ms": 571,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 2952481853,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 2951347,
+      "b_ms": 2950655,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3012490819,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 3010793,
+      "b_ms": 3011215,
+      "transit_ms": 422,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3072554894,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 3071280,
+      "b_ms": 3070728,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3132423853,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 3130726,
+      "b_ms": 3131288,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3192487898,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 3191353,
+      "b_ms": 3190661,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3252495804,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 3250799,
+      "b_ms": 3251221,
+      "transit_ms": 422,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3312560894,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 3311286,
+      "b_ms": 3310734,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3372428755,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 3370732,
+      "b_ms": 3371294,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3432561938,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 3431286,
+      "b_ms": 3430734,
+      "transit_ms": 552,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3492430761,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 3490732,
+      "b_ms": 3491294,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 3552494894,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 3551360,
+      "b_ms": 3550668,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    }
+  ],
+  "acks": [
+    {
+      "t_us": 4998521,
+      "rx_us": 4998385,
+      "latency_us": 136,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 5114863,
+      "rx_us": 4998993,
+      "latency_us": 115870,
+      "cmd": "status"
+    },
+    {
+      "t_us": 29999052,
+      "rx_us": 29998993,
+      "latency_us": 59,
+      "cmd": "status"
+    },
+    {
+      "t_us": 90000320,
+      "rx_us": 90000243,
+      "latency_us": 77,
+      "cmd": "status"
+    },
+    {
+      "t_us": 150001582,
+      "rx_us": 150001493,
+      "latency_us": 89,
+      "cmd": "status"
+    },
+    {
+      "t_us": 210002874,
+      "rx_us": 210002743,
+      "latency_us": 131,
+      "cmd": "status"
+    },
+    {
+      "t_us": 270004123,
+      "rx_us": 270003993,
+      "latency_us": 130,
+      "cmd": "status"
+    },
+    {
+      "t_us": 330005361,
+      "rx_us": 330005243,
+      "latency_us": 118,
+      "cmd": "status"
+    },
+    {
+      "t_us": 390006654,
+      "rx_us": 390006493,
+      "latency_us": 161,
+      "cmd": "status"
+    },
+    {
+      "t_us": 450007864,
+      "rx_us": 450007743,
+      "latency_us": 121,
+      "cmd": "status"
+    },
+    {
+      "t_us": 510009139,
+      "rx_us": 510008993,
+      "latency_us": 146,
+      "cmd": "status"
+    },
+    {
+      "t_us": 570010288,
+      "rx_us": 570010243,
+      "latency_us": 45,
+      "cmd": "status"
+    },
+    {
+      "t_us": 630011654,
+      "rx_us": 630011493,
+      "latency_us": 161,
+      "cmd": "status"
+    },
+    {
+      "t_us": 690012914,
+      "rx_us": 690012743,
+      "latency_us": 171,
+      "cmd": "status"
+    },
+    {
+      "t_us": 750014140,
+      "rx_us": 750013993,
+      "latency_us": 147,
+      "cmd": "status"
+    },
+    {
+      "t_us": 810015361,
+      "rx_us": 810015243,
+      "latency_us": 118,
+      "cmd": "status"
+    },
+    {
+      "t_us": 870016584,
+      "rx_us": 870016493,
+      "latency_us": 91,
+      "cmd": "status"
+    },
+    {
+      "t_us": 930017838,
+      "rx_us": 930017743,
+      "latency_us": 95,
+      "cmd": "status"
+    },
+    {
+      "t_us": 990019080,
+      "rx_us": 990018993,
+      "latency_us": 87,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1050020288,
+      "rx_us": 1050020243,
+      "latency_us": 45,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1110021584,
+      "rx_us": 1110021493,
+      "latency_us": 91,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1170022907,
+      "rx_us": 1170022743,
+      "latency_us": 164,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1230024140,
+      "rx_us": 1230023993,
+      "latency_us": 147,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1290025331,
+      "rx_us": 1290025243,
+      "latency_us": 88,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1350026586,
+      "rx_us": 1350026493,
+      "latency_us": 93,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1410027907,
+      "rx_us": 1410027743,
+      "latency_us": 164,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1470029052,
+      "rx_us": 1470028993,
+      "latency_us": 59,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1530030306,
+      "rx_us": 1530030243,
+      "latency_us": 63,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1590031568,
+      "rx_us": 1590031493,
+      "latency_us": 75,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1650032907,
+      "rx_us": 1650032743,
+      "latency_us": 164,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1710034148,
+      "rx_us": 1710033993,
+      "latency_us": 155,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1770035323,
+      "rx_us": 1770035243,
+      "latency_us": 80,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1830036601,
+      "rx_us": 1830036493,
+      "latency_us": 108,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1890037839,
+      "rx_us": 1890037743,
+      "latency_us": 96,
+      "cmd": "status"
+    },
+    {
+      "t_us": 1950039140,
+      "rx_us": 1950038993,
+      "latency_us": 147,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2010040308,
+      "rx_us": 2010040243,
+      "latency_us": 65,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2070041568,
+      "rx_us": 2070041493,
+      "latency_us": 75,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2130042907,
+      "rx_us": 2130042743,
+      "latency_us": 164,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2190044139,
+      "rx_us": 2190043993,
+      "latency_us": 146,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2250045301,
+      "rx_us": 2250045244,
+      "latency_us": 57,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2310046654,
+      "rx_us": 2310046494,
+      "latency_us": 160,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2370047919,
+      "rx_us": 2370047744,
+      "latency_us": 175,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2430049081,
+      "rx_us": 2430048994,
+      "latency_us": 87,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2490050385,
+      "rx_us": 2490050244,
+      "latency_us": 141,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2550051674,
+      "rx_us": 2550051494,
+      "latency_us": 180,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2610052874,
+      "rx_us": 2610052744,
+      "latency_us": 130,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2670054140,
+      "rx_us": 2670053994,
+      "latency_us": 146,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2730055362,
+      "rx_us": 2730055244,
+      "latency_us": 118,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2790056601,
+      "rx_us": 2790056494,
+      "latency_us": 107,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2850057864,
+      "rx_us": 2850057744,
+      "latency_us": 120,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2910059080,
+      "rx_us": 2910058994,
+      "latency_us": 86,
+      "cmd": "status"
+    },
+    {
+      "t_us": 2970060390,
+      "rx_us": 2970060244,
+      "latency_us": 146,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3030061583,
+      "rx_us": 3030061494,
+      "latency_us": 89,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3090062838,
+      "rx_us": 3090062744,
+      "latency_us": 94,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3150064114,
+      "rx_us": 3150063994,
+      "latency_us": 120,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3210065361,
+      "rx_us": 3210065244,
+      "latency_us": 117,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3270066568,
+      "rx_us": 3270066494,
+      "latency_us": 74,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3330067913,
+      "rx_us": 3330067744,
+      "latency_us": 169,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3390069139,
+      "rx_us": 3390068994,
+      "latency_us": 145,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3450070386,
+      "rx_us": 3450070244,
+      "latency_us": 142,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3510071601,
+      "rx_us": 3510071494,
+      "latency_us": 107,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3570072881,
+      "rx_us": 3570072744,
+      "latency_us": 137,
+      "cmd": "status"
+    },
+    {
+      "t_us": 3598073309,
+      "rx_us": 3598073241,
+      "latency_us": 68,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 3598199098,
+      "rx_us": 3598073849,
+      "latency_us": 125249,
+      "cmd": "status"
+    }
+  ],
+  "complete_ab": 30,
+  "complete_ba": 30,
+  "started_utc": "2026-11-13T15:11:00.074618+00:00",
+  "elf": "firmware.elf",
+  "elf_sha256": "61a24f8b0b987a73ee63605677b91102f4c4579be38cb18eda3b811ea0edd1a2",
+  "port": 48462,
+  "target_ms": 3600000,
+  "finished_utc": "2026-11-13T16:11:09.649521+00:00",
+  "wall_seconds": 3609.568877583,
+  "stop_reason": "mcu_target",
+  "uart_sha256": "3031a033c9cd7886020c24d8f1cf51297067c2a5926837a6f38f515bc165464d"
+}

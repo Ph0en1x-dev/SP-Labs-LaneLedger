@@ -1,0 +1,36 @@
+{
+  "lab": 4,
+  "mode": 6,
+  "tick": 100,
+  "diag": 0,
+  "source": "LaneLedger",
+  "port": 48500,
+  "channel_mode": "os-primary",
+  "elf_sha256": "a4f14df6e80f1d108fb88209f65e5e812329e8361dd07c42f78b8a4cd3e3a286",
+  "channels": {
+    "0": "PA2",
+    "1": "PA3",
+    "2": "PA6",
+    "3": "PA7",
+    "4": "PB0.1",
+    "5": "PB10",
+    "6": "PA4",
+    "7": "PA10"
+  },
+  "os_channels": {
+    "0": "PB5",
+    "1": "PB3",
+    "2": "PB6",
+    "3": "PB7",
+    "4": "PA9",
+    "5": "PA8",
+    "6": "PB4",
+    "7": "PA2"
+  },
+  "task_tags": {
+    "0": "IDLE/other",
+    "1": "zones",
+    "2": "bmp",
+    "3": "io"
+  }
+}

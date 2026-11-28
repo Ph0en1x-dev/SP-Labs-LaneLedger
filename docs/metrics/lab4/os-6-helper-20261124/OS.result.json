@@ -1,0 +1,12 @@
+{
+  "reason": "diagnostic_terminal",
+  "finished_utc": "2026-11-24T15:42:25.599225+00:00",
+  "boot_count": 1,
+  "done": false,
+  "fatal": [
+    "FATAL malloc heap=128 free=120"
+  ],
+  "elf_sha256": "5397bad2f498c90ee81fcaeb23658562e7ea6f3075933a9cc361941523c0bce1",
+  "uart_sha256": "38b76a9cd1e7314d482aeed2a87981f1ea6a71141dab25e5a8956c8b904108b0",
+  "note": "Timing from MCU/VCD only; wall timeout is an incomplete experiment."
+}

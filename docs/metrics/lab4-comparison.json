@@ -1,0 +1,564 @@
+{
+  "board": "Nucleo-C031C6",
+  "core_hz": 48000000,
+  "uart": "115200 8N1",
+  "simulator": "Wokwi 4.1.0",
+  "elf_sha256": {
+    "super_loop": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+    "freertos": "6d9288a5dce882ad34365a4c28f20f9a8f72c42efc1b1d1fb0ec1693f926aaa6"
+  },
+  "S1": {
+    "super_loop": {
+      "mcu_elapsed_ms": 312166,
+      "periods": {
+        "alternating_period_us": {
+          "n": 4449,
+          "min": 69003.6,
+          "avg": 70156.26524499888,
+          "max": 163056.875,
+          "p99": 74762.75
+        },
+        "trig_a_period_us": {
+          "n": 2224,
+          "min": 139016.15,
+          "avg": 140312.6059015288,
+          "max": 242386.35,
+          "p99": 147139.425
+        },
+        "trig_b_period_us": {
+          "n": 2224,
+          "min": 139223.425,
+          "avg": 140312.72098696043,
+          "max": 233070.9,
+          "p99": 152988.825
+        },
+        "reply_first_line_us": {
+          "n": 3,
+          "min": 6942.625,
+          "avg": 82745.675,
+          "max": 124534.375,
+          "p99": 124534.375
+        },
+        "reply_mcu_us": {
+          "n": 3,
+          "min": 0,
+          "avg": 75333.33333333333,
+          "max": 117000,
+          "p99": 117000
+        }
+      },
+      "uart_timing": {
+        "adc": {
+          "name": "adc",
+          "n": 7669,
+          "min_us": 40000,
+          "avg_us": 40138,
+          "max_us": 128000,
+          "late_us": 88000,
+          "missed": 2
+        },
+        "ping": {
+          "name": "ping",
+          "n": 4388,
+          "min_us": 70000,
+          "avg_us": 70137,
+          "max_us": 147000,
+          "late_us": 77000,
+          "missed": 1
+        },
+        "bmp": {
+          "name": "bmp",
+          "n": 307,
+          "min_us": 1000000,
+          "avg_us": 1000576,
+          "max_us": 1011000,
+          "late_us": 11000,
+          "missed": 0
+        }
+      },
+      "first_correct_us": {
+        "adc": 166000,
+        "A": 197000,
+        "bmp": 202000,
+        "B": 267000
+      },
+      "last_mem": {
+        "t_ms": 308100,
+        "stack": 896,
+        "stack_reserved": 2048,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 140,
+        "rx_drop": 0,
+        "ore": 0
+      }
+    },
+    "freertos": {
+      "mcu_elapsed_ms": 312973,
+      "periods": {
+        "alternating_period_us": {
+          "n": 4471,
+          "min": 69980.0,
+          "avg": 69998.54700849921,
+          "max": 70022.3,
+          "p99": 70013.975
+        },
+        "trig_a_period_us": {
+          "n": 2235,
+          "min": 139978.75,
+          "avg": 139997.09403803133,
+          "max": 140015.425,
+          "p99": 140012.35
+        },
+        "trig_b_period_us": {
+          "n": 2235,
+          "min": 139978.675,
+          "avg": 139997.08338926177,
+          "max": 140015.5,
+          "p99": 140012.8
+        },
+        "reply_first_line_us": {
+          "n": 3,
+          "min": 8129.8,
+          "avg": 169995.55000000002,
+          "max": 264620.275,
+          "p99": 264620.275
+        },
+        "reply_mcu_us": {
+          "n": 3,
+          "min": 0,
+          "avg": 161666.66666666666,
+          "max": 257000,
+          "p99": 257000
+        }
+      },
+      "uart_timing": {
+        "adc": {
+          "name": "adc",
+          "n": 7698,
+          "min_us": 39000,
+          "avg_us": 40000,
+          "max_us": 41000,
+          "late_us": 1000,
+          "missed": 0
+        },
+        "ping": {
+          "name": "ping",
+          "n": 4398,
+          "min_us": 70000,
+          "avg_us": 70000,
+          "max_us": 70000,
+          "late_us": 0,
+          "missed": 0
+        },
+        "bmp": {
+          "name": "bmp",
+          "n": 307,
+          "min_us": 994000,
+          "avg_us": 1000000,
+          "max_us": 1006000,
+          "late_us": 6000,
+          "missed": 0
+        }
+      },
+      "first_correct_us": {
+        "adc": 166000,
+        "A": 187000,
+        "bmp": 205000,
+        "B": 257000
+      },
+      "last_mem": {
+        "t_ms": 308130,
+        "stack": 624,
+        "stack_reserved": 1024,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 160,
+        "rx_drop": 0,
+        "ore": 0
+      }
+    }
+  },
+  "S2": {
+    "super_loop": {
+      "valid_recording": true,
+      "nominal_satisfied": true,
+      "matched_nominal_windows": 60,
+      "complete_ab": 30,
+      "complete_ba": 30,
+      "first_memory": {
+        "t_ms": 5086,
+        "stack": 784,
+        "stack_reserved": 2048,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 137,
+        "rx_drop": 0,
+        "ore": 0
+      },
+      "last_memory": {
+        "t_ms": 3598171,
+        "stack": 944,
+        "stack_reserved": 2048,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 139,
+        "rx_drop": 0,
+        "ore": 0
+      },
+      "final_status": {
+        "t_ms": 3601379,
+        "records": 0,
+        "store_errors": 60,
+        "rx_drop": 0,
+        "ore": 0,
+        "tx_faults": 0
+      },
+      "mcu_elapsed_ms": 3602006,
+      "max_gap_ms": 1011,
+      "boot_count": 1,
+      "stop_reason": "mcu_target",
+      "errors": [],
+      "reply_first_line_us": {
+        "n": 63,
+        "min": 6705.225,
+        "avg": 11839.811507936507,
+        "max": 133313.675,
+        "p99": 133313.675
+      }
+    },
+    "freertos": {
+      "valid_recording": true,
+      "nominal_satisfied": false,
+      "matched_nominal_windows": 60,
+      "complete_ab": 30,
+      "complete_ba": 30,
+      "first_memory": {
+        "t_ms": 5118,
+        "stack": 624,
+        "stack_reserved": 1024,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 186,
+        "rx_drop": 0,
+        "ore": 0
+      },
+      "last_memory": {
+        "t_ms": 3598205,
+        "stack": 624,
+        "stack_reserved": 1024,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 158,
+        "rx_drop": 0,
+        "ore": 0
+      },
+      "final_status": {
+        "t_ms": 3600046,
+        "records": 0,
+        "store_errors": 60,
+        "rx_drop": 0,
+        "ore": 0,
+        "tx_faults": 5
+      },
+      "mcu_elapsed_ms": 3602973,
+      "max_gap_ms": 1023,
+      "boot_count": 1,
+      "stop_reason": "mcu_target",
+      "errors": [],
+      "reply_first_line_us": {
+        "n": 63,
+        "min": 8130.925,
+        "avg": 32802.48095238095,
+        "max": 264620.275,
+        "p99": 264620.275
+      }
+    }
+  },
+  "S3": {
+    "super_loop": {
+      "mcu_elapsed_ms": 752542,
+      "capture_valid": true,
+      "exact_export_routes": 15,
+      "zone_export_reaction_ms": {
+        "n": 140,
+        "min": 156.059,
+        "avg": 399.3632239285714,
+        "max": 1042.518525,
+        "p99": 1038.260625
+      },
+      "final_status": {
+        "t_ms": 752714,
+        "A": "free",
+        "B": "free",
+        "bmp": "ok",
+        "id": 55,
+        "temp_dc": 240,
+        "fallback": 0,
+        "adc": "ok",
+        "raw": 2048,
+        "requested": 750,
+        "active": 750,
+        "lock": 0,
+        "ab": 0,
+        "ba": 0,
+        "results": 160,
+        "records": 0,
+        "damaged": 128,
+        "store_errors": 160,
+        "rx_drop": 40745,
+        "ore": 0,
+        "tx_faults": 158
+      },
+      "readback": {
+        "exports": 36,
+        "max_valid_persistent": 0,
+        "max_ram_recent": 64,
+        "raw_persistent_record_lines": 0
+      }
+    },
+    "freertos": {
+      "mcu_elapsed_ms": 272012,
+      "capture_valid": false,
+      "normal_ab": 30,
+      "normal_ba": 30,
+      "stop_reason": "transport_error"
+    },
+    "freertos_100_hz": {
+      "mcu_elapsed_ms": 521008,
+      "scope": "UART prefix only; no native VCD from this run",
+      "boot": "BOOT product=LaneLedger lab=4 build=378688fe77d1 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128",
+      "exact_export_routes": 35,
+      "exports": 36,
+      "max_persistent": 0,
+      "max_ram": 64,
+      "status": "STATUS t_ms=520046 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=2048 requested=750 active=750 lock=0 ab=48 ba=47 results=114 records=0 damaged=128 store_errors=114 rx_drop=40765 ore=0 tx_faults=172",
+      "faults": {
+        "echo": 7,
+        "timeout": 7
+      }
+    }
+  },
+  "tick_comparison": {
+    "1000": {
+      "valid": true,
+      "mcu_elapsed_ms": 252027,
+      "tick_us": {
+        "n": 252032,
+        "min": 7.925,
+        "avg": 37.44147013077704,
+        "max": 62.0,
+        "p99": 48.5
+      },
+      "tick_period_us": {
+        "n": 252031,
+        "min": 970.1,
+        "avg": 999.9791665509401,
+        "max": 1029.9,
+        "p99": 1000.075
+      },
+      "tick_share_pct": 3.7442212937502726,
+      "task_tag_shares": {
+        "IDLE/other": {
+          "time_ns": 182177877975,
+          "share_pct": 72.28506389196396
+        },
+        "zones": {
+          "time_ns": 51408887288,
+          "share_pct": 20.39816658056478
+        },
+        "bmp": {
+          "time_ns": 941943750,
+          "share_pct": 0.3737471580425907
+        },
+        "io": {
+          "time_ns": 17498290987,
+          "share_pct": 6.943022369428673
+        }
+      },
+      "tasks": [
+        {
+          "name": "io",
+          "priority": "1",
+          "state": "0",
+          "runtime_ms": "6584",
+          "free_words": "191",
+          "total_ms": "248162"
+        },
+        {
+          "name": "IDLE",
+          "priority": "0",
+          "state": "1",
+          "runtime_ms": "212238",
+          "free_words": "107",
+          "total_ms": "248162"
+        },
+        {
+          "name": "zones",
+          "priority": "3",
+          "state": "2",
+          "runtime_ms": "28574",
+          "free_words": "159",
+          "total_ms": "248162"
+        },
+        {
+          "name": "bmp",
+          "priority": "2",
+          "state": "2",
+          "runtime_ms": "763",
+          "free_words": "143",
+          "total_ms": "248162"
+        }
+      ],
+      "periods": {
+        "adc": {
+          "name": "adc",
+          "n": 6198,
+          "min_us": 18000,
+          "avg_us": 40000,
+          "max_us": 62000,
+          "late_us": 22000,
+          "missed": 0
+        },
+        "ping": {
+          "name": "ping",
+          "n": 3541,
+          "min_us": 70000,
+          "avg_us": 70000,
+          "max_us": 70000,
+          "late_us": 0,
+          "missed": 0
+        },
+        "bmp": {
+          "name": "bmp",
+          "n": 247,
+          "min_us": 982000,
+          "avg_us": 1000000,
+          "max_us": 1018000,
+          "late_us": 18000,
+          "missed": 0
+        }
+      },
+      "last_memory": {
+        "t_ms": 248141,
+        "stack": 624,
+        "stack_reserved": 1024,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 144,
+        "rx_drop": 0,
+        "ore": 0
+      }
+    },
+    "100": {
+      "valid": true,
+      "mcu_elapsed_ms": 252008,
+      "tick_us": {
+        "n": 25201,
+        "min": 8.25,
+        "avg": 47.86245783897464,
+        "max": 62.0,
+        "p99": 61.5
+      },
+      "tick_period_us": {
+        "n": 25200,
+        "min": 9969.3,
+        "avg": 9999.791666666666,
+        "max": 10030.475,
+        "p99": 9999.85
+      },
+      "tick_share_pct": 0.47862837687692456,
+      "task_tag_shares": {
+        "IDLE/other": {
+          "time_ns": 212093075200,
+          "share_pct": 84.16124694454145
+        },
+        "zones": {
+          "time_ns": 30657111025,
+          "share_pct": 12.165134053284023
+        },
+        "bmp": {
+          "time_ns": 891086350,
+          "share_pct": 0.35359446922319926
+        },
+        "io": {
+          "time_ns": 8366727425,
+          "share_pct": 3.3200245329513347
+        }
+      },
+      "tasks": [
+        {
+          "name": "io",
+          "priority": "1",
+          "state": "0",
+          "runtime_ms": "5694",
+          "free_words": "191",
+          "total_ms": "248145"
+        },
+        {
+          "name": "IDLE",
+          "priority": "0",
+          "state": "1",
+          "runtime_ms": "215645",
+          "free_words": "107",
+          "total_ms": "248145"
+        },
+        {
+          "name": "zones",
+          "priority": "3",
+          "state": "2",
+          "runtime_ms": "26026",
+          "free_words": "159",
+          "total_ms": "248145"
+        },
+        {
+          "name": "bmp",
+          "priority": "2",
+          "state": "2",
+          "runtime_ms": "771",
+          "free_words": "143",
+          "total_ms": "248145"
+        }
+      ],
+      "periods": {
+        "adc": {
+          "name": "adc",
+          "n": 6198,
+          "min_us": 30000,
+          "avg_us": 40000,
+          "max_us": 50000,
+          "late_us": 10000,
+          "missed": 0
+        },
+        "ping": {
+          "name": "ping",
+          "n": 3541,
+          "min_us": 70000,
+          "avg_us": 70000,
+          "max_us": 70000,
+          "late_us": 0,
+          "missed": 0
+        },
+        "bmp": {
+          "name": "bmp",
+          "n": 247,
+          "min_us": 970000,
+          "avg_us": 1000000,
+          "max_us": 1030000,
+          "late_us": 30000,
+          "missed": 0
+        }
+      },
+      "last_memory": {
+        "t_ms": 248122,
+        "stack": 624,
+        "stack_reserved": 1024,
+        "heap_arena": 1032,
+        "heap_used": 1032,
+        "load_permille": 130,
+        "rx_drop": 0,
+        "ore": 0
+      }
+    }
+  }
+}

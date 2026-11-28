@@ -1,0 +1,302 @@
+BOOT product=LaneLedger lab=4 diagnostic=9 build=378688fe77d1
+RUNTIME phase=before i=0
+TASK name=busy priority=3 state=0 runtime_ms=7 free_words=270 total_ms=1012
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=1012
+TASK name=IDLE priority=0 state=1 runtime_ms=1000 free_words=107 total_ms=1012
+OS tick_hz=1000 tick_calls=1032 switches=2002 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=0 before=1000 after=1000
+TASK name=busy priority=3 state=0 runtime_ms=7 free_words=256 total_ms=1256
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=1256
+TASK name=IDLE priority=0 state=1 runtime_ms=1000 free_words=107 total_ms=1256
+OS tick_hz=1000 tick_calls=1275 switches=2002 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=1
+TASK name=busy priority=3 state=0 runtime_ms=292 free_words=256 total_ms=1397
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=1397
+TASK name=IDLE priority=0 state=1 runtime_ms=1100 free_words=107 total_ms=1397
+OS tick_hz=1000 tick_calls=1417 switches=2203 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=1 before=1100 after=1100
+TASK name=busy priority=3 state=0 runtime_ms=292 free_words=256 total_ms=1641
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=1641
+TASK name=IDLE priority=0 state=1 runtime_ms=1100 free_words=107 total_ms=1641
+OS tick_hz=1000 tick_calls=1660 switches=2203 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=2
+TASK name=busy priority=3 state=0 runtime_ms=577 free_words=256 total_ms=1782
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=1782
+TASK name=IDLE priority=0 state=1 runtime_ms=1200 free_words=107 total_ms=1782
+OS tick_hz=1000 tick_calls=1802 switches=2404 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=2 before=1200 after=1200
+TASK name=busy priority=3 state=0 runtime_ms=577 free_words=256 total_ms=2026
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=2026
+TASK name=IDLE priority=0 state=1 runtime_ms=1200 free_words=107 total_ms=2026
+OS tick_hz=1000 tick_calls=2045 switches=2404 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=3
+TASK name=busy priority=3 state=0 runtime_ms=862 free_words=256 total_ms=2167
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=2167
+TASK name=IDLE priority=0 state=1 runtime_ms=1300 free_words=107 total_ms=2167
+OS tick_hz=1000 tick_calls=2187 switches=2605 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=3 before=1300 after=1300
+TASK name=busy priority=3 state=0 runtime_ms=862 free_words=256 total_ms=2411
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=2411
+TASK name=IDLE priority=0 state=1 runtime_ms=1300 free_words=107 total_ms=2411
+OS tick_hz=1000 tick_calls=2430 switches=2605 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=4
+TASK name=busy priority=3 state=0 runtime_ms=1147 free_words=256 total_ms=2552
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=2552
+TASK name=IDLE priority=0 state=1 runtime_ms=1400 free_words=107 total_ms=2552
+OS tick_hz=1000 tick_calls=2572 switches=2806 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=4 before=1400 after=1400
+TASK name=busy priority=3 state=0 runtime_ms=1147 free_words=256 total_ms=2796
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=2796
+TASK name=IDLE priority=0 state=1 runtime_ms=1400 free_words=107 total_ms=2796
+OS tick_hz=1000 tick_calls=2815 switches=2806 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=5
+TASK name=busy priority=3 state=0 runtime_ms=1432 free_words=256 total_ms=2937
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=2937
+TASK name=IDLE priority=0 state=1 runtime_ms=1500 free_words=107 total_ms=2937
+OS tick_hz=1000 tick_calls=2957 switches=3007 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=5 before=1500 after=1500
+TASK name=busy priority=3 state=0 runtime_ms=1432 free_words=256 total_ms=3181
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=3181
+TASK name=IDLE priority=0 state=1 runtime_ms=1500 free_words=107 total_ms=3181
+OS tick_hz=1000 tick_calls=3200 switches=3007 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=6
+TASK name=busy priority=3 state=0 runtime_ms=1717 free_words=256 total_ms=3322
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=3322
+TASK name=IDLE priority=0 state=1 runtime_ms=1600 free_words=107 total_ms=3322
+OS tick_hz=1000 tick_calls=3342 switches=3208 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=6 before=1600 after=1600
+TASK name=busy priority=3 state=0 runtime_ms=1717 free_words=256 total_ms=3566
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=3566
+TASK name=IDLE priority=0 state=1 runtime_ms=1600 free_words=107 total_ms=3566
+OS tick_hz=1000 tick_calls=3585 switches=3208 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=7
+TASK name=busy priority=3 state=0 runtime_ms=2002 free_words=256 total_ms=3707
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=3707
+TASK name=IDLE priority=0 state=1 runtime_ms=1700 free_words=107 total_ms=3707
+OS tick_hz=1000 tick_calls=3727 switches=3409 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=7 before=1700 after=1700
+TASK name=busy priority=3 state=0 runtime_ms=2002 free_words=256 total_ms=3951
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=3951
+TASK name=IDLE priority=0 state=1 runtime_ms=1700 free_words=107 total_ms=3951
+OS tick_hz=1000 tick_calls=3970 switches=3409 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=8
+TASK name=busy priority=3 state=0 runtime_ms=2287 free_words=256 total_ms=4092
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=4092
+TASK name=IDLE priority=0 state=1 runtime_ms=1800 free_words=107 total_ms=4092
+OS tick_hz=1000 tick_calls=4112 switches=3610 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=8 before=1800 after=1800
+TASK name=busy priority=3 state=0 runtime_ms=2287 free_words=256 total_ms=4336
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=4336
+TASK name=IDLE priority=0 state=1 runtime_ms=1800 free_words=107 total_ms=4336
+OS tick_hz=1000 tick_calls=4355 switches=3610 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=9
+TASK name=busy priority=3 state=0 runtime_ms=2572 free_words=256 total_ms=4477
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=4477
+TASK name=IDLE priority=0 state=1 runtime_ms=1900 free_words=107 total_ms=4477
+OS tick_hz=1000 tick_calls=4497 switches=3811 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=9 before=1900 after=1900
+TASK name=busy priority=3 state=0 runtime_ms=2572 free_words=256 total_ms=4721
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=4721
+TASK name=IDLE priority=0 state=1 runtime_ms=1900 free_words=107 total_ms=4721
+OS tick_hz=1000 tick_calls=4740 switches=3811 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=10
+TASK name=busy priority=3 state=0 runtime_ms=2857 free_words=256 total_ms=4862
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=4862
+TASK name=IDLE priority=0 state=1 runtime_ms=2000 free_words=107 total_ms=4862
+OS tick_hz=1000 tick_calls=4882 switches=4012 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=10 before=2000 after=2000
+TASK name=busy priority=3 state=0 runtime_ms=2857 free_words=256 total_ms=5106
+TASK name=progress priority=1 state=1 runtime_ms=0 free_words=227 total_ms=5106
+TASK name=IDLE priority=0 state=1 runtime_ms=2000 free_words=107 total_ms=5106
+OS tick_hz=1000 tick_calls=5125 switches=4012 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=11
+TASK name=busy priority=3 state=0 runtime_ms=3142 free_words=256 total_ms=5247
+TASK name=progress priority=1 state=1 runtime_ms=1 free_words=227 total_ms=5247
+TASK name=IDLE priority=0 state=1 runtime_ms=2099 free_words=107 total_ms=5247
+OS tick_hz=1000 tick_calls=5267 switches=4211 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=11 before=2099 after=2099
+TASK name=busy priority=3 state=0 runtime_ms=3142 free_words=256 total_ms=5491
+TASK name=progress priority=1 state=1 runtime_ms=1 free_words=227 total_ms=5491
+TASK name=IDLE priority=0 state=1 runtime_ms=2099 free_words=107 total_ms=5491
+OS tick_hz=1000 tick_calls=5510 switches=4211 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=12
+TASK name=busy priority=3 state=0 runtime_ms=3427 free_words=256 total_ms=5632
+TASK name=progress priority=1 state=1 runtime_ms=2 free_words=227 total_ms=5632
+TASK name=IDLE priority=0 state=1 runtime_ms=2198 free_words=107 total_ms=5632
+OS tick_hz=1000 tick_calls=5652 switches=4411 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=12 before=2199 after=2199
+TASK name=busy priority=3 state=0 runtime_ms=3427 free_words=256 total_ms=5876
+TASK name=progress priority=1 state=1 runtime_ms=2 free_words=227 total_ms=5876
+TASK name=IDLE priority=0 state=1 runtime_ms=2198 free_words=107 total_ms=5876
+OS tick_hz=1000 tick_calls=5895 switches=4411 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=13
+TASK name=busy priority=3 state=0 runtime_ms=3712 free_words=256 total_ms=6017
+TASK name=progress priority=1 state=1 runtime_ms=3 free_words=227 total_ms=6017
+TASK name=IDLE priority=0 state=1 runtime_ms=2297 free_words=107 total_ms=6017
+OS tick_hz=1000 tick_calls=6037 switches=4610 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=13 before=2298 after=2298
+TASK name=busy priority=3 state=0 runtime_ms=3712 free_words=256 total_ms=6261
+TASK name=progress priority=1 state=1 runtime_ms=3 free_words=227 total_ms=6261
+TASK name=IDLE priority=0 state=1 runtime_ms=2297 free_words=107 total_ms=6261
+OS tick_hz=1000 tick_calls=6280 switches=4610 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=14
+TASK name=busy priority=3 state=0 runtime_ms=3997 free_words=256 total_ms=6402
+TASK name=progress priority=1 state=1 runtime_ms=4 free_words=227 total_ms=6402
+TASK name=IDLE priority=0 state=1 runtime_ms=2396 free_words=107 total_ms=6402
+OS tick_hz=1000 tick_calls=6422 switches=4810 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=14 before=2398 after=2398
+TASK name=busy priority=3 state=0 runtime_ms=3997 free_words=256 total_ms=6646
+TASK name=progress priority=1 state=1 runtime_ms=4 free_words=227 total_ms=6646
+TASK name=IDLE priority=0 state=1 runtime_ms=2396 free_words=107 total_ms=6646
+OS tick_hz=1000 tick_calls=6665 switches=4810 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=15
+TASK name=busy priority=3 state=0 runtime_ms=4282 free_words=256 total_ms=6788
+TASK name=progress priority=1 state=1 runtime_ms=5 free_words=227 total_ms=6788
+TASK name=IDLE priority=0 state=1 runtime_ms=2495 free_words=107 total_ms=6788
+OS tick_hz=1000 tick_calls=6807 switches=5009 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=15 before=2497 after=2497
+TASK name=busy priority=3 state=0 runtime_ms=4282 free_words=256 total_ms=7031
+TASK name=progress priority=1 state=1 runtime_ms=5 free_words=227 total_ms=7031
+TASK name=IDLE priority=0 state=1 runtime_ms=2495 free_words=107 total_ms=7031
+OS tick_hz=1000 tick_calls=7050 switches=5009 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=16
+TASK name=busy priority=3 state=0 runtime_ms=4567 free_words=256 total_ms=7173
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=7173
+TASK name=IDLE priority=0 state=1 runtime_ms=2594 free_words=107 total_ms=7173
+OS tick_hz=1000 tick_calls=7192 switches=5208 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=16 before=2596 after=2596
+TASK name=busy priority=3 state=0 runtime_ms=4567 free_words=256 total_ms=7416
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=7416
+TASK name=IDLE priority=0 state=1 runtime_ms=2594 free_words=107 total_ms=7416
+OS tick_hz=1000 tick_calls=7435 switches=5208 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=17
+TASK name=busy priority=3 state=0 runtime_ms=4853 free_words=256 total_ms=7558
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=7558
+TASK name=IDLE priority=0 state=1 runtime_ms=2693 free_words=107 total_ms=7558
+OS tick_hz=1000 tick_calls=7577 switches=5407 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=17 before=2695 after=2695
+TASK name=busy priority=3 state=0 runtime_ms=4853 free_words=256 total_ms=7801
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=7801
+TASK name=IDLE priority=0 state=1 runtime_ms=2693 free_words=107 total_ms=7801
+OS tick_hz=1000 tick_calls=7820 switches=5407 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=18
+TASK name=busy priority=3 state=0 runtime_ms=5139 free_words=256 total_ms=7943
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=7943
+TASK name=IDLE priority=0 state=1 runtime_ms=2792 free_words=107 total_ms=7943
+OS tick_hz=1000 tick_calls=7962 switches=5606 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=18 before=2794 after=2794
+TASK name=busy priority=3 state=0 runtime_ms=5139 free_words=256 total_ms=8186
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=8186
+TASK name=IDLE priority=0 state=1 runtime_ms=2792 free_words=107 total_ms=8186
+OS tick_hz=1000 tick_calls=8205 switches=5606 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=19
+TASK name=busy priority=3 state=0 runtime_ms=5425 free_words=256 total_ms=8327
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=8327
+TASK name=IDLE priority=0 state=1 runtime_ms=2891 free_words=107 total_ms=8327
+OS tick_hz=1000 tick_calls=8347 switches=5805 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=19 before=2893 after=2893
+TASK name=busy priority=3 state=0 runtime_ms=5425 free_words=256 total_ms=8571
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=8571
+TASK name=IDLE priority=0 state=1 runtime_ms=2891 free_words=107 total_ms=8571
+OS tick_hz=1000 tick_calls=8590 switches=5805 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=20
+TASK name=busy priority=3 state=0 runtime_ms=5711 free_words=256 total_ms=8713
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=8713
+TASK name=IDLE priority=0 state=1 runtime_ms=2990 free_words=107 total_ms=8713
+OS tick_hz=1000 tick_calls=8732 switches=6004 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=20 before=2992 after=2992
+TASK name=busy priority=3 state=0 runtime_ms=5711 free_words=256 total_ms=8956
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=8956
+TASK name=IDLE priority=0 state=1 runtime_ms=2990 free_words=107 total_ms=8956
+OS tick_hz=1000 tick_calls=8975 switches=6004 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=21
+TASK name=busy priority=3 state=0 runtime_ms=5997 free_words=256 total_ms=9098
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=9098
+TASK name=IDLE priority=0 state=1 runtime_ms=3089 free_words=107 total_ms=9098
+OS tick_hz=1000 tick_calls=9117 switches=6203 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=21 before=3091 after=3091
+TASK name=busy priority=3 state=0 runtime_ms=5997 free_words=256 total_ms=9341
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=9341
+TASK name=IDLE priority=0 state=1 runtime_ms=3089 free_words=107 total_ms=9341
+OS tick_hz=1000 tick_calls=9360 switches=6203 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=22
+TASK name=busy priority=3 state=0 runtime_ms=6283 free_words=256 total_ms=9483
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=9483
+TASK name=IDLE priority=0 state=1 runtime_ms=3188 free_words=107 total_ms=9483
+OS tick_hz=1000 tick_calls=9502 switches=6402 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=22 before=3190 after=3190
+TASK name=busy priority=3 state=0 runtime_ms=6283 free_words=256 total_ms=9726
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=9726
+TASK name=IDLE priority=0 state=1 runtime_ms=3188 free_words=107 total_ms=9726
+OS tick_hz=1000 tick_calls=9745 switches=6402 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=23
+TASK name=busy priority=3 state=0 runtime_ms=6569 free_words=256 total_ms=9868
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=9868
+TASK name=IDLE priority=0 state=1 runtime_ms=3287 free_words=107 total_ms=9868
+OS tick_hz=1000 tick_calls=9887 switches=6601 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=23 before=3289 after=3289
+TASK name=busy priority=3 state=0 runtime_ms=6569 free_words=256 total_ms=10111
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=10111
+TASK name=IDLE priority=0 state=1 runtime_ms=3287 free_words=107 total_ms=10111
+OS tick_hz=1000 tick_calls=10131 switches=6601 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=24
+TASK name=busy priority=3 state=0 runtime_ms=6855 free_words=256 total_ms=10254
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=10254
+TASK name=IDLE priority=0 state=1 runtime_ms=3387 free_words=107 total_ms=10254
+OS tick_hz=1000 tick_calls=10273 switches=6802 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=24 before=3389 after=3389
+TASK name=busy priority=3 state=0 runtime_ms=6855 free_words=256 total_ms=10498
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=10498
+TASK name=IDLE priority=0 state=1 runtime_ms=3387 free_words=107 total_ms=10498
+OS tick_hz=1000 tick_calls=10518 switches=6802 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=25
+TASK name=busy priority=3 state=0 runtime_ms=7142 free_words=256 total_ms=10641
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=10641
+TASK name=IDLE priority=0 state=1 runtime_ms=3487 free_words=107 total_ms=10641
+OS tick_hz=1000 tick_calls=10660 switches=7003 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=25 before=3489 after=3489
+TASK name=busy priority=3 state=0 runtime_ms=7142 free_words=256 total_ms=10885
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=10885
+TASK name=IDLE priority=0 state=1 runtime_ms=3487 free_words=107 total_ms=10885
+OS tick_hz=1000 tick_calls=10905 switches=7003 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=26
+TASK name=busy priority=3 state=0 runtime_ms=7429 free_words=256 total_ms=11028
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=11028
+TASK name=IDLE priority=0 state=1 runtime_ms=3587 free_words=107 total_ms=11028
+OS tick_hz=1000 tick_calls=11047 switches=7204 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=26 before=3589 after=3589
+TASK name=busy priority=3 state=0 runtime_ms=7429 free_words=256 total_ms=11272
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=11272
+TASK name=IDLE priority=0 state=1 runtime_ms=3587 free_words=107 total_ms=11272
+OS tick_hz=1000 tick_calls=11292 switches=7204 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=27
+TASK name=busy priority=3 state=0 runtime_ms=7716 free_words=256 total_ms=11415
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=11415
+TASK name=IDLE priority=0 state=1 runtime_ms=3687 free_words=107 total_ms=11415
+OS tick_hz=1000 tick_calls=11434 switches=7405 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=27 before=3689 after=3689
+TASK name=busy priority=3 state=0 runtime_ms=7716 free_words=256 total_ms=11659
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=11659
+TASK name=IDLE priority=0 state=1 runtime_ms=3687 free_words=107 total_ms=11659
+OS tick_hz=1000 tick_calls=11679 switches=7405 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=28
+TASK name=busy priority=3 state=0 runtime_ms=8003 free_words=256 total_ms=11802
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=11802
+TASK name=IDLE priority=0 state=1 runtime_ms=3787 free_words=107 total_ms=11802
+OS tick_hz=1000 tick_calls=11821 switches=7606 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=28 before=3789 after=3789
+TASK name=busy priority=3 state=0 runtime_ms=8003 free_words=256 total_ms=12046
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=12046
+TASK name=IDLE priority=0 state=1 runtime_ms=3787 free_words=107 total_ms=12046
+OS tick_hz=1000 tick_calls=12066 switches=7606 heap_total=5632 heap_free=2208 heap_min=2208
+RUNTIME phase=before i=29
+TASK name=busy priority=3 state=0 runtime_ms=8290 free_words=256 total_ms=12189
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=12189
+TASK name=IDLE priority=0 state=1 runtime_ms=3887 free_words=107 total_ms=12189
+OS tick_hz=1000 tick_calls=12208 switches=7807 heap_total=5632 heap_free=2208 heap_min=2208
+STARVE i=29 before=3889 after=3889
+TASK name=busy priority=3 state=0 runtime_ms=8290 free_words=256 total_ms=12433
+TASK name=progress priority=1 state=1 runtime_ms=6 free_words=227 total_ms=12433
+TASK name=IDLE priority=0 state=1 runtime_ms=3887 free_words=107 total_ms=12433
+OS tick_hz=1000 tick_calls=12453 switches=7807 heap_total=5632 heap_free=2208 heap_min=2208
+DIAG done starvation

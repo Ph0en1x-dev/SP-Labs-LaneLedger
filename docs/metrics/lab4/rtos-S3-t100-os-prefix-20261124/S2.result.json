@@ -1,0 +1,834 @@
+{
+  "valid": true,
+  "errors": [],
+  "target_mcu_ms": 250000,
+  "mcu_elapsed_ms": 252008,
+  "first_mcu_ms": 170,
+  "last_mcu_ms": 252178,
+  "max_gap_ms": 1026,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 6197,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 3541,
+      "min_us": 3000,
+      "avg_us": 7333,
+      "max_us": 30000
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 494,
+      "min_us": 0,
+      "avg_us": 1516,
+      "max_us": 12000
+    },
+    "route": {
+      "name": "route",
+      "n": 1783,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "store": {
+      "name": "store",
+      "n": 59,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "command": {
+      "name": "command",
+      "n": 2,
+      "min_us": 30000,
+      "avg_us": 109000,
+      "max_us": 188000
+    },
+    "log": {
+      "name": "log",
+      "n": 552,
+      "min_us": 3000,
+      "avg_us": 7681,
+      "max_us": 16000
+    },
+    "loop": {
+      "name": "loop",
+      "n": 24804,
+      "min_us": 0,
+      "avg_us": 1047,
+      "max_us": 30000
+    },
+    "reply": {
+      "name": "reply",
+      "n": 3,
+      "min_us": 0,
+      "avg_us": 76000,
+      "max_us": 227000
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 6198,
+      "min_us": 30000,
+      "avg_us": 40000,
+      "max_us": 50000,
+      "late_us": 10000,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 3541,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 247,
+      "min_us": 970000,
+      "avg_us": 1000000,
+      "max_us": 1030000,
+      "late_us": 30000,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 5121,
+      "stack": 624,
+      "stack_reserved": 1024,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 221,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 248122,
+      "stack": 624,
+      "stack_reserved": 1024,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 130,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 166000,
+    "B": 265000,
+    "A": 2015000,
+    "bmp": 2188000
+  },
+  "results": [
+    {
+      "t_us": 12453000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 10625,
+      "b_ms": 11179,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 16505000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 15239,
+      "b_ms": 14539,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 20433000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 18745,
+      "b_ms": 19159,
+      "transit_ms": 414,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 24485000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 23219,
+      "b_ms": 22659,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 28413000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 26725,
+      "b_ms": 27279,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 32465000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 31339,
+      "b_ms": 30639,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 36393000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 34705,
+      "b_ms": 35259,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 40445000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 39319,
+      "b_ms": 38619,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 44373000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 42685,
+      "b_ms": 43239,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 48425000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 47299,
+      "b_ms": 46599,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 52493000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 50665,
+      "b_ms": 51219,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 56545000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 55279,
+      "b_ms": 54579,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 60473000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 58645,
+      "b_ms": 59199,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 64525000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 63259,
+      "b_ms": 62559,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 68453000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 66625,
+      "b_ms": 67179,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 72505000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 71239,
+      "b_ms": 70679,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 76433000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 74745,
+      "b_ms": 75159,
+      "transit_ms": 414,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 80485000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 79219,
+      "b_ms": 78659,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 84413000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 82725,
+      "b_ms": 83279,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 88465000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 87339,
+      "b_ms": 86639,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 92393000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 90705,
+      "b_ms": 91259,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 96445000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 95319,
+      "b_ms": 94619,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 100373000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 98685,
+      "b_ms": 99239,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 104425000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 103299,
+      "b_ms": 102599,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 108493000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 106665,
+      "b_ms": 107219,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 112545000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 111279,
+      "b_ms": 110579,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 116473000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 114645,
+      "b_ms": 115199,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 120525000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 119259,
+      "b_ms": 118559,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 124453000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 122625,
+      "b_ms": 123179,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 128505000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 127239,
+      "b_ms": 126679,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 132433000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 130745,
+      "b_ms": 131159,
+      "transit_ms": 414,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 136485000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 135219,
+      "b_ms": 134659,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 140413000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 138725,
+      "b_ms": 139279,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 144465000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 143339,
+      "b_ms": 142639,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 148393000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 146705,
+      "b_ms": 147259,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 152445000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 151319,
+      "b_ms": 150619,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 156373000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 154685,
+      "b_ms": 155239,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 160425000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 159299,
+      "b_ms": 158599,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 164493000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 162665,
+      "b_ms": 163219,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 168545000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 167279,
+      "b_ms": 166579,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 172473000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 170645,
+      "b_ms": 171199,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 176525000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 175259,
+      "b_ms": 174559,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 180453000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 178625,
+      "b_ms": 179179,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 184505000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 183239,
+      "b_ms": 182679,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 188433000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 186745,
+      "b_ms": 187159,
+      "transit_ms": 414,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 192485000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 191219,
+      "b_ms": 190659,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 196413000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 194725,
+      "b_ms": 195279,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 200465000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 199339,
+      "b_ms": 198639,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 204393000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 202705,
+      "b_ms": 203259,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 208445000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 207319,
+      "b_ms": 206619,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 212373000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 210685,
+      "b_ms": 211239,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 216425000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 215299,
+      "b_ms": 214599,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 220493000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 218665,
+      "b_ms": 219219,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 224545000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 223279,
+      "b_ms": 222579,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 228473000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 226645,
+      "b_ms": 227199,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 232525000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 231259,
+      "b_ms": 230559,
+      "transit_ms": 700,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 236453000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 234625,
+      "b_ms": 235179,
+      "transit_ms": 554,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 240505000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 239239,
+      "b_ms": 238679,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 244433000,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 242745,
+      "b_ms": 243159,
+      "transit_ms": 414,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 248485000,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 247219,
+      "b_ms": 246659,
+      "transit_ms": 560,
+      "valid": 7,
+      "kind": "complete"
+    }
+  ],
+  "acks": [
+    {
+      "t_us": 5013000,
+      "rx_us": 5013000,
+      "latency_us": 0,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 5240000,
+      "rx_us": 5013000,
+      "latency_us": 227000,
+      "cmd": "status"
+    },
+    {
+      "t_us": 248018000,
+      "rx_us": 248017000,
+      "latency_us": 1000,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 248215000,
+      "rx_us": 248018000,
+      "latency_us": 197000,
+      "cmd": "status"
+    }
+  ],
+  "complete_ab": 30,
+  "complete_ba": 30,
+  "started_utc": "2026-11-24T16:05:25.993691+00:00",
+  "elf": "firmware.elf",
+  "elf_sha256": "a4f14df6e80f1d108fb88209f65e5e812329e8361dd07c42f78b8a4cd3e3a286",
+  "port": 48500,
+  "target_ms": 250000,
+  "finished_utc": "2026-11-24T16:09:41.873378+00:00",
+  "wall_seconds": 255.8795128749989,
+  "stop_reason": "mcu_target",
+  "uart_sha256": "b6ad3cbe3783961f56db392082fcfce424a28ff7552d08a77cabf6a987f6534f",
+  "input_plan_sha256": "d6ccb57663c0a01bd4009c1c129001db455fc1f79d3777336e9bdf93e0f10569",
+  "planned_transmissions": 7572,
+  "sent_transmissions": 2
+}

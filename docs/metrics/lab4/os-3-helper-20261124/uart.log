@@ -1,0 +1,37 @@
+BOOT product=LaneLedger lab=4 diagnostic=3 build=378688fe77d1
+INVERSION i=0 mode=binary wait_ms=280
+INVERSION i=1 mode=binary wait_ms=280
+INVERSION i=2 mode=binary wait_ms=280
+INVERSION i=3 mode=binary wait_ms=280
+INVERSION i=4 mode=binary wait_ms=280
+INVERSION i=5 mode=binary wait_ms=280
+INVERSION i=6 mode=binary wait_ms=280
+INVERSION i=7 mode=binary wait_ms=280
+INVERSION i=8 mode=binary wait_ms=280
+INVERSION i=9 mode=binary wait_ms=280
+INVERSION i=10 mode=binary wait_ms=280
+INVERSION i=11 mode=binary wait_ms=280
+INVERSION i=12 mode=binary wait_ms=280
+INVERSION i=13 mode=binary wait_ms=280
+INVERSION i=14 mode=binary wait_ms=280
+INVERSION i=15 mode=binary wait_ms=280
+INVERSION i=16 mode=binary wait_ms=280
+INVERSION i=17 mode=binary wait_ms=280
+INVERSION i=18 mode=binary wait_ms=280
+INVERSION i=19 mode=binary wait_ms=280
+INVERSION i=20 mode=binary wait_ms=280
+INVERSION i=21 mode=binary wait_ms=280
+INVERSION i=22 mode=binary wait_ms=280
+INVERSION i=23 mode=binary wait_ms=280
+INVERSION i=24 mode=binary wait_ms=280
+INVERSION i=25 mode=binary wait_ms=280
+INVERSION i=26 mode=binary wait_ms=280
+INVERSION i=27 mode=binary wait_ms=280
+INVERSION i=28 mode=binary wait_ms=280
+INVERSION i=29 mode=binary wait_ms=280
+TASK name=urgent priority=3 state=0 runtime_ms=128 free_words=264 total_ms=19032
+TASK name=IDLE priority=0 state=1 runtime_ms=10500 free_words=107 total_ms=19032
+TASK name=work priority=2 state=2 runtime_ms=6000 free_words=231 total_ms=19032
+TASK name=hold priority=1 state=2 runtime_ms=2400 free_words=227 total_ms=19032
+OS tick_hz=1000 tick_calls=19060 switches=242 heap_total=5632 heap_free=984 heap_min=984
+DIAG done inversion

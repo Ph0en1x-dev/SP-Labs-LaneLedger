@@ -1,0 +1,215 @@
+{
+  "valid": true,
+  "errors": [],
+  "target_mcu_ms": 240000,
+  "mcu_elapsed_ms": 242041,
+  "first_mcu_ms": 225,
+  "last_mcu_ms": 242266,
+  "max_gap_ms": 1003,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 5900,
+      "min_us": 150,
+      "avg_us": 157,
+      "max_us": 3480
+    },
+    "ping": {
+      "name": "ping",
+      "n": 3385,
+      "min_us": 3435,
+      "avg_us": 9380,
+      "max_us": 17167
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 476,
+      "min_us": 10378,
+      "avg_us": 10778,
+      "max_us": 66974
+    },
+    "route": {
+      "name": "route",
+      "n": 1692,
+      "min_us": 35,
+      "avg_us": 46,
+      "max_us": 87
+    },
+    "store": {
+      "name": "store",
+      "n": 4,
+      "min_us": 44,
+      "avg_us": 47,
+      "max_us": 49
+    },
+    "command": {
+      "name": "command",
+      "n": 2,
+      "min_us": 27439,
+      "avg_us": 66778,
+      "max_us": 106117
+    },
+    "log": {
+      "name": "log",
+      "n": 51,
+      "min_us": 12462,
+      "avg_us": 19760,
+      "max_us": 20427
+    },
+    "loop": {
+      "name": "loop",
+      "n": 1484730,
+      "min_us": 74,
+      "avg_us": 115,
+      "max_us": 115733
+    },
+    "reply": {
+      "name": "reply",
+      "n": 3,
+      "min_us": 4251,
+      "avg_us": 43479,
+      "max_us": 119730
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 5899,
+      "min_us": 39033,
+      "avg_us": 40315,
+      "max_us": 146703,
+      "late_us": 106703,
+      "missed": 3
+    },
+    "ping": {
+      "name": "ping",
+      "n": 3384,
+      "min_us": 69009,
+      "avg_us": 70262,
+      "max_us": 115999,
+      "late_us": 45999,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 237,
+      "min_us": 999197,
+      "avg_us": 1000405,
+      "max_us": 1014259,
+      "late_us": 14259,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 5095,
+      "stack": 672,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 170,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 238109,
+      "stack": 800,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 163,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 157151,
+    "A": 239547,
+    "bmp": 253614,
+    "B": 309515
+  },
+  "results": [
+    {
+      "t_us": 12445389,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 10617,
+      "b_ms": 11179,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 72534877,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 71268,
+      "b_ms": 70576,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 132360510,
+      "stored": 0,
+      "id": 0,
+      "dir": 1,
+      "a_ms": 130672,
+      "b_ms": 131234,
+      "transit_ms": 562,
+      "valid": 7,
+      "kind": "complete"
+    },
+    {
+      "t_us": 192430895,
+      "stored": 0,
+      "id": 0,
+      "dir": 2,
+      "a_ms": 191304,
+      "b_ms": 190612,
+      "transit_ms": 692,
+      "valid": 7,
+      "kind": "complete"
+    }
+  ],
+  "acks": [
+    {
+      "t_us": 5002636,
+      "rx_us": 4998385,
+      "latency_us": 4251,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 5118723,
+      "rx_us": 4998993,
+      "latency_us": 119730,
+      "cmd": "status"
+    },
+    {
+      "t_us": 238009695,
+      "rx_us": 238003239,
+      "latency_us": 6456,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 238133253,
+      "rx_us": 238003847,
+      "latency_us": 129406,
+      "cmd": "status"
+    }
+  ],
+  "complete_ab": 2,
+  "complete_ba": 2,
+  "started_utc": "2026-11-13T13:12:43.720783+00:00",
+  "elf": "firmware.elf",
+  "elf_sha256": "0a0d5311a1c96cdd638f03eff84c97857627233cbac20047c09976977ce3811f",
+  "port": 48462,
+  "target_ms": 240000,
+  "finished_utc": "2026-11-13T13:16:46.007474+00:00",
+  "wall_seconds": 242.28612737499998,
+  "stop_reason": "mcu_target",
+  "uart_sha256": "a239721e86a511b83959a6b821ab4008739c44c2ddf2f1160d07d5bea977452f"
+}

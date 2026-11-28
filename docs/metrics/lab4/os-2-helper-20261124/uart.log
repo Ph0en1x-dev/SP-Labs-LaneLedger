@@ -1,0 +1,37 @@
+BOOT product=LaneLedger lab=4 diagnostic=2 build=378688fe77d1
+INVERSION i=0 mode=mutex wait_ms=80
+INVERSION i=1 mode=mutex wait_ms=80
+INVERSION i=2 mode=mutex wait_ms=80
+INVERSION i=3 mode=mutex wait_ms=80
+INVERSION i=4 mode=mutex wait_ms=80
+INVERSION i=5 mode=mutex wait_ms=80
+INVERSION i=6 mode=mutex wait_ms=80
+INVERSION i=7 mode=mutex wait_ms=80
+INVERSION i=8 mode=mutex wait_ms=80
+INVERSION i=9 mode=mutex wait_ms=80
+INVERSION i=10 mode=mutex wait_ms=80
+INVERSION i=11 mode=mutex wait_ms=80
+INVERSION i=12 mode=mutex wait_ms=80
+INVERSION i=13 mode=mutex wait_ms=80
+INVERSION i=14 mode=mutex wait_ms=80
+INVERSION i=15 mode=mutex wait_ms=80
+INVERSION i=16 mode=mutex wait_ms=80
+INVERSION i=17 mode=mutex wait_ms=80
+INVERSION i=18 mode=mutex wait_ms=80
+INVERSION i=19 mode=mutex wait_ms=80
+INVERSION i=20 mode=mutex wait_ms=80
+INVERSION i=21 mode=mutex wait_ms=80
+INVERSION i=22 mode=mutex wait_ms=80
+INVERSION i=23 mode=mutex wait_ms=80
+INVERSION i=24 mode=mutex wait_ms=80
+INVERSION i=25 mode=mutex wait_ms=80
+INVERSION i=26 mode=mutex wait_ms=80
+INVERSION i=27 mode=mutex wait_ms=80
+INVERSION i=28 mode=mutex wait_ms=80
+INVERSION i=29 mode=mutex wait_ms=80
+TASK name=urgent priority=3 state=0 runtime_ms=128 free_words=264 total_ms=13032
+TASK name=IDLE priority=0 state=1 runtime_ms=4500 free_words=107 total_ms=13032
+TASK name=work priority=2 state=2 runtime_ms=6000 free_words=231 total_ms=13032
+TASK name=hold priority=1 state=2 runtime_ms=2400 free_words=227 total_ms=13032
+OS tick_hz=1000 tick_calls=13060 switches=242 heap_total=5632 heap_free=984 heap_min=984
+DIAG done inversion

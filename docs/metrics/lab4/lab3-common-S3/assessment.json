@@ -1,0 +1,94 @@
+{
+  "run": "lab3-common-S3",
+  "valid": true,
+  "errors": [],
+  "elf_sha256": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+  "mcu_elapsed_ms": 752542,
+  "boot": [
+    "BOOT product=LaneLedger lab=3 build=ac494d636571-common mcu=C031C6 sysclk=48000000 timer=HAL-ms-common records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 752.724545505,
+  "periods": {
+    "alternating_period_us": {
+      "n": 10050,
+      "min": 69003.225,
+      "avg": 74874.5607039801,
+      "max": 1279647.625,
+      "p99": 100271.275
+    },
+    "trig_a_period_us": {
+      "n": 5025,
+      "min": 139002.775,
+      "avg": 149749.1214079602,
+      "max": 1625865.35,
+      "p99": 281017.85
+    },
+    "trig_b_period_us": {
+      "n": 5024,
+      "min": 139047.425,
+      "avg": 149751.0366490844,
+      "max": 2131318.875,
+      "p99": 283645.175
+    },
+    "reply_first_line_us": {
+      "n": 257,
+      "min": 6922.85,
+      "avg": 11929.520428015565,
+      "max": 56233.675,
+      "p99": 25025.475
+    },
+    "reply_mcu_us": {
+      "n": 257,
+      "min": 0,
+      "avg": 4657.587548638132,
+      "max": 48000,
+      "p99": 17000
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 17066,
+      "min_us": 39000,
+      "avg_us": 43819,
+      "max_us": 1280000,
+      "late_us": 1240000,
+      "missed": 920
+    },
+    "ping": {
+      "name": "ping",
+      "n": 9984,
+      "min_us": 70000,
+      "avg_us": 74897,
+      "max_us": 1280000,
+      "late_us": 1210000,
+      "missed": 487
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 738,
+      "min_us": 999000,
+      "avg_us": 1012962,
+      "max_us": 1885000,
+      "late_us": 885000,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 166000,
+    "B": 257000,
+    "A": 2007000,
+    "bmp": 2208000
+  },
+  "last_mem": {
+    "t_ms": 748115,
+    "stack": 944,
+    "stack_reserved": 2048,
+    "heap_arena": 1032,
+    "heap_used": 1032,
+    "load_permille": 249,
+    "rx_drop": 40745,
+    "ore": 0
+  }
+}

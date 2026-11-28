@@ -1,15 +1,18 @@
 # LaneLedger
 
-Щолоков Ростислав Васильович, ІО-34. Макет реєстратора проходження двох зон. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi, Nucleo-C031C6.
+Щолоков Ростислав Васильович, ІО-34. Реєстратор повного проходу двох HC-SR04 зон. Ubuntu24.04, Docker, STM32 HAL, Wokwi, Nucleo-C031C6.
 
-На етапі ЛР2 одна прошивка читає обидва HC-SR04, BMP180 та потенціометр; обчислює зайнятість і фіксує поріг. Напрямок завершеного проходу і постійний журнал поза межами ЛР2.
+ЛР3 збережена окремим build target. ЛР4 використовує FreeRTOS V11.1.0, задачі zones/bmp/io і чергу повідомлень. Прикладна логіка розпізнає порядок A→AB→B→EMPTY і дзеркальний, відрізняє ambiguous, return, echo та timeout. BMP180, поріг ADC із фіксацією, UART і CRC-журнал працюють через наявні драйвери. Результати й межі перевірки наведено у [ЛР4](docs/lab4-report.md).
 
 ```sh
-make build
+make build                    # FreeRTOS, 1000 Hz
+make build LAB=3 FW_SOURCE=ac494d636571
+make build LAB=4 TICK_HZ=100    # alternate S3
 make test
-make coverage
 ```
 
-Відкрийте цей каталог у VS Code й запустіть **Wokwi: Start Simulator**. Перемикач біля A вимикає її ECHO, а команда `n` у UART відтворює NACK. Порт RFC2217: 4464. **Stop** зберігає новий `wokwi.vcd`; виміряна траса зберігається окремо.
+Команди: `zones`, `threshold`, `status`, `stats`, `export`, `reset-session`, `erase-journal`. Export розрізняє persistent RECORD та volatile RECENT. Reset-session змінює тільки сеансові лічильники. У Wokwi native flash environment-limited; host CRC/power-cut тести пройшли, RAM не видається за persistence.
 
-[PRD](docs/PRD.md) · [Піни](docs/pinout.md) · [Архітектура](docs/architecture.md) · [Аналіз сигналів](docs/captures/analysis-lab2.md) · [PDF](docs/reports/).
+[Результати ЛР3](docs/lab3-report.md) · [Задачі](docs/tasks.md) · [Реєстр обмежень](docs/limitations.md) · [База ЛР4 / відтворення](docs/baseline-lab4.md) · [PRD](docs/PRD.md) · [Піни](docs/pinout.md) · [Архітектура](docs/architecture.md) · [PDF](docs/reports/).
+
+Фінальний образ ЛР3 та його SHA-256 збережено в `docs/evidence/lab3/frozen`. Нинішній `wokwi.toml` запускає FreeRTOS 1000 Гц. Вимірювальні сценарії використовують окремі конфігурації стендів і захоплення VCD. Перед зіставленням із попередніми результатами звіряйте SHA-256 нового ELF і HEX із виміряним образом.

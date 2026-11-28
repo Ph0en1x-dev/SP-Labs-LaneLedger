@@ -1,0 +1,66 @@
+BOOT product=LaneLedger lab=4 diagnostic=1 build=378688fe77d1
+CONTEXT i=0 delta_ms=0
+CONTEXT i=1 delta_ms=0
+CONTEXT i=2 delta_ms=0
+CONTEXT i=3 delta_ms=0
+CONTEXT i=4 delta_ms=0
+CONTEXT i=5 delta_ms=0
+CONTEXT i=6 delta_ms=0
+CONTEXT i=7 delta_ms=0
+CONTEXT i=8 delta_ms=0
+CONTEXT i=9 delta_ms=0
+CONTEXT i=10 delta_ms=0
+CONTEXT i=11 delta_ms=0
+CONTEXT i=12 delta_ms=0
+CONTEXT i=13 delta_ms=0
+CONTEXT i=14 delta_ms=0
+CONTEXT i=15 delta_ms=0
+CONTEXT i=16 delta_ms=0
+CONTEXT i=17 delta_ms=0
+CONTEXT i=18 delta_ms=0
+CONTEXT i=19 delta_ms=0
+CONTEXT i=20 delta_ms=0
+CONTEXT i=21 delta_ms=0
+CONTEXT i=22 delta_ms=0
+CONTEXT i=23 delta_ms=0
+CONTEXT i=24 delta_ms=0
+CONTEXT i=25 delta_ms=0
+CONTEXT i=26 delta_ms=0
+CONTEXT i=27 delta_ms=0
+CONTEXT i=28 delta_ms=0
+CONTEXT i=29 delta_ms=0
+ISR_NOTIFY i=0 delta_ms=0
+ISR_NOTIFY i=1 delta_ms=0
+ISR_NOTIFY i=2 delta_ms=0
+ISR_NOTIFY i=3 delta_ms=0
+ISR_NOTIFY i=4 delta_ms=0
+ISR_NOTIFY i=5 delta_ms=0
+ISR_NOTIFY i=6 delta_ms=0
+ISR_NOTIFY i=7 delta_ms=0
+ISR_NOTIFY i=8 delta_ms=0
+ISR_NOTIFY i=9 delta_ms=0
+ISR_NOTIFY i=10 delta_ms=0
+ISR_NOTIFY i=11 delta_ms=0
+ISR_NOTIFY i=12 delta_ms=0
+ISR_NOTIFY i=13 delta_ms=0
+ISR_NOTIFY i=14 delta_ms=0
+ISR_NOTIFY i=15 delta_ms=0
+ISR_NOTIFY i=16 delta_ms=0
+ISR_NOTIFY i=17 delta_ms=0
+ISR_NOTIFY i=18 delta_ms=0
+ISR_NOTIFY i=19 delta_ms=0
+ISR_NOTIFY i=20 delta_ms=0
+ISR_NOTIFY i=21 delta_ms=0
+ISR_NOTIFY i=22 delta_ms=0
+ISR_NOTIFY i=23 delta_ms=0
+ISR_NOTIFY i=24 delta_ms=0
+ISR_NOTIFY i=25 delta_ms=1
+ISR_NOTIFY i=26 delta_ms=0
+ISR_NOTIFY i=27 delta_ms=0
+ISR_NOTIFY i=28 delta_ms=0
+ISR_NOTIFY i=29 delta_ms=0
+TASK name=receiver priority=3 state=0 runtime_ms=157 free_words=266 total_ms=2299
+TASK name=IDLE priority=0 state=1 runtime_ms=2136 free_words=107 total_ms=2299
+TASK name=sender priority=1 state=3 runtime_ms=0 free_words=221 total_ms=2299
+OS tick_hz=1000 tick_calls=2319 switches=182 heap_total=5632 heap_free=2208 heap_min=2208
+DIAG done context-isr

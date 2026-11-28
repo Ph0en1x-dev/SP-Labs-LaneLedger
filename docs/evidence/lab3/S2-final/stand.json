@@ -1,0 +1,15 @@
+{
+  "mode": 1,
+  "source": "LaneLedger",
+  "elf_sha256": "61a24f8b0b987a73ee63605677b91102f4c4579be38cb18eda3b811ea0edd1a2",
+  "channels": {
+    "0": "PA2",
+    "1": "PA3",
+    "2": "PA6",
+    "3": "PA7",
+    "4": "PB0.1",
+    "5": "PB10",
+    "6": "PA4",
+    "7": "PA10"
+  }
+}

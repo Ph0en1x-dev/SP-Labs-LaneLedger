@@ -1,0 +1,352 @@
+init,adc=0
+init,cal=0
+BOOT product=LaneLedger lab=3 build=d7720f0-platform mcu=C031C6 sysclk=48000000 timer=SysTick-us records=0 damaged=128
+FIRST sensor=adc t_us=157151
+BMP t_ms=225 rc=ok id=55 fallback=0
+FIRST sensor=A t_us=239547
+FIRST sensor=bmp t_us=253614
+FIRST sensor=B t_us=309515
+ZONE t_us=519473 side=A state=free mm=1560 active=597 lock=0
+ZONE t_us=589531 side=B state=free mm=1559 active=597 lock=0
+BMP t_ms=1169 rc=ok id=55 fallback=0
+BMP t_ms=2169 rc=ok id=55 fallback=0
+BMP t_ms=3169 rc=ok id=55 fallback=0
+BMP t_ms=4169 rc=ok id=55 fallback=0
+ACK t_us=5002636 rx_us=4998385 latency_us=4251 cmd=stats
+STAT name=adc n=119 min_us=151 avg_us=184 max_us=3480
+STAT name=ping n=69 min_us=9445 avg_us=9772 max_us=16734
+STAT name=bmp n=10 min_us=10414 avg_us=16514 max_us=66974
+STAT name=route n=34 min_us=45 avg_us=46 max_us=48
+STAT name=store n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command n=0 min_us=0 avg_us=0 max_us=0
+STAT name=log n=0 min_us=0 avg_us=0 max_us=0
+STAT name=loop n=30634 min_us=74 avg_us=117 max_us=79857
+STAT name=reply n=1 min_us=4251 avg_us=4251 max_us=4251
+PERIOD name=adc n=118 min_us=39119 avg_us=40720 max_us=85980 late_us=45980 missed=1
+PERIOD name=ping n=68 min_us=69325 avg_us=70042 max_us=73698 late_us=3698 missed=0
+PERIOD name=bmp n=4 min_us=999959 avg_us=999988 max_us=1000010 late_us=10 missed=0
+MEM t_ms=5095 stack=672 stack_reserved=2048 heap_arena=1032 heap_used=1032 load_permille=170 rx_drop=0 ore=0
+ACK t_us=5118723 rx_us=4998993 latency_us=119730 cmd=status
+STATUS t_ms=5125 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=0 ba=0 results=0 records=0 damaged=128 store_errors=0
+STATUS t_ms=5157 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=0 ba=0 results=0 records=0 damaged=128 store_errors=0
+BMP t_ms=5183 rc=ok id=55 fallback=0
+BMP t_ms=6183 rc=ok id=55 fallback=0
+BMP t_ms=7183 rc=ok id=55 fallback=0
+BMP t_ms=8183 rc=ok id=55 fallback=0
+BMP t_ms=9183 rc=ok id=55 fallback=0
+STATUS t_ms=10157 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=0 ba=0 results=0 records=0 damaged=128 store_errors=0
+BMP t_ms=10183 rc=ok id=55 fallback=0
+ZONE t_us=10541464 side=A state=present mm=520 active=597 lock=1
+ZONE t_us=11171537 side=B state=present mm=521 active=597 lock=1
+BMP t_ms=11186 rc=ok id=55 fallback=0
+ZONE t_us=11807541 side=A state=free mm=1557 active=597 lock=1
+BMP t_ms=12185 rc=ok id=55 fallback=0
+ZONE t_us=12437542 side=B state=free mm=1557 active=597 lock=0
+RESULT t_us=12445389 stored=0 pass id=0 dir=1 a_ms=10617 b_ms=11179 transit_ms=562 valid=7 kind=complete
+BMP t_ms=13185 rc=ok id=55 fallback=0
+BMP t_ms=14185 rc=ok id=55 fallback=0
+STATUS t_ms=15157 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=15193 rc=ok id=55 fallback=0
+BMP t_ms=16193 rc=ok id=55 fallback=0
+BMP t_ms=17193 rc=ok id=55 fallback=0
+BMP t_ms=18193 rc=ok id=55 fallback=0
+BMP t_ms=19193 rc=ok id=55 fallback=0
+STATUS t_ms=20166 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=20193 rc=ok id=55 fallback=0
+BMP t_ms=21193 rc=ok id=55 fallback=0
+BMP t_ms=22193 rc=ok id=55 fallback=0
+BMP t_ms=23193 rc=ok id=55 fallback=0
+BMP t_ms=24193 rc=ok id=55 fallback=0
+STATUS t_ms=25166 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=25193 rc=ok id=55 fallback=0
+BMP t_ms=26193 rc=ok id=55 fallback=0
+BMP t_ms=27193 rc=ok id=55 fallback=0
+BMP t_ms=28193 rc=ok id=55 fallback=0
+BMP t_ms=29193 rc=ok id=55 fallback=0
+STATUS t_ms=30166 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=30193 rc=ok id=55 fallback=0
+BMP t_ms=31193 rc=ok id=55 fallback=0
+BMP t_ms=32193 rc=ok id=55 fallback=0
+BMP t_ms=33193 rc=ok id=55 fallback=0
+BMP t_ms=34193 rc=ok id=55 fallback=0
+STATUS t_ms=35166 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=35202 rc=ok id=55 fallback=0
+BMP t_ms=36202 rc=ok id=55 fallback=0
+BMP t_ms=37202 rc=ok id=55 fallback=0
+BMP t_ms=38202 rc=ok id=55 fallback=0
+BMP t_ms=39202 rc=ok id=55 fallback=0
+STATUS t_ms=40175 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=40202 rc=ok id=55 fallback=0
+BMP t_ms=41202 rc=ok id=55 fallback=0
+BMP t_ms=42202 rc=ok id=55 fallback=0
+BMP t_ms=43202 rc=ok id=55 fallback=0
+BMP t_ms=44202 rc=ok id=55 fallback=0
+STATUS t_ms=45175 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=45202 rc=ok id=55 fallback=0
+BMP t_ms=46202 rc=ok id=55 fallback=0
+BMP t_ms=47202 rc=ok id=55 fallback=0
+BMP t_ms=48202 rc=ok id=55 fallback=0
+BMP t_ms=49202 rc=ok id=55 fallback=0
+STATUS t_ms=50175 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=50202 rc=ok id=55 fallback=0
+BMP t_ms=51203 rc=ok id=55 fallback=0
+BMP t_ms=52202 rc=ok id=55 fallback=0
+BMP t_ms=53202 rc=ok id=55 fallback=0
+BMP t_ms=54202 rc=ok id=55 fallback=0
+STATUS t_ms=55175 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=55211 rc=ok id=55 fallback=0
+BMP t_ms=56211 rc=ok id=55 fallback=0
+BMP t_ms=57211 rc=ok id=55 fallback=0
+BMP t_ms=58211 rc=ok id=55 fallback=0
+BMP t_ms=59211 rc=ok id=55 fallback=0
+STATUS t_ms=60184 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=60211 rc=ok id=55 fallback=0
+BMP t_ms=61211 rc=ok id=55 fallback=0
+BMP t_ms=62211 rc=ok id=55 fallback=0
+BMP t_ms=63211 rc=ok id=55 fallback=0
+BMP t_ms=64211 rc=ok id=55 fallback=0
+STATUS t_ms=65184 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=65211 rc=ok id=55 fallback=0
+BMP t_ms=66211 rc=ok id=55 fallback=0
+BMP t_ms=67211 rc=ok id=55 fallback=0
+BMP t_ms=68211 rc=ok id=55 fallback=0
+BMP t_ms=69211 rc=ok id=55 fallback=0
+STATUS t_ms=70184 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=0 results=1 records=0 damaged=128 store_errors=1
+BMP t_ms=70211 rc=ok id=55 fallback=0
+ZONE t_us=70568558 side=B state=present mm=520 active=597 lock=1
+ZONE t_us=71198536 side=A state=present mm=520 active=597 lock=1
+BMP t_ms=71212 rc=ok id=55 fallback=0
+ZONE t_us=71834516 side=B state=free mm=1558 active=597 lock=1
+BMP t_ms=72212 rc=ok id=55 fallback=0
+ZONE t_us=72464518 side=A state=free mm=1560 active=597 lock=0
+RESULT t_us=72534877 stored=0 pass id=0 dir=2 a_ms=71268 b_ms=70576 transit_ms=692 valid=7 kind=complete
+BMP t_ms=73212 rc=ok id=55 fallback=0
+BMP t_ms=74212 rc=ok id=55 fallback=0
+STATUS t_ms=75184 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=75220 rc=ok id=55 fallback=0
+BMP t_ms=76220 rc=ok id=55 fallback=0
+BMP t_ms=77220 rc=ok id=55 fallback=0
+BMP t_ms=78220 rc=ok id=55 fallback=0
+BMP t_ms=79220 rc=ok id=55 fallback=0
+STATUS t_ms=80193 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=80220 rc=ok id=55 fallback=0
+BMP t_ms=81220 rc=ok id=55 fallback=0
+BMP t_ms=82220 rc=ok id=55 fallback=0
+BMP t_ms=83220 rc=ok id=55 fallback=0
+BMP t_ms=84220 rc=ok id=55 fallback=0
+STATUS t_ms=85193 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=85220 rc=ok id=55 fallback=0
+BMP t_ms=86220 rc=ok id=55 fallback=0
+BMP t_ms=87220 rc=ok id=55 fallback=0
+BMP t_ms=88220 rc=ok id=55 fallback=0
+BMP t_ms=89220 rc=ok id=55 fallback=0
+STATUS t_ms=90193 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=90220 rc=ok id=55 fallback=0
+BMP t_ms=91220 rc=ok id=55 fallback=0
+BMP t_ms=92220 rc=ok id=55 fallback=0
+BMP t_ms=93220 rc=ok id=55 fallback=0
+BMP t_ms=94220 rc=ok id=55 fallback=0
+STATUS t_ms=95193 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=95229 rc=ok id=55 fallback=0
+BMP t_ms=96229 rc=ok id=55 fallback=0
+BMP t_ms=97229 rc=ok id=55 fallback=0
+BMP t_ms=98229 rc=ok id=55 fallback=0
+BMP t_ms=99229 rc=ok id=55 fallback=0
+STATUS t_ms=100202 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=100229 rc=ok id=55 fallback=0
+BMP t_ms=101229 rc=ok id=55 fallback=0
+BMP t_ms=102229 rc=ok id=55 fallback=0
+BMP t_ms=103229 rc=ok id=55 fallback=0
+BMP t_ms=104229 rc=ok id=55 fallback=0
+STATUS t_ms=105202 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=105229 rc=ok id=55 fallback=0
+BMP t_ms=106229 rc=ok id=55 fallback=0
+BMP t_ms=107229 rc=ok id=55 fallback=0
+BMP t_ms=108229 rc=ok id=55 fallback=0
+BMP t_ms=109229 rc=ok id=55 fallback=0
+STATUS t_ms=110202 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=110229 rc=ok id=55 fallback=0
+BMP t_ms=111230 rc=ok id=55 fallback=0
+BMP t_ms=112229 rc=ok id=55 fallback=0
+BMP t_ms=113229 rc=ok id=55 fallback=0
+BMP t_ms=114229 rc=ok id=55 fallback=0
+STATUS t_ms=115202 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=115238 rc=ok id=55 fallback=0
+BMP t_ms=116238 rc=ok id=55 fallback=0
+BMP t_ms=117238 rc=ok id=55 fallback=0
+BMP t_ms=118238 rc=ok id=55 fallback=0
+BMP t_ms=119238 rc=ok id=55 fallback=0
+STATUS t_ms=120211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=120238 rc=ok id=55 fallback=0
+BMP t_ms=121238 rc=ok id=55 fallback=0
+BMP t_ms=122238 rc=ok id=55 fallback=0
+BMP t_ms=123239 rc=ok id=55 fallback=0
+BMP t_ms=124238 rc=ok id=55 fallback=0
+STATUS t_ms=125211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=125238 rc=ok id=55 fallback=0
+BMP t_ms=126238 rc=ok id=55 fallback=0
+BMP t_ms=127238 rc=ok id=55 fallback=0
+BMP t_ms=128238 rc=ok id=55 fallback=0
+BMP t_ms=129238 rc=ok id=55 fallback=0
+STATUS t_ms=130211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=1 ba=1 results=2 records=0 damaged=128 store_errors=2
+BMP t_ms=130238 rc=ok id=55 fallback=0
+ZONE t_us=130596476 side=A state=present mm=519 active=597 lock=1
+ZONE t_us=131226491 side=B state=present mm=519 active=597 lock=1
+BMP t_ms=131241 rc=ok id=55 fallback=0
+ZONE t_us=131862604 side=A state=free mm=1559 active=597 lock=1
+BMP t_ms=132240 rc=ok id=55 fallback=0
+ZONE t_us=132352519 side=B state=free mm=1557 active=597 lock=0
+RESULT t_us=132360510 stored=0 pass id=0 dir=1 a_ms=130672 b_ms=131234 transit_ms=562 valid=7 kind=complete
+BMP t_ms=133240 rc=ok id=55 fallback=0
+BMP t_ms=134240 rc=ok id=55 fallback=0
+STATUS t_ms=135211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=135247 rc=ok id=55 fallback=0
+BMP t_ms=136247 rc=ok id=55 fallback=0
+BMP t_ms=137247 rc=ok id=55 fallback=0
+BMP t_ms=138247 rc=ok id=55 fallback=0
+BMP t_ms=139248 rc=ok id=55 fallback=0
+STATUS t_ms=140211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=140247 rc=ok id=55 fallback=0
+BMP t_ms=141247 rc=ok id=55 fallback=0
+BMP t_ms=142247 rc=ok id=55 fallback=0
+BMP t_ms=143247 rc=ok id=55 fallback=0
+BMP t_ms=144247 rc=ok id=55 fallback=0
+STATUS t_ms=145211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=145247 rc=ok id=55 fallback=0
+BMP t_ms=146247 rc=ok id=55 fallback=0
+BMP t_ms=147247 rc=ok id=55 fallback=0
+BMP t_ms=148247 rc=ok id=55 fallback=0
+BMP t_ms=149248 rc=ok id=55 fallback=0
+STATUS t_ms=150211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=150247 rc=ok id=55 fallback=0
+BMP t_ms=151247 rc=ok id=55 fallback=0
+BMP t_ms=152247 rc=ok id=55 fallback=0
+BMP t_ms=153247 rc=ok id=55 fallback=0
+BMP t_ms=154247 rc=ok id=55 fallback=0
+STATUS t_ms=155211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=155247 rc=ok id=55 fallback=0
+BMP t_ms=156247 rc=ok id=55 fallback=0
+BMP t_ms=157247 rc=ok id=55 fallback=0
+BMP t_ms=158247 rc=ok id=55 fallback=0
+BMP t_ms=159248 rc=ok id=55 fallback=0
+STATUS t_ms=160211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=160247 rc=ok id=55 fallback=0
+BMP t_ms=161247 rc=ok id=55 fallback=0
+BMP t_ms=162247 rc=ok id=55 fallback=0
+BMP t_ms=163247 rc=ok id=55 fallback=0
+BMP t_ms=164247 rc=ok id=55 fallback=0
+STATUS t_ms=165211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=165247 rc=ok id=55 fallback=0
+BMP t_ms=166247 rc=ok id=55 fallback=0
+BMP t_ms=167247 rc=ok id=55 fallback=0
+BMP t_ms=168247 rc=ok id=55 fallback=0
+BMP t_ms=169248 rc=ok id=55 fallback=0
+STATUS t_ms=170211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=170247 rc=ok id=55 fallback=0
+BMP t_ms=171247 rc=ok id=55 fallback=0
+BMP t_ms=172247 rc=ok id=55 fallback=0
+BMP t_ms=173247 rc=ok id=55 fallback=0
+BMP t_ms=174248 rc=ok id=55 fallback=0
+STATUS t_ms=175211 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=175247 rc=ok id=55 fallback=0
+BMP t_ms=176247 rc=ok id=55 fallback=0
+BMP t_ms=177247 rc=ok id=55 fallback=0
+BMP t_ms=178247 rc=ok id=55 fallback=0
+BMP t_ms=179247 rc=ok id=55 fallback=0
+STATUS t_ms=180220 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=180247 rc=ok id=55 fallback=0
+BMP t_ms=181247 rc=ok id=55 fallback=0
+BMP t_ms=182247 rc=ok id=55 fallback=0
+BMP t_ms=183247 rc=ok id=55 fallback=0
+BMP t_ms=184247 rc=ok id=55 fallback=0
+STATUS t_ms=185220 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=185247 rc=ok id=55 fallback=0
+BMP t_ms=186247 rc=ok id=55 fallback=0
+BMP t_ms=187248 rc=ok id=55 fallback=0
+BMP t_ms=188247 rc=ok id=55 fallback=0
+BMP t_ms=189247 rc=ok id=55 fallback=0
+STATUS t_ms=190220 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=1 results=3 records=0 damaged=128 store_errors=3
+BMP t_ms=190247 rc=ok id=55 fallback=0
+ZONE t_us=190604469 side=B state=present mm=518 active=597 lock=1
+ZONE t_us=191234538 side=A state=present mm=520 active=597 lock=1
+BMP t_ms=191249 rc=ok id=55 fallback=0
+ZONE t_us=191870516 side=B state=free mm=1559 active=597 lock=1
+BMP t_ms=192248 rc=ok id=55 fallback=0
+ZONE t_us=192360574 side=A state=free mm=1553 active=597 lock=0
+RESULT t_us=192430895 stored=0 pass id=0 dir=2 a_ms=191304 b_ms=190612 transit_ms=692 valid=7 kind=complete
+BMP t_ms=193248 rc=ok id=55 fallback=0
+BMP t_ms=194248 rc=ok id=55 fallback=0
+STATUS t_ms=195220 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=195256 rc=ok id=55 fallback=0
+BMP t_ms=196256 rc=ok id=55 fallback=0
+BMP t_ms=197256 rc=ok id=55 fallback=0
+BMP t_ms=198256 rc=ok id=55 fallback=0
+BMP t_ms=199256 rc=ok id=55 fallback=0
+STATUS t_ms=200229 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=200256 rc=ok id=55 fallback=0
+BMP t_ms=201256 rc=ok id=55 fallback=0
+BMP t_ms=202256 rc=ok id=55 fallback=0
+BMP t_ms=203257 rc=ok id=55 fallback=0
+BMP t_ms=204256 rc=ok id=55 fallback=0
+STATUS t_ms=205229 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=205256 rc=ok id=55 fallback=0
+BMP t_ms=206256 rc=ok id=55 fallback=0
+BMP t_ms=207256 rc=ok id=55 fallback=0
+BMP t_ms=208256 rc=ok id=55 fallback=0
+BMP t_ms=209256 rc=ok id=55 fallback=0
+STATUS t_ms=210229 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=210256 rc=ok id=55 fallback=0
+BMP t_ms=211256 rc=ok id=55 fallback=0
+BMP t_ms=212256 rc=ok id=55 fallback=0
+BMP t_ms=213256 rc=ok id=55 fallback=0
+BMP t_ms=214256 rc=ok id=55 fallback=0
+STATUS t_ms=215229 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=215265 rc=ok id=55 fallback=0
+BMP t_ms=216265 rc=ok id=55 fallback=0
+BMP t_ms=217265 rc=ok id=55 fallback=0
+BMP t_ms=218265 rc=ok id=55 fallback=0
+BMP t_ms=219266 rc=ok id=55 fallback=0
+STATUS t_ms=220229 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=220265 rc=ok id=55 fallback=0
+BMP t_ms=221265 rc=ok id=55 fallback=0
+BMP t_ms=222265 rc=ok id=55 fallback=0
+BMP t_ms=223265 rc=ok id=55 fallback=0
+BMP t_ms=224265 rc=ok id=55 fallback=0
+STATUS t_ms=225238 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=225265 rc=ok id=55 fallback=0
+BMP t_ms=226265 rc=ok id=55 fallback=0
+BMP t_ms=227265 rc=ok id=55 fallback=0
+BMP t_ms=228266 rc=ok id=55 fallback=0
+BMP t_ms=229265 rc=ok id=55 fallback=0
+STATUS t_ms=230238 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=230265 rc=ok id=55 fallback=0
+BMP t_ms=231265 rc=ok id=55 fallback=0
+BMP t_ms=232265 rc=ok id=55 fallback=0
+BMP t_ms=233265 rc=ok id=55 fallback=0
+BMP t_ms=234265 rc=ok id=55 fallback=0
+STATUS t_ms=235238 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=235265 rc=ok id=55 fallback=0
+BMP t_ms=236266 rc=ok id=55 fallback=0
+BMP t_ms=237265 rc=ok id=55 fallback=0
+ACK t_us=238009695 rx_us=238003239 latency_us=6456 cmd=stats
+STAT name=adc n=5900 min_us=150 avg_us=157 max_us=3480
+STAT name=ping n=3385 min_us=3435 avg_us=9380 max_us=17167
+STAT name=bmp n=476 min_us=10378 avg_us=10778 max_us=66974
+STAT name=route n=1692 min_us=35 avg_us=46 max_us=87
+STAT name=store n=4 min_us=44 avg_us=47 max_us=49
+STAT name=command n=2 min_us=27439 avg_us=66778 max_us=106117
+STAT name=log n=51 min_us=12462 avg_us=19760 max_us=20427
+STAT name=loop n=1484730 min_us=74 avg_us=115 max_us=115733
+STAT name=reply n=3 min_us=4251 avg_us=43479 max_us=119730
+PERIOD name=adc n=5899 min_us=39033 avg_us=40315 max_us=146703 late_us=106703 missed=3
+PERIOD name=ping n=3384 min_us=69009 avg_us=70262 max_us=115999 late_us=45999 missed=0
+PERIOD name=bmp n=237 min_us=999197 avg_us=1000405 max_us=1014259 late_us=14259 missed=0
+MEM t_ms=238109 stack=800 stack_reserved=2048 heap_arena=1032 heap_used=1032 load_permille=163 rx_drop=0 ore=0
+ACK t_us=238133253 rx_us=238003847 latency_us=129406 cmd=status
+STATUS t_ms=238140 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=238265 rc=ok id=55 fallback=0
+BMP t_ms=239266 rc=ok id=55 fallback=0
+STATUS t_ms=240239 A=free B=free bmp=ok id=55 temp_dc=240 fallback=0 adc=ok raw=1351 requested=597 active=597 lock=0 ab=2 ba=2 results=4 records=0 damaged=128 store_errors=4
+BMP t_ms=240266 rc=ok id=55 fallback=0
+BMP t_ms=241266 rc=ok id=55 fallback=0
+BMP t_ms=242266 rc=ok id=55 fallback=0

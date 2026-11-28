@@ -1,0 +1,5 @@
+BOOT product=LaneLedger lab=4 diagnostic=5 build=378688fe77d1
+STACK reserve_words=96 check=0
+STACK entering workload
+STACK returned value=6 free_words=0
+DIAG done stack
