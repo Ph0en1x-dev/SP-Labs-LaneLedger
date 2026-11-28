@@ -1,0 +1,2331 @@
+{
+  "valid": true,
+  "errors": [],
+  "target_mcu_ms": 120000,
+  "mcu_elapsed_ms": 122248,
+  "first_mcu_ms": 234,
+  "last_mcu_ms": 122482,
+  "max_gap_ms": 1002,
+  "boot_count": 1,
+  "stats": {
+    "adc": {
+      "name": "adc",
+      "n": 2794,
+      "min_us": 153,
+      "avg_us": 161,
+      "max_us": 3517
+    },
+    "ping": {
+      "name": "ping",
+      "n": 1624,
+      "min_us": 9431,
+      "avg_us": 9475,
+      "max_us": 16800
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 236,
+      "min_us": 10379,
+      "avg_us": 10905,
+      "max_us": 66981
+    },
+    "route": {
+      "name": "route",
+      "n": 812,
+      "min_us": 35,
+      "avg_us": 46,
+      "max_us": 52
+    },
+    "store": {
+      "name": "store",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    "command": {
+      "name": "command",
+      "n": 360,
+      "min_us": 8593,
+      "avg_us": 37856,
+      "max_us": 115103
+    },
+    "log": {
+      "name": "log",
+      "n": 23,
+      "min_us": 23579,
+      "avg_us": 24789,
+      "max_us": 35351
+    },
+    "loop": {
+      "name": "loop",
+      "n": 636863,
+      "min_us": 74,
+      "avg_us": 140,
+      "max_us": 115204
+    },
+    "reply": {
+      "name": "reply",
+      "n": 361,
+      "min_us": 47,
+      "avg_us": 582281,
+      "max_us": 1557338
+    }
+  },
+  "periods": {
+    "adc": {
+      "name": "adc",
+      "n": 2793,
+      "min_us": 39174,
+      "avg_us": 42184,
+      "max_us": 132192,
+      "late_us": 92192,
+      "missed": 47
+    },
+    "ping": {
+      "name": "ping",
+      "n": 1623,
+      "min_us": 69020,
+      "avg_us": 72561,
+      "max_us": 146179,
+      "late_us": 76179,
+      "missed": 1
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 117,
+      "min_us": 999068,
+      "avg_us": 1002597,
+      "max_us": 1064080,
+      "late_us": 64080,
+      "missed": 0
+    }
+  },
+  "memory": [
+    {
+      "t_ms": 2107,
+      "stack": 768,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 184,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 60103,
+      "stack": 960,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 381,
+      "rx_drop": 35316,
+      "ore": 0
+    },
+    {
+      "t_ms": 118117,
+      "stack": 960,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 276,
+      "rx_drop": 35316,
+      "ore": 0
+    }
+  ],
+  "first_valid_us": {
+    "adc": 166153,
+    "A": 248581,
+    "bmp": 262699,
+    "B": 318492
+  },
+  "results": [],
+  "acks": [
+    {
+      "t_us": 2015009,
+      "rx_us": 2014910,
+      "latency_us": 99,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 2130133,
+      "rx_us": 2015518,
+      "latency_us": 114615,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10010585,
+      "rx_us": 10010445,
+      "latency_us": 140,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10061128,
+      "rx_us": 10061047,
+      "latency_us": 81,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10130645,
+      "rx_us": 10126949,
+      "latency_us": 3696,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10216384,
+      "rx_us": 10161150,
+      "latency_us": 55234,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10258437,
+      "rx_us": 10211052,
+      "latency_us": 47385,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10299558,
+      "rx_us": 10269354,
+      "latency_us": 30204,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10331158,
+      "rx_us": 10311055,
+      "latency_us": 20103,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10383173,
+      "rx_us": 10361158,
+      "latency_us": 22015,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10424876,
+      "rx_us": 10410960,
+      "latency_us": 13916,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10477938,
+      "rx_us": 10477762,
+      "latency_us": 176,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10511242,
+      "rx_us": 10511163,
+      "latency_us": 79,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10577125,
+      "rx_us": 10576965,
+      "latency_us": 160,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10608437,
+      "rx_us": 10601966,
+      "latency_us": 6471,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10677401,
+      "rx_us": 10677268,
+      "latency_us": 133,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10718830,
+      "rx_us": 10711169,
+      "latency_us": 7661,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10788684,
+      "rx_us": 10780671,
+      "latency_us": 8013,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10830856,
+      "rx_us": 10818673,
+      "latency_us": 12183,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10871702,
+      "rx_us": 10860674,
+      "latency_us": 11028,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10940731,
+      "rx_us": 10935077,
+      "latency_us": 5654,
+      "cmd": "status"
+    },
+    {
+      "t_us": 10982395,
+      "rx_us": 10960978,
+      "latency_us": 21417,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11023289,
+      "rx_us": 11010979,
+      "latency_us": 12310,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11092705,
+      "rx_us": 11085908,
+      "latency_us": 6797,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11124165,
+      "rx_us": 11110983,
+      "latency_us": 13182,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11177113,
+      "rx_us": 11176985,
+      "latency_us": 128,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11219394,
+      "rx_us": 11210986,
+      "latency_us": 8408,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11277780,
+      "rx_us": 11277688,
+      "latency_us": 92,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11311012,
+      "rx_us": 11310889,
+      "latency_us": 123,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11377819,
+      "rx_us": 11377692,
+      "latency_us": 127,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11420672,
+      "rx_us": 11411093,
+      "latency_us": 9579,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11477783,
+      "rx_us": 11477695,
+      "latency_us": 88,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11518583,
+      "rx_us": 11510009,
+      "latency_us": 8574,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11577838,
+      "rx_us": 11577698,
+      "latency_us": 140,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11618645,
+      "rx_us": 11610199,
+      "latency_us": 8446,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11677870,
+      "rx_us": 11677802,
+      "latency_us": 68,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11718658,
+      "rx_us": 11710503,
+      "latency_us": 8155,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11777917,
+      "rx_us": 11777805,
+      "latency_us": 112,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11818689,
+      "rx_us": 11810606,
+      "latency_us": 8083,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11877373,
+      "rx_us": 11877308,
+      "latency_us": 65,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11918135,
+      "rx_us": 11910009,
+      "latency_us": 8126,
+      "cmd": "status"
+    },
+    {
+      "t_us": 11977836,
+      "rx_us": 11977711,
+      "latency_us": 125,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12018646,
+      "rx_us": 12011112,
+      "latency_us": 7534,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12076935,
+      "rx_us": 12076815,
+      "latency_us": 120,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12117831,
+      "rx_us": 12111116,
+      "latency_us": 6715,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12177845,
+      "rx_us": 12177718,
+      "latency_us": 127,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12229647,
+      "rx_us": 12211019,
+      "latency_us": 18628,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12271702,
+      "rx_us": 12268421,
+      "latency_us": 3281,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12335482,
+      "rx_us": 12335423,
+      "latency_us": 59,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12366605,
+      "rx_us": 12360723,
+      "latency_us": 5882,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12427441,
+      "rx_us": 12427325,
+      "latency_us": 116,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12461174,
+      "rx_us": 12461127,
+      "latency_us": 47,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12527510,
+      "rx_us": 12527329,
+      "latency_us": 181,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12561272,
+      "rx_us": 12561130,
+      "latency_us": 142,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12627846,
+      "rx_us": 12627732,
+      "latency_us": 114,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12677504,
+      "rx_us": 12677434,
+      "latency_us": 70,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12710740,
+      "rx_us": 12710635,
+      "latency_us": 105,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12777919,
+      "rx_us": 12777737,
+      "latency_us": 182,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12820792,
+      "rx_us": 12811138,
+      "latency_us": 9654,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12877193,
+      "rx_us": 12877140,
+      "latency_us": 53,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12917865,
+      "rx_us": 12910242,
+      "latency_us": 7623,
+      "cmd": "status"
+    },
+    {
+      "t_us": 12977606,
+      "rx_us": 12977444,
+      "latency_us": 162,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13018500,
+      "rx_us": 13011145,
+      "latency_us": 7355,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13077839,
+      "rx_us": 13077747,
+      "latency_us": 92,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13118519,
+      "rx_us": 13111148,
+      "latency_us": 7371,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13176911,
+      "rx_us": 13176750,
+      "latency_us": 161,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13217789,
+      "rx_us": 13210351,
+      "latency_us": 7438,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13271700,
+      "rx_us": 13261053,
+      "latency_us": 10647,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13335436,
+      "rx_us": 13335355,
+      "latency_us": 81,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13366633,
+      "rx_us": 13360855,
+      "latency_us": 5778,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13435416,
+      "rx_us": 13435358,
+      "latency_us": 58,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13466528,
+      "rx_us": 13460758,
+      "latency_us": 5770,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13527880,
+      "rx_us": 13527761,
+      "latency_us": 119,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13577929,
+      "rx_us": 13577762,
+      "latency_us": 167,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13611248,
+      "rx_us": 13611163,
+      "latency_us": 85,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13677984,
+      "rx_us": 13677865,
+      "latency_us": 119,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13711317,
+      "rx_us": 13711167,
+      "latency_us": 150,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13777503,
+      "rx_us": 13777369,
+      "latency_us": 134,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13811242,
+      "rx_us": 13811170,
+      "latency_us": 72,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13877919,
+      "rx_us": 13877772,
+      "latency_us": 147,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13910458,
+      "rx_us": 13910373,
+      "latency_us": 85,
+      "cmd": "status"
+    },
+    {
+      "t_us": 13978042,
+      "rx_us": 13977875,
+      "latency_us": 167,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14020634,
+      "rx_us": 14011076,
+      "latency_us": 9558,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14090787,
+      "rx_us": 14085278,
+      "latency_us": 5509,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14122188,
+      "rx_us": 14110278,
+      "latency_us": 11910,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14177844,
+      "rx_us": 14177781,
+      "latency_us": 63,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14211353,
+      "rx_us": 14211181,
+      "latency_us": 172,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14274787,
+      "rx_us": 14269483,
+      "latency_us": 5304,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14327024,
+      "rx_us": 14326885,
+      "latency_us": 139,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14361317,
+      "rx_us": 14361186,
+      "latency_us": 131,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14427907,
+      "rx_us": 14427788,
+      "latency_us": 119,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14461119,
+      "rx_us": 14460002,
+      "latency_us": 1117,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14527975,
+      "rx_us": 14527791,
+      "latency_us": 184,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14560793,
+      "rx_us": 14560692,
+      "latency_us": 101,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14627974,
+      "rx_us": 14627794,
+      "latency_us": 180,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14679483,
+      "rx_us": 14652795,
+      "latency_us": 26688,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14727874,
+      "rx_us": 14727697,
+      "latency_us": 177,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14768789,
+      "rx_us": 14761098,
+      "latency_us": 7691,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14827871,
+      "rx_us": 14827799,
+      "latency_us": 72,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14868558,
+      "rx_us": 14860401,
+      "latency_us": 8157,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14927917,
+      "rx_us": 14927802,
+      "latency_us": 115,
+      "cmd": "status"
+    },
+    {
+      "t_us": 14968789,
+      "rx_us": 14961104,
+      "latency_us": 7685,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20011387,
+      "rx_us": 20011249,
+      "latency_us": 138,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20052334,
+      "rx_us": 20019550,
+      "latency_us": 32784,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20094285,
+      "rx_us": 20027850,
+      "latency_us": 66435,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20135305,
+      "rx_us": 20036050,
+      "latency_us": 99255,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20167046,
+      "rx_us": 20060951,
+      "latency_us": 106095,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20232291,
+      "rx_us": 20061559,
+      "latency_us": 170732,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20275134,
+      "rx_us": 20068752,
+      "latency_us": 206382,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20337860,
+      "rx_us": 20077952,
+      "latency_us": 259908,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20379474,
+      "rx_us": 20086252,
+      "latency_us": 293222,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20430917,
+      "rx_us": 20102953,
+      "latency_us": 327964,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20473192,
+      "rx_us": 20119653,
+      "latency_us": 353539,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20535649,
+      "rx_us": 20144654,
+      "latency_us": 390995,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20567954,
+      "rx_us": 20161254,
+      "latency_us": 406700,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20609808,
+      "rx_us": 20177655,
+      "latency_us": 432153,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20641862,
+      "rx_us": 20202256,
+      "latency_us": 439606,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20683655,
+      "rx_us": 20236257,
+      "latency_us": 447398,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20715910,
+      "rx_us": 20245165,
+      "latency_us": 470745,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20767792,
+      "rx_us": 20260957,
+      "latency_us": 506835,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20800174,
+      "rx_us": 20278566,
+      "latency_us": 521608,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20841936,
+      "rx_us": 20302259,
+      "latency_us": 539677,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20884260,
+      "rx_us": 20344560,
+      "latency_us": 539700,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20926289,
+      "rx_us": 20352669,
+      "latency_us": 573620,
+      "cmd": "status"
+    },
+    {
+      "t_us": 20958450,
+      "rx_us": 20361261,
+      "latency_us": 597189,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21000228,
+      "rx_us": 20386261,
+      "latency_us": 613967,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21032637,
+      "rx_us": 20402662,
+      "latency_us": 629975,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21074533,
+      "rx_us": 20427963,
+      "latency_us": 646570,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21106622,
+      "rx_us": 20444872,
+      "latency_us": 661750,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21148395,
+      "rx_us": 20461264,
+      "latency_us": 687131,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21191011,
+      "rx_us": 20494565,
+      "latency_us": 696446,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21232844,
+      "rx_us": 20545176,
+      "latency_us": 687668,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21276085,
+      "rx_us": 20578577,
+      "latency_us": 697508,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21339189,
+      "rx_us": 20620278,
+      "latency_us": 718911,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21371630,
+      "rx_us": 20652171,
+      "latency_us": 719459,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21413548,
+      "rx_us": 20695180,
+      "latency_us": 718368,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21456658,
+      "rx_us": 20735374,
+      "latency_us": 721284,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21509115,
+      "rx_us": 20778583,
+      "latency_us": 730532,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21541520,
+      "rx_us": 20810776,
+      "latency_us": 730744,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21594153,
+      "rx_us": 20853586,
+      "latency_us": 740567,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21626579,
+      "rx_us": 20894279,
+      "latency_us": 732300,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21668399,
+      "rx_us": 20936788,
+      "latency_us": 731611,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21700552,
+      "rx_us": 20969581,
+      "latency_us": 730971,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21742398,
+      "rx_us": 21011891,
+      "latency_us": 730507,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21774698,
+      "rx_us": 21044184,
+      "latency_us": 730514,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21827026,
+      "rx_us": 21086793,
+      "latency_us": 740233,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21859348,
+      "rx_us": 21119586,
+      "latency_us": 739762,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21911191,
+      "rx_us": 21161896,
+      "latency_us": 749295,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21943656,
+      "rx_us": 21202689,
+      "latency_us": 740967,
+      "cmd": "status"
+    },
+    {
+      "t_us": 21996257,
+      "rx_us": 21245198,
+      "latency_us": 751059,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22038836,
+      "rx_us": 21286291,
+      "latency_us": 752545,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22090948,
+      "rx_us": 21352793,
+      "latency_us": 738155,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22133904,
+      "rx_us": 21427996,
+      "latency_us": 705908,
+      "cmd": "statusstatus"
+    },
+    {
+      "t_us": 22143888,
+      "rx_us": 21428604,
+      "latency_us": 715284,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22185864,
+      "rx_us": 21477463,
+      "latency_us": 708401,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22218257,
+      "rx_us": 21520208,
+      "latency_us": 698049,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22260289,
+      "rx_us": 21561201,
+      "latency_us": 699088,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22303607,
+      "rx_us": 21602902,
+      "latency_us": 700705,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22366764,
+      "rx_us": 21644516,
+      "latency_us": 722248,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22399169,
+      "rx_us": 21678613,
+      "latency_us": 720556,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22451119,
+      "rx_us": 21711306,
+      "latency_us": 739813,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22483601,
+      "rx_us": 21753615,
+      "latency_us": 729986,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22535655,
+      "rx_us": 21794609,
+      "latency_us": 741046,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22568017,
+      "rx_us": 21836918,
+      "latency_us": 731099,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22609967,
+      "rx_us": 21878011,
+      "latency_us": 731956,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22652557,
+      "rx_us": 21920221,
+      "latency_us": 732336,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22704832,
+      "rx_us": 21961314,
+      "latency_us": 743518,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22737038,
+      "rx_us": 22011824,
+      "latency_us": 725214,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22788857,
+      "rx_us": 22053525,
+      "latency_us": 735332,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22821195,
+      "rx_us": 22103527,
+      "latency_us": 717668,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22863050,
+      "rx_us": 22144620,
+      "latency_us": 718430,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22905422,
+      "rx_us": 22161120,
+      "latency_us": 744302,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22957302,
+      "rx_us": 22195230,
+      "latency_us": 762072,
+      "cmd": "status"
+    },
+    {
+      "t_us": 22999952,
+      "rx_us": 22228023,
+      "latency_us": 771929,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23041938,
+      "rx_us": 22269632,
+      "latency_us": 772306,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23074151,
+      "rx_us": 22311833,
+      "latency_us": 762318,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23116089,
+      "rx_us": 22378028,
+      "latency_us": 738061,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23159239,
+      "rx_us": 22419529,
+      "latency_us": 739710,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23201113,
+      "rx_us": 22461939,
+      "latency_us": 739174,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23233331,
+      "rx_us": 22502932,
+      "latency_us": 730399,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23275194,
+      "rx_us": 22545341,
+      "latency_us": 729853,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23318499,
+      "rx_us": 22578034,
+      "latency_us": 740465,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23371071,
+      "rx_us": 22620244,
+      "latency_us": 750827,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23403653,
+      "rx_us": 22668937,
+      "latency_us": 734716,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23456355,
+      "rx_us": 22728039,
+      "latency_us": 728316,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23499109,
+      "rx_us": 22760480,
+      "latency_us": 738629,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23541150,
+      "rx_us": 22803550,
+      "latency_us": 737600,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23573499,
+      "rx_us": 22836244,
+      "latency_us": 737255,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23615454,
+      "rx_us": 22919647,
+      "latency_us": 695807,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 23625268,
+      "rx_us": 22928047,
+      "latency_us": 697221,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23657806,
+      "rx_us": 22970257,
+      "latency_us": 687549,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23709862,
+      "rx_us": 23011958,
+      "latency_us": 697904,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23742509,
+      "rx_us": 23053559,
+      "latency_us": 688950,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23784577,
+      "rx_us": 23094252,
+      "latency_us": 690325,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23816863,
+      "rx_us": 23128462,
+      "latency_us": 688401,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23858894,
+      "rx_us": 23170263,
+      "latency_us": 688631,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23901910,
+      "rx_us": 23211064,
+      "latency_us": 690846,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23944081,
+      "rx_us": 23252957,
+      "latency_us": 691124,
+      "cmd": "status"
+    },
+    {
+      "t_us": 23976391,
+      "rx_us": 23286967,
+      "latency_us": 689424,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24028766,
+      "rx_us": 23319768,
+      "latency_us": 708998,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24061324,
+      "rx_us": 23386361,
+      "latency_us": 674963,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24103402,
+      "rx_us": 23427363,
+      "latency_us": 676039,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24155674,
+      "rx_us": 23470273,
+      "latency_us": 685401,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24207808,
+      "rx_us": 23511474,
+      "latency_us": 696334,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24250382,
+      "rx_us": 23552676,
+      "latency_us": 697706,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24302864,
+      "rx_us": 23594069,
+      "latency_us": 708795,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24356690,
+      "rx_us": 23627778,
+      "latency_us": 728912,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24409284,
+      "rx_us": 23661272,
+      "latency_us": 748012,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 24419147,
+      "rx_us": 23678072,
+      "latency_us": 741075,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24451734,
+      "rx_us": 23720282,
+      "latency_us": 731452,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24504363,
+      "rx_us": 23752975,
+      "latency_us": 751388,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24536706,
+      "rx_us": 23794384,
+      "latency_us": 742322,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24588649,
+      "rx_us": 23827977,
+      "latency_us": 760672,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24621165,
+      "rx_us": 23877892,
+      "latency_us": 743273,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24663245,
+      "rx_us": 23911280,
+      "latency_us": 751965,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24695520,
+      "rx_us": 23953690,
+      "latency_us": 741830,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24747983,
+      "rx_us": 23993783,
+      "latency_us": 754200,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24790838,
+      "rx_us": 24045293,
+      "latency_us": 745545,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24843293,
+      "rx_us": 24069685,
+      "latency_us": 773608,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24885980,
+      "rx_us": 24120195,
+      "latency_us": 765785,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24927977,
+      "rx_us": 24177988,
+      "latency_us": 749989,
+      "cmd": "status"
+    },
+    {
+      "t_us": 24970990,
+      "rx_us": 24220098,
+      "latency_us": 750892,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25012963,
+      "rx_us": 24269792,
+      "latency_us": 743171,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25044902,
+      "rx_us": 24310306,
+      "latency_us": 734596,
+      "cmd": "tatus"
+    },
+    {
+      "t_us": 25054301,
+      "rx_us": 24319793,
+      "latency_us": 734508,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25095742,
+      "rx_us": 24360895,
+      "latency_us": 734847,
+      "cmd": "sstatus"
+    },
+    {
+      "t_us": 25105358,
+      "rx_us": 24361503,
+      "latency_us": 743855,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25137285,
+      "rx_us": 24419697,
+      "latency_us": 717588,
+      "cmd": "stastatus"
+    },
+    {
+      "t_us": 25147111,
+      "rx_us": 24420305,
+      "latency_us": 726806,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25188658,
+      "rx_us": 24420914,
+      "latency_us": 767744,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25245092,
+      "rx_us": 24461298,
+      "latency_us": 783794,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 25264442,
+      "rx_us": 24469599,
+      "latency_us": 794843,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25296554,
+      "rx_us": 24519300,
+      "latency_us": 777254,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25338142,
+      "rx_us": 24552001,
+      "latency_us": 786141,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 25358995,
+      "rx_us": 24553610,
+      "latency_us": 805385,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25411168,
+      "rx_us": 24602303,
+      "latency_us": 808865,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 25420993,
+      "rx_us": 24602911,
+      "latency_us": 818082,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25453128,
+      "rx_us": 24627804,
+      "latency_us": 825324,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25494661,
+      "rx_us": 24635004,
+      "latency_us": 859657,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25526804,
+      "rx_us": 24677006,
+      "latency_us": 849798,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25568244,
+      "rx_us": 24678614,
+      "latency_us": 889630,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25600378,
+      "rx_us": 24711307,
+      "latency_us": 889071,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25641918,
+      "rx_us": 24711915,
+      "latency_us": 930003,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25674065,
+      "rx_us": 24760008,
+      "latency_us": 914057,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25715518,
+      "rx_us": 24761617,
+      "latency_us": 953901,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25747627,
+      "rx_us": 24794610,
+      "latency_us": 953017,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25789171,
+      "rx_us": 24811310,
+      "latency_us": 977861,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25821285,
+      "rx_us": 24844712,
+      "latency_us": 976573,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25862732,
+      "rx_us": 24894613,
+      "latency_us": 968119,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 25872663,
+      "rx_us": 24895221,
+      "latency_us": 977442,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25904626,
+      "rx_us": 24943815,
+      "latency_us": 960811,
+      "cmd": "stastatus"
+    },
+    {
+      "t_us": 25914454,
+      "rx_us": 24944423,
+      "latency_us": 970031,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25956008,
+      "rx_us": 24978015,
+      "latency_us": 977993,
+      "cmd": "status"
+    },
+    {
+      "t_us": 25988130,
+      "rx_us": 24985615,
+      "latency_us": 1002515,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30011575,
+      "rx_us": 30011468,
+      "latency_us": 107,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30084645,
+      "rx_us": 30012684,
+      "latency_us": 71961,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30178330,
+      "rx_us": 30013901,
+      "latency_us": 164429,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30299599,
+      "rx_us": 30015117,
+      "latency_us": 284482,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30396632,
+      "rx_us": 30019776,
+      "latency_us": 376856,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30469651,
+      "rx_us": 30020993,
+      "latency_us": 448658,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30544074,
+      "rx_us": 30022209,
+      "latency_us": 521865,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30628451,
+      "rx_us": 30023426,
+      "latency_us": 605025,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30703806,
+      "rx_us": 30028677,
+      "latency_us": 675129,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30787995,
+      "rx_us": 30029893,
+      "latency_us": 758102,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30882302,
+      "rx_us": 30031109,
+      "latency_us": 851193,
+      "cmd": "status"
+    },
+    {
+      "t_us": 30936568,
+      "rx_us": 30032326,
+      "latency_us": 904242,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31000373,
+      "rx_us": 30037077,
+      "latency_us": 963296,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31033187,
+      "rx_us": 30038293,
+      "latency_us": 994894,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31106682,
+      "rx_us": 30039509,
+      "latency_us": 1067173,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31222582,
+      "rx_us": 30040726,
+      "latency_us": 1181856,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31297125,
+      "rx_us": 30041942,
+      "latency_us": 1255183,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31424670,
+      "rx_us": 30045986,
+      "latency_us": 1378684,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31469133,
+      "rx_us": 30085468,
+      "latency_us": 1383665,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31533563,
+      "rx_us": 30178781,
+      "latency_us": 1354782,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31617560,
+      "rx_us": 30300250,
+      "latency_us": 1317310,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31712226,
+      "rx_us": 30396933,
+      "latency_us": 1315293,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 31722196,
+      "rx_us": 30397541,
+      "latency_us": 1324655,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31796041,
+      "rx_us": 30470513,
+      "latency_us": 1325528,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31840341,
+      "rx_us": 30553594,
+      "latency_us": 1286747,
+      "cmd": "status"
+    },
+    {
+      "t_us": 31914745,
+      "rx_us": 30645496,
+      "latency_us": 1269249,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32029931,
+      "rx_us": 30720399,
+      "latency_us": 1309532,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32103704,
+      "rx_us": 30788318,
+      "latency_us": 1315386,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32208806,
+      "rx_us": 30895406,
+      "latency_us": 1313400,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32282522,
+      "rx_us": 30937207,
+      "latency_us": 1345315,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32409108,
+      "rx_us": 31027228,
+      "latency_us": 1381880,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32504790,
+      "rx_us": 31036337,
+      "latency_us": 1468453,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32600081,
+      "rx_us": 31111244,
+      "latency_us": 1488837,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32694904,
+      "rx_us": 31236508,
+      "latency_us": 1458396,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32811339,
+      "rx_us": 31312119,
+      "latency_us": 1499220,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32896298,
+      "rx_us": 31424702,
+      "latency_us": 1471596,
+      "cmd": "stus"
+    },
+    {
+      "t_us": 32905526,
+      "rx_us": 31425311,
+      "latency_us": 1480215,
+      "cmd": "status"
+    },
+    {
+      "t_us": 32978985,
+      "rx_us": 31470525,
+      "latency_us": 1508460,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33104222,
+      "rx_us": 31628122,
+      "latency_us": 1476100,
+      "cmd": "stastatus"
+    },
+    {
+      "t_us": 33113976,
+      "rx_us": 31628730,
+      "latency_us": 1485246,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33197974,
+      "rx_us": 31728534,
+      "latency_us": 1469440,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33293378,
+      "rx_us": 31811528,
+      "latency_us": 1481850,
+      "cmd": "stastatus"
+    },
+    {
+      "t_us": 33303149,
+      "rx_us": 31812136,
+      "latency_us": 1491013,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33398059,
+      "rx_us": 31840721,
+      "latency_us": 1557338,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33494304,
+      "rx_us": 32030134,
+      "latency_us": 1464170,
+      "cmd": "statutatus"
+    },
+    {
+      "t_us": 33535843,
+      "rx_us": 32119839,
+      "latency_us": 1416004,
+      "cmd": "sstatus"
+    },
+    {
+      "t_us": 33565251,
+      "rx_us": 32220450,
+      "latency_us": 1344801,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33618919,
+      "rx_us": 32411549,
+      "latency_us": 1207370,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 33649702,
+      "rx_us": 32504889,
+      "latency_us": 1144813,
+      "cmd": "staatus"
+    },
+    {
+      "t_us": 33659937,
+      "rx_us": 32602407,
+      "latency_us": 1057530,
+      "cmd": "us"
+    },
+    {
+      "t_us": 33669878,
+      "rx_us": 32710858,
+      "latency_us": 959020,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 33701434,
+      "rx_us": 32828371,
+      "latency_us": 873063,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33796049,
+      "rx_us": 32912073,
+      "latency_us": 883976,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33880070,
+      "rx_us": 32995476,
+      "latency_us": 884594,
+      "cmd": "status"
+    },
+    {
+      "t_us": 33954028,
+      "rx_us": 33120081,
+      "latency_us": 833947,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34037242,
+      "rx_us": 33211275,
+      "latency_us": 825967,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 34047109,
+      "rx_us": 33211884,
+      "latency_us": 835225,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34143005,
+      "rx_us": 33303787,
+      "latency_us": 839218,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34227432,
+      "rx_us": 33411582,
+      "latency_us": 815850,
+      "cmd": "stastatus"
+    },
+    {
+      "t_us": 34237025,
+      "rx_us": 33483050,
+      "latency_us": 753975,
+      "cmd": "ss"
+    },
+    {
+      "t_us": 34247023,
+      "rx_us": 33495493,
+      "latency_us": 751530,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34309993,
+      "rx_us": 33545495,
+      "latency_us": 764498,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34384788,
+      "rx_us": 33565880,
+      "latency_us": 818908,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34480540,
+      "rx_us": 33620497,
+      "latency_us": 860043,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34574938,
+      "rx_us": 33652930,
+      "latency_us": 922008,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34630690,
+      "rx_us": 33660990,
+      "latency_us": 969700,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 34651196,
+      "rx_us": 33670989,
+      "latency_us": 980207,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34745272,
+      "rx_us": 33703900,
+      "latency_us": 1041372,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34830374,
+      "rx_us": 33812203,
+      "latency_us": 1018171,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34915115,
+      "rx_us": 33895206,
+      "latency_us": 1019909,
+      "cmd": "status"
+    },
+    {
+      "t_us": 34970508,
+      "rx_us": 33970509,
+      "latency_us": 999999,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35043624,
+      "rx_us": 34053811,
+      "latency_us": 989813,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35076033,
+      "rx_us": 34054420,
+      "latency_us": 1021613,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35117872,
+      "rx_us": 34153207,
+      "latency_us": 964665,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 35127950,
+      "rx_us": 34153815,
+      "latency_us": 974135,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35160163,
+      "rx_us": 34236610,
+      "latency_us": 923553,
+      "cmd": "ststatus"
+    },
+    {
+      "t_us": 35169909,
+      "rx_us": 34237218,
+      "latency_us": 932691,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35211780,
+      "rx_us": 34246949,
+      "latency_us": 964831,
+      "cmd": "statustus"
+    },
+    {
+      "t_us": 35221606,
+      "rx_us": 34247557,
+      "latency_us": 974049,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35287992,
+      "rx_us": 34248165,
+      "latency_us": 1039827,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35320514,
+      "rx_us": 34311512,
+      "latency_us": 1009002,
+      "cmd": "ststatus"
+    },
+    {
+      "t_us": 35330139,
+      "rx_us": 34312120,
+      "latency_us": 1018019,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35372297,
+      "rx_us": 34394915,
+      "latency_us": 977382,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 35382110,
+      "rx_us": 34486518,
+      "latency_us": 895592,
+      "cmd": "statustatus"
+    },
+    {
+      "t_us": 35391955,
+      "rx_us": 34487126,
+      "latency_us": 904829,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35424387,
+      "rx_us": 34586622,
+      "latency_us": 837765,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 35443647,
+      "rx_us": 34587230,
+      "latency_us": 856417,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35486867,
+      "rx_us": 34630410,
+      "latency_us": 856457,
+      "cmd": "s"
+    },
+    {
+      "t_us": 35515789,
+      "rx_us": 34631019,
+      "latency_us": 884770,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35548189,
+      "rx_us": 34631627,
+      "latency_us": 916562,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35589849,
+      "rx_us": 34650006,
+      "latency_us": 939843,
+      "cmd": "sttus"
+    },
+    {
+      "t_us": 35599278,
+      "rx_us": 34651614,
+      "latency_us": 947664,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35631454,
+      "rx_us": 34652222,
+      "latency_us": 979232,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35673533,
+      "rx_us": 34761328,
+      "latency_us": 912205,
+      "cmd": "stastatus"
+    },
+    {
+      "t_us": 35683156,
+      "rx_us": 34761937,
+      "latency_us": 921219,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35715522,
+      "rx_us": 34844731,
+      "latency_us": 870791,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35757242,
+      "rx_us": 34845339,
+      "latency_us": 911903,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35789671,
+      "rx_us": 34927634,
+      "latency_us": 862037,
+      "cmd": "statstatus"
+    },
+    {
+      "t_us": 35799390,
+      "rx_us": 34928242,
+      "latency_us": 871148,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35841405,
+      "rx_us": 34970144,
+      "latency_us": 871261,
+      "cmd": "statu"
+    },
+    {
+      "t_us": 35850608,
+      "rx_us": 34970752,
+      "latency_us": 879856,
+      "cmd": "status"
+    },
+    {
+      "t_us": 35883006,
+      "rx_us": 34971360,
+      "latency_us": 911646,
+      "cmd": "status"
+    },
+    {
+      "t_us": 40002771,
+      "rx_us": 40002717,
+      "latency_us": 54,
+      "cmd": "stastats"
+    },
+    {
+      "t_us": 40011883,
+      "rx_us": 40003325,
+      "latency_us": 8558,
+      "cmd": "status"
+    },
+    {
+      "t_us": 60003716,
+      "rx_us": 60003641,
+      "latency_us": 75,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 60127289,
+      "rx_us": 60004250,
+      "latency_us": 123039,
+      "cmd": "status"
+    },
+    {
+      "t_us": 118016822,
+      "rx_us": 118013231,
+      "latency_us": 3591,
+      "cmd": "stats"
+    },
+    {
+      "t_us": 118141200,
+      "rx_us": 118013839,
+      "latency_us": 127361,
+      "cmd": "status"
+    }
+  ],
+  "complete_ab": 0,
+  "complete_ba": 0,
+  "started_utc": "2026-11-13T14:25:10.489312+00:00",
+  "elf": "firmware.elf",
+  "elf_sha256": "61a24f8b0b987a73ee63605677b91102f4c4579be38cb18eda3b811ea0edd1a2",
+  "port": 48462,
+  "target_ms": 120000,
+  "finished_utc": "2026-11-13T14:27:18.596500+00:00",
+  "wall_seconds": 128.106841333,
+  "stop_reason": "mcu_target",
+  "uart_sha256": "05997f909cca27be8814f9b41d5efd10a6c07283f59cdc501ee3a8977dc1a4fd",
+  "input_plan_sha256": "b27f4c29872d05988946773d0336d0e0a06a8f8940b4048537b4cca65f647ed4",
+  "planned_transmissions": 5604,
+  "sent_transmissions": 5604
+}

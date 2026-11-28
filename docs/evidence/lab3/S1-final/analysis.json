@@ -1,0 +1,164 @@
+{
+  "vcd_end_s": 506.37900375,
+  "metrics": {
+    "trig_a_width_us": {
+      "n": 3594,
+      "min": 33.75,
+      "avg": 35.89974958263773,
+      "max": 43.325,
+      "p99": 41.0
+    },
+    "echo_a_width_us": {
+      "n": 3593,
+      "min": 8999.975,
+      "avg": 9000.001008906207,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_a_period_us": {
+      "n": 3593,
+      "min": 139005.575,
+      "avg": 140865.6954007793,
+      "max": 243094.525,
+      "p99": 159170.8
+    },
+    "trig_b_width_us": {
+      "n": 3593,
+      "min": 29.5,
+      "avg": 36.15409824659059,
+      "max": 44.425,
+      "p99": 41.25
+    },
+    "echo_b_width_us": {
+      "n": 3593,
+      "min": 8999.975,
+      "avg": 9000.000974116338,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_b_period_us": {
+      "n": 3592,
+      "min": 138997.875,
+      "avg": 140865.99879593542,
+      "max": 268745.0,
+      "p99": 159152.775
+    },
+    "alternating_period_us": {
+      "n": 7186,
+      "min": 69004.075,
+      "avg": 70432.84770038964,
+      "max": 173166.75,
+      "p99": 89037.0
+    },
+    "export_duration_us": {
+      "n": 0
+    },
+    "zone_gpio_vs_mcu_offset_us": {
+      "n": 2,
+      "min": 2229.0,
+      "avg": 2229.8499999999767,
+      "max": 2230.6999999999534,
+      "p99": 2230.6999999999534
+    },
+    "reply_wire_us": {
+      "n": 3,
+      "min": 1613.894444458008,
+      "avg": 81131.58611112022,
+      "max": 124533.46944445801,
+      "p99": 124533.46944445801
+    },
+    "reply_first_line_us": {
+      "n": 3,
+      "min": 7431.7,
+      "avg": 87121.75833333333,
+      "max": 130801.625,
+      "p99": 130801.625
+    },
+    "reply_mcu_us": {
+      "n": 3,
+      "min": 87,
+      "avg": 79644.66666666667,
+      "max": 122977,
+      "p99": 122977
+    },
+    "reply_wire_minus_mcu_us": {
+      "n": 3,
+      "min": 1377.3944444446533,
+      "avg": 1486.9194444535567,
+      "max": 1556.469444458009,
+      "p99": 1556.469444458009
+    }
+  },
+  "zone_pairs": [
+    {
+      "gpio_vcd_ns": 530794700,
+      "uart_vcd_ns": 532192750,
+      "mcu_us": 528564,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 2230.6999999999534
+    },
+    {
+      "gpio_vcd_ns": 600799000,
+      "uart_vcd_ns": 602198750,
+      "mcu_us": 598570,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 2229.0
+    }
+  ],
+  "command_pairs": [
+    {
+      "command": "status",
+      "rx_newline_start_ns": 5001041725,
+      "ack_start_ns": 5118375925,
+      "wire_reply_us": 117247.39444444465,
+      "wire_first_line_us": 123131.95,
+      "mcu_reply_us": 115870
+    },
+    {
+      "command": "stats",
+      "rx_newline_start_ns": 308000434050,
+      "ack_start_ns": 308002134750,
+      "wire_reply_us": 1613.894444458008,
+      "wire_first_line_us": 7431.7,
+      "mcu_reply_us": 87
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 308001041725,
+      "ack_start_ns": 308125662000,
+      "wire_reply_us": 124533.46944445801,
+      "wire_first_line_us": 130801.625,
+      "mcu_reply_us": 122977
+    }
+  ],
+  "distance_changes": [],
+  "export_wire": [],
+  "independent_period_comparison": {
+    "MCU_period": {
+      "name": "ping",
+      "n": 4369,
+      "min_us": 69017,
+      "avg_us": 70440,
+      "max_us": 173156,
+      "late_us": 103156,
+      "missed": 1
+    },
+    "VCD_same_releases_us": {
+      "n": 4369,
+      "min": 69004.075,
+      "avg": 70438.71701762416,
+      "max": 173166.75,
+      "p99": 89079.5
+    }
+  },
+  "limits": [
+    "VCD1ns event quantization is not physical sampling resolution.",
+    "wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.",
+    "Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay."
+  ],
+  "tx_bytes": 43502,
+  "rx_bytes": 27,
+  "tx_boots": 1
+}

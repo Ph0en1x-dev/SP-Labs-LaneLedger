@@ -1,0 +1,2604 @@
+{
+  "vcd_end_s": 3650.397535375,
+  "metrics": {
+    "trig_a_width_us": {
+      "n": 25923,
+      "min": 29.0,
+      "avg": 36.09093276241176,
+      "max": 44.575,
+      "p99": 41.5
+    },
+    "echo_a_width_us": {
+      "n": 25923,
+      "min": 2999.975,
+      "avg": 8876.635650773444,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_a_period_us": {
+      "n": 25922,
+      "min": 139004.75,
+      "avg": 140808.30382782966,
+      "max": 243094.525,
+      "p99": 156998.225
+    },
+    "trig_b_width_us": {
+      "n": 25923,
+      "min": 29.0,
+      "avg": 36.06596458743201,
+      "max": 44.425,
+      "p99": 41.5
+    },
+    "echo_b_width_us": {
+      "n": 25923,
+      "min": 2999.975,
+      "avg": 8882.884822358523,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_b_period_us": {
+      "n": 25922,
+      "min": 138997.875,
+      "avg": 140808.30542203534,
+      "max": 268745.0,
+      "p99": 156913.75
+    },
+    "alternating_period_us": {
+      "n": 51845,
+      "min": 69004.075,
+      "avg": 70404.14366621661,
+      "max": 173166.75,
+      "p99": 82672.2
+    },
+    "export_duration_us": {
+      "n": 0
+    },
+    "zone_gpio_vs_mcu_offset_us": {
+      "n": 246,
+      "min": -73017.5,
+      "avg": -35192.52672764236,
+      "max": 2230.6999999999534,
+      "p99": 2019.75
+    },
+    "reply_wire_us": {
+      "n": 64,
+      "min": 1413.569444442749,
+      "avg": 5420.291319371491,
+      "max": 126919.21944433593,
+      "p99": 126919.21944433593
+    },
+    "reply_first_line_us": {
+      "n": 64,
+      "min": 7134.825,
+      "avg": 11533.668359375,
+      "max": 133382.925,
+      "p99": 133382.925
+    },
+    "reply_mcu_us": {
+      "n": 64,
+      "min": 45,
+      "avg": 3879.515625,
+      "max": 125249,
+      "p99": 125249
+    },
+    "reply_wire_minus_mcu_us": {
+      "n": 64,
+      "min": 1354.569444442749,
+      "avg": 1540.7756943714917,
+      "max": 1670.219444335933,
+      "p99": 1670.219444335933
+    }
+  },
+  "zone_pairs": [
+    {
+      "gpio_vcd_ns": 530794700,
+      "uart_vcd_ns": 532192750,
+      "mcu_us": 528564,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 2230.6999999999534
+    },
+    {
+      "gpio_vcd_ns": 600799000,
+      "uart_vcd_ns": 602198750,
+      "mcu_us": 598570,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 2229.0
+    },
+    {
+      "gpio_vcd_ns": 10626581750,
+      "uart_vcd_ns": 10628054125,
+      "mcu_us": 10624562,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 2019.75
+    },
+    {
+      "gpio_vcd_ns": 11256567375,
+      "uart_vcd_ns": 11258041000,
+      "mcu_us": 11254561,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 2006.375
+    },
+    {
+      "gpio_vcd_ns": 11752561750,
+      "uart_vcd_ns": 11754029250,
+      "mcu_us": 11750565,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 1996.75
+    },
+    {
+      "gpio_vcd_ns": 12382506250,
+      "uart_vcd_ns": 12383972750,
+      "mcu_us": 12380523,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 1983.25
+    },
+    {
+      "gpio_vcd_ns": 70544284425,
+      "uart_vcd_ns": 70545786825,
+      "mcu_us": 70543513,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 771.4249999970198
+    },
+    {
+      "gpio_vcd_ns": 71174270050,
+      "uart_vcd_ns": 71175772200,
+      "mcu_us": 71173512,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 758.0499999970198
+    },
+    {
+      "gpio_vcd_ns": 71810306175,
+      "uart_vcd_ns": 71811802450,
+      "mcu_us": 71809561,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 745.1749999970198
+    },
+    {
+      "gpio_vcd_ns": 72441254275,
+      "uart_vcd_ns": 72442752050,
+      "mcu_us": 72440522,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 732.2750000059605
+    },
+    {
+      "gpio_vcd_ns": 130613078250,
+      "uart_vcd_ns": 130614601875,
+      "mcu_us": 130613558,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -479.75
+    },
+    {
+      "gpio_vcd_ns": 131243065000,
+      "uart_vcd_ns": 131244580250,
+      "mcu_us": 131243558,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -493.0
+    },
+    {
+      "gpio_vcd_ns": 131879014750,
+      "uart_vcd_ns": 131880527250,
+      "mcu_us": 131879521,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -506.25
+    },
+    {
+      "gpio_vcd_ns": 132370047500,
+      "uart_vcd_ns": 132371561025,
+      "mcu_us": 132370564,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -516.5
+    },
+    {
+      "gpio_vcd_ns": 190682045000,
+      "uart_vcd_ns": 190683580150,
+      "mcu_us": 190683776,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -1731.0
+    },
+    {
+      "gpio_vcd_ns": 191171813300,
+      "uart_vcd_ns": 191173348950,
+      "mcu_us": 191173555,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -1741.699999988079
+    },
+    {
+      "gpio_vcd_ns": 191808071000,
+      "uart_vcd_ns": 191809601700,
+      "mcu_us": 191809826,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -1755.0
+    },
+    {
+      "gpio_vcd_ns": 192439798250,
+      "uart_vcd_ns": 192441328025,
+      "mcu_us": 192441566,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -1767.75
+    },
+    {
+      "gpio_vcd_ns": 250610581475,
+      "uart_vcd_ns": 250612123625,
+      "mcu_us": 250613561,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -2979.5250000059605
+    },
+    {
+      "gpio_vcd_ns": 251240521350,
+      "uart_vcd_ns": 251242062500,
+      "mcu_us": 251243514,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -2992.6500000059605
+    },
+    {
+      "gpio_vcd_ns": 251876817600,
+      "uart_vcd_ns": 251878352750,
+      "mcu_us": 251879824,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -3006.4000000059605
+    },
+    {
+      "gpio_vcd_ns": 252368550250,
+      "uart_vcd_ns": 252370081000,
+      "mcu_us": 252371567,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -3016.75
+    },
+    {
+      "gpio_vcd_ns": 310679497500,
+      "uart_vcd_ns": 310681042250,
+      "mcu_us": 310683729,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -4231.5
+    },
+    {
+      "gpio_vcd_ns": 311169270050,
+      "uart_vcd_ns": 311170814700,
+      "mcu_us": 311173512,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -4241.949999988079
+    },
+    {
+      "gpio_vcd_ns": 311805484250,
+      "uart_vcd_ns": 311807020750,
+      "mcu_us": 311809739,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -4254.75
+    },
+    {
+      "gpio_vcd_ns": 312437298250,
+      "uart_vcd_ns": 312438840775,
+      "mcu_us": 312441566,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -4267.75
+    },
+    {
+      "gpio_vcd_ns": 370608079500,
+      "uart_vcd_ns": 370609623375,
+      "mcu_us": 370613559,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -5479.5
+    },
+    {
+      "gpio_vcd_ns": 371238238700,
+      "uart_vcd_ns": 371239780500,
+      "mcu_us": 371243732,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -5493.300000011921
+    },
+    {
+      "gpio_vcd_ns": 371874015250,
+      "uart_vcd_ns": 371875551500,
+      "mcu_us": 371879521,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -5505.75
+    },
+    {
+      "gpio_vcd_ns": 372366047250,
+      "uart_vcd_ns": 372367583250,
+      "mcu_us": 372371564,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -5516.75
+    },
+    {
+      "gpio_vcd_ns": 430676790275,
+      "uart_vcd_ns": 430678337900,
+      "mcu_us": 430683522,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -6731.725000023842
+    },
+    {
+      "gpio_vcd_ns": 431166813300,
+      "uart_vcd_ns": 431168361200,
+      "mcu_us": 431173555,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -6741.699999988079
+    },
+    {
+      "gpio_vcd_ns": 431802777175,
+      "uart_vcd_ns": 431804319450,
+      "mcu_us": 431809532,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -6754.824999988079
+    },
+    {
+      "gpio_vcd_ns": 432435016750,
+      "uart_vcd_ns": 432436557775,
+      "mcu_us": 432441785,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -6768.25
+    },
+    {
+      "gpio_vcd_ns": 490605580475,
+      "uart_vcd_ns": 490607133875,
+      "mcu_us": 490613560,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -7979.524999976158
+    },
+    {
+      "gpio_vcd_ns": 491235766200,
+      "uart_vcd_ns": 491237321000,
+      "mcu_us": 491243759,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -7992.800000011921
+    },
+    {
+      "gpio_vcd_ns": 491871471750,
+      "uart_vcd_ns": 491873014750,
+      "mcu_us": 491879478,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -8006.25
+    },
+    {
+      "gpio_vcd_ns": 492363591750,
+      "uart_vcd_ns": 492365133000,
+      "mcu_us": 492371608,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -8016.25
+    },
+    {
+      "gpio_vcd_ns": 550674264775,
+      "uart_vcd_ns": 550675813175,
+      "mcu_us": 550683496,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -9231.225000023842
+    },
+    {
+      "gpio_vcd_ns": 551164360000,
+      "uart_vcd_ns": 551165905950,
+      "mcu_us": 551173602,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -9242.0
+    },
+    {
+      "gpio_vcd_ns": 551800349925,
+      "uart_vcd_ns": 551801892950,
+      "mcu_us": 551809605,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -9255.075000047684
+    },
+    {
+      "gpio_vcd_ns": 552432557500,
+      "uart_vcd_ns": 552434103500,
+      "mcu_us": 552441825,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -9267.5
+    },
+    {
+      "gpio_vcd_ns": 610603032250,
+      "uart_vcd_ns": 610604582875,
+      "mcu_us": 610613512,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -10479.75
+    },
+    {
+      "gpio_vcd_ns": 611233019500,
+      "uart_vcd_ns": 611234571750,
+      "mcu_us": 611243512,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -10492.5
+    },
+    {
+      "gpio_vcd_ns": 611869183325,
+      "uart_vcd_ns": 611870730000,
+      "mcu_us": 611879690,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -10506.674999952316
+    },
+    {
+      "gpio_vcd_ns": 612361006250,
+      "uart_vcd_ns": 612362551000,
+      "mcu_us": 612371523,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -10516.75
+    },
+    {
+      "gpio_vcd_ns": 670671789500,
+      "uart_vcd_ns": 670673348650,
+      "mcu_us": 670683521,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -11731.5
+    },
+    {
+      "gpio_vcd_ns": 671161770075,
+      "uart_vcd_ns": 671163322450,
+      "mcu_us": 671173512,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -11741.924999952316
+    },
+    {
+      "gpio_vcd_ns": 671797765175,
+      "uart_vcd_ns": 671799309950,
+      "mcu_us": 671809520,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -11754.825000047684
+    },
+    {
+      "gpio_vcd_ns": 672430016750,
+      "uart_vcd_ns": 672431560025,
+      "mcu_us": 672441785,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -11768.25
+    },
+    {
+      "gpio_vcd_ns": 730600533225,
+      "uart_vcd_ns": 730602092375,
+      "mcu_us": 730613513,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -12979.774999976158
+    },
+    {
+      "gpio_vcd_ns": 731230738700,
+      "uart_vcd_ns": 731232296000,
+      "mcu_us": 731243732,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -12993.299999952316
+    },
+    {
+      "gpio_vcd_ns": 731866471750,
+      "uart_vcd_ns": 731868026500,
+      "mcu_us": 731879478,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -13006.25
+    },
+    {
+      "gpio_vcd_ns": 732358591750,
+      "uart_vcd_ns": 732360141250,
+      "mcu_us": 732371608,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -13016.25
+    },
+    {
+      "gpio_vcd_ns": 790669497275,
+      "uart_vcd_ns": 790671056025,
+      "mcu_us": 790683729,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -14231.725000023842
+    },
+    {
+      "gpio_vcd_ns": 791159269800,
+      "uart_vcd_ns": 791160829200,
+      "mcu_us": 791173511,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -14241.200000047684
+    },
+    {
+      "gpio_vcd_ns": 791795484250,
+      "uart_vcd_ns": 791797033750,
+      "mcu_us": 791809739,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -14254.75
+    },
+    {
+      "gpio_vcd_ns": 792427339750,
+      "uart_vcd_ns": 792428891525,
+      "mcu_us": 792441608,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -14268.25
+    },
+    {
+      "gpio_vcd_ns": 850598079500,
+      "uart_vcd_ns": 850599637100,
+      "mcu_us": 850613559,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -15479.5
+    },
+    {
+      "gpio_vcd_ns": 851228282450,
+      "uart_vcd_ns": 851229836725,
+      "mcu_us": 851243775,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -15492.549999952316
+    },
+    {
+      "gpio_vcd_ns": 851864013250,
+      "uart_vcd_ns": 851865565725,
+      "mcu_us": 851879519,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -15505.75
+    },
+    {
+      "gpio_vcd_ns": 852356050000,
+      "uart_vcd_ns": 852357598475,
+      "mcu_us": 852371566,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -15516.0
+    },
+    {
+      "gpio_vcd_ns": 910666784750,
+      "uart_vcd_ns": 910668346650,
+      "mcu_us": 910683516,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -16731.25
+    },
+    {
+      "gpio_vcd_ns": 911156770050,
+      "uart_vcd_ns": 911158328200,
+      "mcu_us": 911173512,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -16741.950000047684
+    },
+    {
+      "gpio_vcd_ns": 911792810175,
+      "uart_vcd_ns": 911794363700,
+      "mcu_us": 911809565,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -16754.825000047684
+    },
+    {
+      "gpio_vcd_ns": 912425017000,
+      "uart_vcd_ns": 912426565525,
+      "mcu_us": 912441785,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -16768.0
+    },
+    {
+      "gpio_vcd_ns": 970595581450,
+      "uart_vcd_ns": 970597139850,
+      "mcu_us": 970613561,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -17979.549999952316
+    },
+    {
+      "gpio_vcd_ns": 971225521325,
+      "uart_vcd_ns": 971227083225,
+      "mcu_us": 971243514,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -17992.674999952316
+    },
+    {
+      "gpio_vcd_ns": 971861777350,
+      "uart_vcd_ns": 971863329250,
+      "mcu_us": 971879784,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -18006.649999976158
+    },
+    {
+      "gpio_vcd_ns": 972353551250,
+      "uart_vcd_ns": 972355105750,
+      "mcu_us": 972371568,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -18016.75
+    },
+    {
+      "gpio_vcd_ns": 1030664280500,
+      "uart_vcd_ns": 1030665848400,
+      "mcu_us": 1030683512,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -19231.5
+    },
+    {
+      "gpio_vcd_ns": 1031154357500,
+      "uart_vcd_ns": 1031155926425,
+      "mcu_us": 1031173599,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -19241.5
+    },
+    {
+      "gpio_vcd_ns": 1031790264950,
+      "uart_vcd_ns": 1031791827425,
+      "mcu_us": 1031809520,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -19255.049999952316
+    },
+    {
+      "gpio_vcd_ns": 1032422557275,
+      "uart_vcd_ns": 1032424120500,
+      "mcu_us": 1032441825,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -19267.725000023842
+    },
+    {
+      "gpio_vcd_ns": 1090593042250,
+      "uart_vcd_ns": 1090594611350,
+      "mcu_us": 1090613522,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -20479.75
+    },
+    {
+      "gpio_vcd_ns": 1091223108500,
+      "uart_vcd_ns": 1091224678475,
+      "mcu_us": 1091243601,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -20492.5
+    },
+    {
+      "gpio_vcd_ns": 1091859015250,
+      "uart_vcd_ns": 1091860579725,
+      "mcu_us": 1091879521,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -20505.75
+    },
+    {
+      "gpio_vcd_ns": 1092352004500,
+      "uart_vcd_ns": 1092353569700,
+      "mcu_us": 1092372521,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -20516.5
+    },
+    {
+      "gpio_vcd_ns": 1150661737000,
+      "uart_vcd_ns": 1150663318400,
+      "mcu_us": 1150683468,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -21731.0
+    },
+    {
+      "gpio_vcd_ns": 1151151816550,
+      "uart_vcd_ns": 1151153394675,
+      "mcu_us": 1151173558,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -21741.450000047684
+    },
+    {
+      "gpio_vcd_ns": 1151787806925,
+      "uart_vcd_ns": 1151789378425,
+      "mcu_us": 1151809562,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -21755.075000047684
+    },
+    {
+      "gpio_vcd_ns": 1152422017000,
+      "uart_vcd_ns": 1152423586975,
+      "mcu_us": 1152443785,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -21768.0
+    },
+    {
+      "gpio_vcd_ns": 1210590580450,
+      "uart_vcd_ns": 1210592160600,
+      "mcu_us": 1210613560,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -22979.549999952316
+    },
+    {
+      "gpio_vcd_ns": 1211220766175,
+      "uart_vcd_ns": 1211222343975,
+      "mcu_us": 1211243759,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -22992.825000047684
+    },
+    {
+      "gpio_vcd_ns": 1211856558500,
+      "uart_vcd_ns": 1211858132000,
+      "mcu_us": 1211879565,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -23006.5
+    },
+    {
+      "gpio_vcd_ns": 1212352591500,
+      "uart_vcd_ns": 1212354166250,
+      "mcu_us": 1212375608,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -23016.5
+    },
+    {
+      "gpio_vcd_ns": 1270659281750,
+      "uart_vcd_ns": 1270660858150,
+      "mcu_us": 1270683513,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -24231.25
+    },
+    {
+      "gpio_vcd_ns": 1271149316550,
+      "uart_vcd_ns": 1271150894450,
+      "mcu_us": 1271173558,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -24241.450000047684
+    },
+    {
+      "gpio_vcd_ns": 1271785265175,
+      "uart_vcd_ns": 1271786831200,
+      "mcu_us": 1271809520,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -24254.825000047684
+    },
+    {
+      "gpio_vcd_ns": 1272422517000,
+      "uart_vcd_ns": 1272424088500,
+      "mcu_us": 1272446785,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -24268.0
+    },
+    {
+      "gpio_vcd_ns": 1330588042250,
+      "uart_vcd_ns": 1330589618125,
+      "mcu_us": 1330613522,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -25479.75
+    },
+    {
+      "gpio_vcd_ns": 1331218067750,
+      "uart_vcd_ns": 1331219635500,
+      "mcu_us": 1331243561,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -25493.25
+    },
+    {
+      "gpio_vcd_ns": 1331854099500,
+      "uart_vcd_ns": 1331855666000,
+      "mcu_us": 1331879606,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -25506.5
+    },
+    {
+      "gpio_vcd_ns": 1332352090750,
+      "uart_vcd_ns": 1332353653625,
+      "mcu_us": 1332377607,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -25516.25
+    },
+    {
+      "gpio_vcd_ns": 1390657029000,
+      "uart_vcd_ns": 1390658605175,
+      "mcu_us": 1390683760,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -26731.0
+    },
+    {
+      "gpio_vcd_ns": 1391146813300,
+      "uart_vcd_ns": 1391148388200,
+      "mcu_us": 1391173555,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -26741.700000047684
+    },
+    {
+      "gpio_vcd_ns": 1391783071000,
+      "uart_vcd_ns": 1391784645450,
+      "mcu_us": 1391809826,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -26755.0
+    },
+    {
+      "gpio_vcd_ns": 1392421754375,
+      "uart_vcd_ns": 1392423323150,
+      "mcu_us": 1392448522,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -26767.625
+    },
+    {
+      "gpio_vcd_ns": 1450658706300,
+      "uart_vcd_ns": 1450660285100,
+      "mcu_us": 1450686688,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -27981.700000047684
+    },
+    {
+      "gpio_vcd_ns": 1451148566500,
+      "uart_vcd_ns": 1451150143650,
+      "mcu_us": 1451176558,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -27991.5
+    },
+    {
+      "gpio_vcd_ns": 1451784818850,
+      "uart_vcd_ns": 1451786389250,
+      "mcu_us": 1451812824,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -28005.150000095367
+    },
+    {
+      "gpio_vcd_ns": 1452422589500,
+      "uart_vcd_ns": 1452424158000,
+      "mcu_us": 1452450608,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -28018.5
+    },
+    {
+      "gpio_vcd_ns": 1510587286675,
+      "uart_vcd_ns": 1510588857325,
+      "mcu_us": 1510616517,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -29230.325000047684
+    },
+    {
+      "gpio_vcd_ns": 1511217357000,
+      "uart_vcd_ns": 1511218934450,
+      "mcu_us": 1511246600,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -29243.0
+    },
+    {
+      "gpio_vcd_ns": 1511853307425,
+      "uart_vcd_ns": 1511854877950,
+      "mcu_us": 1511882564,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -29256.575000047684
+    },
+    {
+      "gpio_vcd_ns": 1512352298775,
+      "uart_vcd_ns": 1512353869550,
+      "mcu_us": 1512381565,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -29266.224999904633
+    },
+    {
+      "gpio_vcd_ns": 1570616206650,
+      "uart_vcd_ns": 1570617788950,
+      "mcu_us": 1570646687,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -30480.349999904633
+    },
+    {
+      "gpio_vcd_ns": 1571246061750,
+      "uart_vcd_ns": 1571247642575,
+      "mcu_us": 1571276555,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -30493.25
+    },
+    {
+      "gpio_vcd_ns": 1571882056000,
+      "uart_vcd_ns": 1571883628075,
+      "mcu_us": 1571912563,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -30507.0
+    },
+    {
+      "gpio_vcd_ns": 1572371962100,
+      "uart_vcd_ns": 1572373540875,
+      "mcu_us": 1572402479,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -30516.900000095367
+    },
+    {
+      "gpio_vcd_ns": 1630657998025,
+      "uart_vcd_ns": 1630659581800,
+      "mcu_us": 1630689729,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -31730.974999904633
+    },
+    {
+      "gpio_vcd_ns": 1631147771200,
+      "uart_vcd_ns": 1631149356850,
+      "mcu_us": 1631179513,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -31741.799999952316
+    },
+    {
+      "gpio_vcd_ns": 1631784028275,
+      "uart_vcd_ns": 1631785608850,
+      "mcu_us": 1631815783,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -31754.724999904633
+    },
+    {
+      "gpio_vcd_ns": 1632421798550,
+      "uart_vcd_ns": 1632423376550,
+      "mcu_us": 1632453567,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -31768.450000047684
+    },
+    {
+      "gpio_vcd_ns": 1690586580125,
+      "uart_vcd_ns": 1690588164275,
+      "mcu_us": 1690619560,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -32979.875
+    },
+    {
+      "gpio_vcd_ns": 1691216562500,
+      "uart_vcd_ns": 1691218142150,
+      "mcu_us": 1691249556,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -32993.5
+    },
+    {
+      "gpio_vcd_ns": 1691852777350,
+      "uart_vcd_ns": 1691854352250,
+      "mcu_us": 1691885784,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -33006.65000009537
+    },
+    {
+      "gpio_vcd_ns": 1692352591250,
+      "uart_vcd_ns": 1692354164750,
+      "mcu_us": 1692385608,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -33016.75
+    },
+    {
+      "gpio_vcd_ns": 1750588324075,
+      "uart_vcd_ns": 1750589914975,
+      "mcu_us": 1750622554,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -34229.924999952316
+    },
+    {
+      "gpio_vcd_ns": 1751218315450,
+      "uart_vcd_ns": 1751219898600,
+      "mcu_us": 1751252559,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -34243.549999952316
+    },
+    {
+      "gpio_vcd_ns": 1751854483000,
+      "uart_vcd_ns": 1751856062000,
+      "mcu_us": 1751888739,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -34256.0
+    },
+    {
+      "gpio_vcd_ns": 1752354340150,
+      "uart_vcd_ns": 1752355922175,
+      "mcu_us": 1752388607,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -34266.84999990463
+    },
+    {
+      "gpio_vcd_ns": 1810656990875,
+      "uart_vcd_ns": 1810658577000,
+      "mcu_us": 1810692472,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -35481.125
+    },
+    {
+      "gpio_vcd_ns": 1811147063750,
+      "uart_vcd_ns": 1811148652550,
+      "mcu_us": 1811182555,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -35491.25
+    },
+    {
+      "gpio_vcd_ns": 1811783018000,
+      "uart_vcd_ns": 1811784598300,
+      "mcu_us": 1811818523,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -35505.0
+    },
+    {
+      "gpio_vcd_ns": 1812423306550,
+      "uart_vcd_ns": 1812424891725,
+      "mcu_us": 1812458825,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -35518.450000047684
+    },
+    {
+      "gpio_vcd_ns": 1870659028750,
+      "uart_vcd_ns": 1870660616700,
+      "mcu_us": 1870695760,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -36731.25
+    },
+    {
+      "gpio_vcd_ns": 1871148813350,
+      "uart_vcd_ns": 1871150402000,
+      "mcu_us": 1871185555,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -36741.65000009537
+    },
+    {
+      "gpio_vcd_ns": 1871785071000,
+      "uart_vcd_ns": 1871786655000,
+      "mcu_us": 1871821826,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -36755.0
+    },
+    {
+      "gpio_vcd_ns": 1872422798425,
+      "uart_vcd_ns": 1872424378700,
+      "mcu_us": 1872459567,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -36768.575000047684
+    },
+    {
+      "gpio_vcd_ns": 1930587580025,
+      "uart_vcd_ns": 1930589165675,
+      "mcu_us": 1930625560,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -37979.97499990463
+    },
+    {
+      "gpio_vcd_ns": 1931217738750,
+      "uart_vcd_ns": 1931219328300,
+      "mcu_us": 1931255732,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -37993.25
+    },
+    {
+      "gpio_vcd_ns": 1931853471500,
+      "uart_vcd_ns": 1931855053000,
+      "mcu_us": 1931891478,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -38006.5
+    },
+    {
+      "gpio_vcd_ns": 1932352506250,
+      "uart_vcd_ns": 1932354084750,
+      "mcu_us": 1932390523,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -38016.75
+    },
+    {
+      "gpio_vcd_ns": 1990589326725,
+      "uart_vcd_ns": 1990590919350,
+      "mcu_us": 1990628557,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -39230.27500009537
+    },
+    {
+      "gpio_vcd_ns": 1991219358500,
+      "uart_vcd_ns": 1991220949725,
+      "mcu_us": 1991258602,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -39243.5
+    },
+    {
+      "gpio_vcd_ns": 1991855526500,
+      "uart_vcd_ns": 1991857111250,
+      "mcu_us": 1991894783,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -39256.5
+    },
+    {
+      "gpio_vcd_ns": 1992354341075,
+      "uart_vcd_ns": 1992355917350,
+      "mcu_us": 1992393608,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -39266.924999952316
+    },
+    {
+      "gpio_vcd_ns": 2050658294100,
+      "uart_vcd_ns": 2050659880900,
+      "mcu_us": 2050698776,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -40481.90000009537
+    },
+    {
+      "gpio_vcd_ns": 2051148023750,
+      "uart_vcd_ns": 2051149612700,
+      "mcu_us": 2051188516,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -40492.25
+    },
+    {
+      "gpio_vcd_ns": 2051784278275,
+      "uart_vcd_ns": 2051785862950,
+      "mcu_us": 2051824783,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -40504.72499990463
+    },
+    {
+      "gpio_vcd_ns": 2052423045000,
+      "uart_vcd_ns": 2052424630625,
+      "mcu_us": 2052463563,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -40518.0
+    },
+    {
+      "gpio_vcd_ns": 2110586766475,
+      "uart_vcd_ns": 2110588353125,
+      "mcu_us": 2110628497,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -41730.52500009537
+    },
+    {
+      "gpio_vcd_ns": 2111216985200,
+      "uart_vcd_ns": 2111218573500,
+      "mcu_us": 2111258728,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -41742.799999952316
+    },
+    {
+      "gpio_vcd_ns": 2111852763475,
+      "uart_vcd_ns": 2111854349500,
+      "mcu_us": 2111894520,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -41756.52500009537
+    },
+    {
+      "gpio_vcd_ns": 2112351713100,
+      "uart_vcd_ns": 2112353293350,
+      "mcu_us": 2112393480,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -41766.90000009537
+    },
+    {
+      "gpio_vcd_ns": 2170588493925,
+      "uart_vcd_ns": 2170590087300,
+      "mcu_us": 2170631474,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -42980.074999809265
+    },
+    {
+      "gpio_vcd_ns": 2171218691650,
+      "uart_vcd_ns": 2171220280675,
+      "mcu_us": 2171261685,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -42993.34999990463
+    },
+    {
+      "gpio_vcd_ns": 2171854555025,
+      "uart_vcd_ns": 2171856141525,
+      "mcu_us": 2171897562,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -43006.97499990463
+    },
+    {
+      "gpio_vcd_ns": 2172352591025,
+      "uart_vcd_ns": 2172354174750,
+      "mcu_us": 2172395608,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -43016.97499990463
+    },
+    {
+      "gpio_vcd_ns": 2230657284950,
+      "uart_vcd_ns": 2230658876850,
+      "mcu_us": 2230701517,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -44232.050000190735
+    },
+    {
+      "gpio_vcd_ns": 2231147360000,
+      "uart_vcd_ns": 2231148954650,
+      "mcu_us": 2231191602,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -44242.0
+    },
+    {
+      "gpio_vcd_ns": 2231783266125,
+      "uart_vcd_ns": 2231784852650,
+      "mcu_us": 2231827521,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -44254.875
+    },
+    {
+      "gpio_vcd_ns": 2232422557000,
+      "uart_vcd_ns": 2232424143500,
+      "mcu_us": 2232466825,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -44268.0
+    },
+    {
+      "gpio_vcd_ns": 2290547080750,
+      "uart_vcd_ns": 2290548672850,
+      "mcu_us": 2290592560,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -45479.25
+    },
+    {
+      "gpio_vcd_ns": 2291177324200,
+      "uart_vcd_ns": 2291178915725,
+      "mcu_us": 2291222817,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -45492.800000190735
+    },
+    {
+      "gpio_vcd_ns": 2291812971975,
+      "uart_vcd_ns": 2291814561225,
+      "mcu_us": 2291858478,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -45506.02500009537
+    },
+    {
+      "gpio_vcd_ns": 2292443003775,
+      "uart_vcd_ns": 2292444590850,
+      "mcu_us": 2292488523,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -45519.22499990463
+    },
+    {
+      "gpio_vcd_ns": 2350662070250,
+      "uart_vcd_ns": 2350663663925,
+      "mcu_us": 2350708802,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -46731.75
+    },
+    {
+      "gpio_vcd_ns": 2351151770850,
+      "uart_vcd_ns": 2351153363475,
+      "mcu_us": 2351198513,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -46742.15000009537
+    },
+    {
+      "gpio_vcd_ns": 2351788027250,
+      "uart_vcd_ns": 2351789618475,
+      "mcu_us": 2351834782,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -46754.75
+    },
+    {
+      "gpio_vcd_ns": 2352425798175,
+      "uart_vcd_ns": 2352427387175,
+      "mcu_us": 2352472567,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -46768.824999809265
+    },
+    {
+      "gpio_vcd_ns": 2410590574225,
+      "uart_vcd_ns": 2410592169125,
+      "mcu_us": 2410638555,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -47980.77500009537
+    },
+    {
+      "gpio_vcd_ns": 2411220522100,
+      "uart_vcd_ns": 2411222116000,
+      "mcu_us": 2411268516,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -47993.90000009537
+    },
+    {
+      "gpio_vcd_ns": 2411856599775,
+      "uart_vcd_ns": 2411858184750,
+      "mcu_us": 2411904606,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -48006.22499990463
+    },
+    {
+      "gpio_vcd_ns": 2412354550250,
+      "uart_vcd_ns": 2412356135525,
+      "mcu_us": 2412402567,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -48016.75
+    },
+    {
+      "gpio_vcd_ns": 2470659438250,
+      "uart_vcd_ns": 2470661028000,
+      "mcu_us": 2470708670,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -49231.75
+    },
+    {
+      "gpio_vcd_ns": 2471149360500,
+      "uart_vcd_ns": 2471150956700,
+      "mcu_us": 2471198603,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -49242.5
+    },
+    {
+      "gpio_vcd_ns": 2471785483750,
+      "uart_vcd_ns": 2471787071750,
+      "mcu_us": 2471834739,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -49255.25
+    },
+    {
+      "gpio_vcd_ns": 2472423337925,
+      "uart_vcd_ns": 2472424927425,
+      "mcu_us": 2472472606,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -49268.074999809265
+    },
+    {
+      "gpio_vcd_ns": 2530588031275,
+      "uart_vcd_ns": 2530589621875,
+      "mcu_us": 2530638512,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -50480.72499990463
+    },
+    {
+      "gpio_vcd_ns": 2531218282700,
+      "uart_vcd_ns": 2531219877000,
+      "mcu_us": 2531268776,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -50493.300000190735
+    },
+    {
+      "gpio_vcd_ns": 2531854014750,
+      "uart_vcd_ns": 2531855597750,
+      "mcu_us": 2531904521,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -50506.25
+    },
+    {
+      "gpio_vcd_ns": 2532352005500,
+      "uart_vcd_ns": 2532353592125,
+      "mcu_us": 2532402523,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -50517.5
+    },
+    {
+      "gpio_vcd_ns": 2590617956175,
+      "uart_vcd_ns": 2590619554450,
+      "mcu_us": 2590669687,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -51730.824999809265
+    },
+    {
+      "gpio_vcd_ns": 2591247810925,
+      "uart_vcd_ns": 2591249404075,
+      "mcu_us": 2591299555,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -51744.074999809265
+    },
+    {
+      "gpio_vcd_ns": 2591883763300,
+      "uart_vcd_ns": 2591885358075,
+      "mcu_us": 2591935521,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -51757.699999809265
+    },
+    {
+      "gpio_vcd_ns": 2592373754350,
+      "uart_vcd_ns": 2592375344375,
+      "mcu_us": 2592425522,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -51767.65000009537
+    },
+    {
+      "gpio_vcd_ns": 2650658837275,
+      "uart_vcd_ns": 2650660435575,
+      "mcu_us": 2650711819,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -52981.72499990463
+    },
+    {
+      "gpio_vcd_ns": 2651148523225,
+      "uart_vcd_ns": 2651150115375,
+      "mcu_us": 2651201515,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -52991.77500009537
+    },
+    {
+      "gpio_vcd_ns": 2651784818600,
+      "uart_vcd_ns": 2651786411500,
+      "mcu_us": 2651837824,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -53005.40000009537
+    },
+    {
+      "gpio_vcd_ns": 2652423503275,
+      "uart_vcd_ns": 2652425095750,
+      "mcu_us": 2652476522,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -53018.72499990463
+    },
+    {
+      "gpio_vcd_ns": 2710587239375,
+      "uart_vcd_ns": 2710588840275,
+      "mcu_us": 2710641470,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -54230.625
+    },
+    {
+      "gpio_vcd_ns": 2711217269500,
+      "uart_vcd_ns": 2711218868150,
+      "mcu_us": 2711271513,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -54243.5
+    },
+    {
+      "gpio_vcd_ns": 2711853482750,
+      "uart_vcd_ns": 2711855078500,
+      "mcu_us": 2711907740,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -54257.25
+    },
+    {
+      "gpio_vcd_ns": 2712352299475,
+      "uart_vcd_ns": 2712353893500,
+      "mcu_us": 2712406567,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -54267.52500009537
+    },
+    {
+      "gpio_vcd_ns": 2770616320100,
+      "uart_vcd_ns": 2770617921375,
+      "mcu_us": 2770671801,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -55480.90000009537
+    },
+    {
+      "gpio_vcd_ns": 2771246021500,
+      "uart_vcd_ns": 2771247620000,
+      "mcu_us": 2771301516,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -55494.5
+    },
+    {
+      "gpio_vcd_ns": 2771882057250,
+      "uart_vcd_ns": 2771883650500,
+      "mcu_us": 2771937565,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -55507.75
+    },
+    {
+      "gpio_vcd_ns": 2772371961025,
+      "uart_vcd_ns": 2772373558050,
+      "mcu_us": 2772427479,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -55517.97499990463
+    },
+    {
+      "gpio_vcd_ns": 2830657755575,
+      "uart_vcd_ns": 2830659362725,
+      "mcu_us": 2830714488,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -56732.425000190735
+    },
+    {
+      "gpio_vcd_ns": 2831147812875,
+      "uart_vcd_ns": 2831149411025,
+      "mcu_us": 2831204555,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -56742.125
+    },
+    {
+      "gpio_vcd_ns": 2831783806250,
+      "uart_vcd_ns": 2831785399775,
+      "mcu_us": 2831840562,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -56755.75
+    },
+    {
+      "gpio_vcd_ns": 2832423015750,
+      "uart_vcd_ns": 2832424609450,
+      "mcu_us": 2832479785,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -56769.25
+    },
+    {
+      "gpio_vcd_ns": 2890557492400,
+      "uart_vcd_ns": 2890559094025,
+      "mcu_us": 2890615472,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -57979.59999990463
+    },
+    {
+      "gpio_vcd_ns": 2891196653550,
+      "uart_vcd_ns": 2891198255475,
+      "mcu_us": 2891254647,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -57993.449999809265
+    },
+    {
+      "gpio_vcd_ns": 2891832559000,
+      "uart_vcd_ns": 2891834151250,
+      "mcu_us": 2891890565,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -58006.0
+    },
+    {
+      "gpio_vcd_ns": 2892462547000,
+      "uart_vcd_ns": 2892464142500,
+      "mcu_us": 2892520567,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -58020.0
+    },
+    {
+      "gpio_vcd_ns": 2950588265700,
+      "uart_vcd_ns": 2950589866350,
+      "mcu_us": 2950647496,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -59230.300000190735
+    },
+    {
+      "gpio_vcd_ns": 2951218531750,
+      "uart_vcd_ns": 2951220128500,
+      "mcu_us": 2951277775,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -59243.25
+    },
+    {
+      "gpio_vcd_ns": 2951854307700,
+      "uart_vcd_ns": 2951855900975,
+      "mcu_us": 2951913565,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -59257.300000190735
+    },
+    {
+      "gpio_vcd_ns": 2952352298325,
+      "uart_vcd_ns": 2952353888350,
+      "mcu_us": 2952411566,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -59267.675000190735
+    },
+    {
+      "gpio_vcd_ns": 3010657292850,
+      "uart_vcd_ns": 3010658895400,
+      "mcu_us": 3010717775,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -60482.15000009537
+    },
+    {
+      "gpio_vcd_ns": 3011147022500,
+      "uart_vcd_ns": 3011148624175,
+      "mcu_us": 3011207515,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -60492.5
+    },
+    {
+      "gpio_vcd_ns": 3011783184000,
+      "uart_vcd_ns": 3011784779675,
+      "mcu_us": 3011843690,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -60506.0
+    },
+    {
+      "gpio_vcd_ns": 3012422047750,
+      "uart_vcd_ns": 3012423644625,
+      "mcu_us": 3012482567,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -60519.25
+    },
+    {
+      "gpio_vcd_ns": 3070658783925,
+      "uart_vcd_ns": 3070660385575,
+      "mcu_us": 3070720516,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -61732.074999809265
+    },
+    {
+      "gpio_vcd_ns": 3071148857225,
+      "uart_vcd_ns": 3071150464100,
+      "mcu_us": 3071210600,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -61742.77500009537
+    },
+    {
+      "gpio_vcd_ns": 3071784809125,
+      "uart_vcd_ns": 3071786409600,
+      "mcu_us": 3071846565,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -61755.875
+    },
+    {
+      "gpio_vcd_ns": 3072422922150,
+      "uart_vcd_ns": 3072424514825,
+      "mcu_us": 3072484691,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -61768.84999990463
+    },
+    {
+      "gpio_vcd_ns": 3130587536125,
+      "uart_vcd_ns": 3130589139025,
+      "mcu_us": 3130650517,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -62980.875
+    },
+    {
+      "gpio_vcd_ns": 3131217781350,
+      "uart_vcd_ns": 3131219384650,
+      "mcu_us": 3131280775,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -62993.65000009537
+    },
+    {
+      "gpio_vcd_ns": 3131853471500,
+      "uart_vcd_ns": 3131855072750,
+      "mcu_us": 3131916479,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -63007.5
+    },
+    {
+      "gpio_vcd_ns": 3132352590750,
+      "uart_vcd_ns": 3132354195500,
+      "mcu_us": 3132415608,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -63017.25
+    },
+    {
+      "gpio_vcd_ns": 3190589243050,
+      "uart_vcd_ns": 3190590848700,
+      "mcu_us": 3190653474,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -64230.949999809265
+    },
+    {
+      "gpio_vcd_ns": 3191219488500,
+      "uart_vcd_ns": 3191221092750,
+      "mcu_us": 3191283732,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -64243.5
+    },
+    {
+      "gpio_vcd_ns": 3191855263550,
+      "uart_vcd_ns": 3191856861825,
+      "mcu_us": 3191919521,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -64257.449999809265
+    },
+    {
+      "gpio_vcd_ns": 3192353297950,
+      "uart_vcd_ns": 3192354896450,
+      "mcu_us": 3192417565,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -64267.050000190735
+    },
+    {
+      "gpio_vcd_ns": 3250658204925,
+      "uart_vcd_ns": 3250659806475,
+      "mcu_us": 3250723687,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -65482.074999809265
+    },
+    {
+      "gpio_vcd_ns": 3251148022000,
+      "uart_vcd_ns": 3251149617025,
+      "mcu_us": 3251213514,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -65492.0
+    },
+    {
+      "gpio_vcd_ns": 3251784277850,
+      "uart_vcd_ns": 3251785871025,
+      "mcu_us": 3251849784,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -65506.15000009537
+    },
+    {
+      "gpio_vcd_ns": 3252422047250,
+      "uart_vcd_ns": 3252423641475,
+      "mcu_us": 3252487566,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -65518.75
+    },
+    {
+      "gpio_vcd_ns": 3310659868250,
+      "uart_vcd_ns": 3310661466650,
+      "mcu_us": 3310726601,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -66732.75
+    },
+    {
+      "gpio_vcd_ns": 3311149816800,
+      "uart_vcd_ns": 3311151416450,
+      "mcu_us": 3311216559,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -66742.19999980927
+    },
+    {
+      "gpio_vcd_ns": 3311785806925,
+      "uart_vcd_ns": 3311787403450,
+      "mcu_us": 3311852563,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -66756.07499980927
+    },
+    {
+      "gpio_vcd_ns": 3312423921725,
+      "uart_vcd_ns": 3312425517900,
+      "mcu_us": 3312490691,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -66769.27500009537
+    },
+    {
+      "gpio_vcd_ns": 3370588578200,
+      "uart_vcd_ns": 3370590174600,
+      "mcu_us": 3370656559,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -67980.80000019073
+    },
+    {
+      "gpio_vcd_ns": 3371218765925,
+      "uart_vcd_ns": 3371220363475,
+      "mcu_us": 3371286760,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -67994.07499980927
+    },
+    {
+      "gpio_vcd_ns": 3371854514250,
+      "uart_vcd_ns": 3371856104275,
+      "mcu_us": 3371922521,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -68006.75
+    },
+    {
+      "gpio_vcd_ns": 3372352505000,
+      "uart_vcd_ns": 3372354097500,
+      "mcu_us": 3372420523,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -68018.0
+    },
+    {
+      "gpio_vcd_ns": 3430657242000,
+      "uart_vcd_ns": 3430658842375,
+      "mcu_us": 3430726474,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -69232.0
+    },
+    {
+      "gpio_vcd_ns": 3431147360250,
+      "uart_vcd_ns": 3431148963175,
+      "mcu_us": 3431216603,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -69242.75
+    },
+    {
+      "gpio_vcd_ns": 3431783348900,
+      "uart_vcd_ns": 3431784945675,
+      "mcu_us": 3431852605,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -69256.09999990463
+    },
+    {
+      "gpio_vcd_ns": 3432422556000,
+      "uart_vcd_ns": 3432424149000,
+      "mcu_us": 3432491825,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -69269.0
+    },
+    {
+      "gpio_vcd_ns": 3490586078250,
+      "uart_vcd_ns": 3490587676825,
+      "mcu_us": 3490656559,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -70480.75
+    },
+    {
+      "gpio_vcd_ns": 3491216021250,
+      "uart_vcd_ns": 3491217620450,
+      "mcu_us": 3491286515,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -70493.75
+    },
+    {
+      "gpio_vcd_ns": 3491852276525,
+      "uart_vcd_ns": 3491853866200,
+      "mcu_us": 3491922784,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -70507.47499990463
+    },
+    {
+      "gpio_vcd_ns": 3492352003750,
+      "uart_vcd_ns": 3492353594550,
+      "mcu_us": 3492422521,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -70517.25
+    },
+    {
+      "gpio_vcd_ns": 3550588755850,
+      "uart_vcd_ns": 3550590360250,
+      "mcu_us": 3550660487,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -71731.15000009537
+    },
+    {
+      "gpio_vcd_ns": 3551218987825,
+      "uart_vcd_ns": 3551220591125,
+      "mcu_us": 3551290732,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -71744.17500019073
+    },
+    {
+      "gpio_vcd_ns": 3551854804600,
+      "uart_vcd_ns": 3551856403875,
+      "mcu_us": 3551926562,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -71757.40000009537
+    },
+    {
+      "gpio_vcd_ns": 3552352754225,
+      "uart_vcd_ns": 3552354347750,
+      "mcu_us": 3552424522,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -71767.77500009537
+    },
+    {
+      "gpio_vcd_ns": 3610587490075,
+      "uart_vcd_ns": 3610589091975,
+      "mcu_us": 3610660471,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": -72980.92500019073
+    },
+    {
+      "gpio_vcd_ns": 3611217781800,
+      "uart_vcd_ns": 3611219378350,
+      "mcu_us": 3611290776,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": -72994.19999980927
+    },
+    {
+      "gpio_vcd_ns": 3611853599250,
+      "uart_vcd_ns": 3611855194750,
+      "mcu_us": 3611926607,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": -73007.75
+    },
+    {
+      "gpio_vcd_ns": 3612352549500,
+      "uart_vcd_ns": 3612354145500,
+      "mcu_us": 3612425567,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": -73017.5
+    }
+  ],
+  "command_pairs": [
+    {
+      "command": "status",
+      "rx_newline_start_ns": 5001041725,
+      "ack_start_ns": 5118375925,
+      "wire_reply_us": 117247.39444444465,
+      "wire_first_line_us": 123131.95,
+      "mcu_reply_us": 115870
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 30000520875,
+      "ack_start_ns": 30002021250,
+      "wire_reply_us": 1413.569444442749,
+      "wire_first_line_us": 7134.825,
+      "mcu_reply_us": 59
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 90000520875,
+      "ack_start_ns": 90002067500,
+      "wire_reply_us": 1459.819444442749,
+      "wire_first_line_us": 7180.575,
+      "mcu_reply_us": 77
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 150000520875,
+      "ack_start_ns": 150002124700,
+      "wire_reply_us": 1517.019444458008,
+      "wire_first_line_us": 7445.025,
+      "mcu_reply_us": 89
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 210000520875,
+      "ack_start_ns": 210002194250,
+      "wire_reply_us": 1586.5694444580079,
+      "wire_first_line_us": 7613.15,
+      "mcu_reply_us": 131
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 270000520875,
+      "ack_start_ns": 270002209750,
+      "wire_reply_us": 1602.0694444580079,
+      "wire_first_line_us": 7621.55,
+      "mcu_reply_us": 130
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 330000520875,
+      "ack_start_ns": 330002195000,
+      "wire_reply_us": 1587.3194444580079,
+      "wire_first_line_us": 7598.525,
+      "mcu_reply_us": 118
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 390000520875,
+      "ack_start_ns": 390002252600,
+      "wire_reply_us": 1644.9194444580078,
+      "wire_first_line_us": 7671.925,
+      "mcu_reply_us": 161
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 450000520875,
+      "ack_start_ns": 450002220500,
+      "wire_reply_us": 1612.8194444580079,
+      "wire_first_line_us": 7625.775,
+      "mcu_reply_us": 121
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 510000520875,
+      "ack_start_ns": 510002237250,
+      "wire_reply_us": 1629.5694444580079,
+      "wire_first_line_us": 7656.725,
+      "mcu_reply_us": 146
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 570000520875,
+      "ack_start_ns": 570002125250,
+      "wire_reply_us": 1517.5694444580079,
+      "wire_first_line_us": 7440.375,
+      "mcu_reply_us": 45
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 630000520875,
+      "ack_start_ns": 630002265000,
+      "wire_reply_us": 1657.3194444580079,
+      "wire_first_line_us": 7669.425,
+      "mcu_reply_us": 161
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 690000520875,
+      "ack_start_ns": 690002284000,
+      "wire_reply_us": 1676.3194444580079,
+      "wire_first_line_us": 7688.775,
+      "mcu_reply_us": 171
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 750000520875,
+      "ack_start_ns": 750002258000,
+      "wire_reply_us": 1650.3194444580079,
+      "wire_first_line_us": 7663.025,
+      "mcu_reply_us": 147
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 810000520875,
+      "ack_start_ns": 810002230500,
+      "wire_reply_us": 1622.8194444580079,
+      "wire_first_line_us": 7634.025,
+      "mcu_reply_us": 118
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 870000520875,
+      "ack_start_ns": 870002185625,
+      "wire_reply_us": 1577.9444444580079,
+      "wire_first_line_us": 7504.2,
+      "mcu_reply_us": 91
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 930000520875,
+      "ack_start_ns": 930002190750,
+      "wire_reply_us": 1583.0694444580079,
+      "wire_first_line_us": 7497.875,
+      "mcu_reply_us": 95
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 990000520875,
+      "ack_start_ns": 990002180250,
+      "wire_reply_us": 1572.5694444580079,
+      "wire_first_line_us": 7495.375,
+      "mcu_reply_us": 87
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1050000520875,
+      "ack_start_ns": 1050002163250,
+      "wire_reply_us": 1555.5694444580079,
+      "wire_first_line_us": 7664.925,
+      "mcu_reply_us": 45
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1110000520875,
+      "ack_start_ns": 1110002222025,
+      "wire_reply_us": 1614.3444443359374,
+      "wire_first_line_us": 7731.725,
+      "mcu_reply_us": 91
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1170000520875,
+      "ack_start_ns": 1170002311750,
+      "wire_reply_us": 1704.0694443359375,
+      "wire_first_line_us": 7910.825,
+      "mcu_reply_us": 164
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1230000520875,
+      "ack_start_ns": 1230002293500,
+      "wire_reply_us": 1685.8194443359375,
+      "wire_first_line_us": 7892.075,
+      "mcu_reply_us": 147
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1290000520875,
+      "ack_start_ns": 1290002222500,
+      "wire_reply_us": 1614.8194443359375,
+      "wire_first_line_us": 7732.325,
+      "mcu_reply_us": 88
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1350000520875,
+      "ack_start_ns": 1350002231925,
+      "wire_reply_us": 1624.2444443359375,
+      "wire_first_line_us": 7733.075,
+      "mcu_reply_us": 93
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1410000520875,
+      "ack_start_ns": 1410002316250,
+      "wire_reply_us": 1708.5694443359375,
+      "wire_first_line_us": 7915.575,
+      "mcu_reply_us": 164
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1470000520875,
+      "ack_start_ns": 1470002186750,
+      "wire_reply_us": 1579.0694443359375,
+      "wire_first_line_us": 7688.175,
+      "mcu_reply_us": 59
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1530000520875,
+      "ack_start_ns": 1530002204000,
+      "wire_reply_us": 1596.3194443359375,
+      "wire_first_line_us": 7705.575,
+      "mcu_reply_us": 63
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1590000520875,
+      "ack_start_ns": 1590002213350,
+      "wire_reply_us": 1605.6694443359374,
+      "wire_first_line_us": 7729.7,
+      "mcu_reply_us": 75
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1650000520875,
+      "ack_start_ns": 1650002322250,
+      "wire_reply_us": 1714.5694443359375,
+      "wire_first_line_us": 7936.225,
+      "mcu_reply_us": 164
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1710000520875,
+      "ack_start_ns": 1710002316500,
+      "wire_reply_us": 1708.8194443359375,
+      "wire_first_line_us": 7915.075,
+      "mcu_reply_us": 155
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1770000520875,
+      "ack_start_ns": 1770002222500,
+      "wire_reply_us": 1614.8194443359375,
+      "wire_first_line_us": 7731.65,
+      "mcu_reply_us": 80
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1830000520875,
+      "ack_start_ns": 1830002284000,
+      "wire_reply_us": 1676.3194443359375,
+      "wire_first_line_us": 7897.45,
+      "mcu_reply_us": 108
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1890000520875,
+      "ack_start_ns": 1890002256500,
+      "wire_reply_us": 1648.8194443359375,
+      "wire_first_line_us": 7772.825,
+      "mcu_reply_us": 96
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1950000520875,
+      "ack_start_ns": 1950002314750,
+      "wire_reply_us": 1707.0694443359375,
+      "wire_first_line_us": 7914.325,
+      "mcu_reply_us": 147
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2010000520875,
+      "ack_start_ns": 2010002236500,
+      "wire_reply_us": 1628.8194443359375,
+      "wire_first_line_us": 7737.825,
+      "mcu_reply_us": 65
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2070000520875,
+      "ack_start_ns": 2070002247425,
+      "wire_reply_us": 1639.7444443359375,
+      "wire_first_line_us": 7763.75,
+      "mcu_reply_us": 75
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2130000520875,
+      "ack_start_ns": 2130002334500,
+      "wire_reply_us": 1726.8194443359375,
+      "wire_first_line_us": 7940.8,
+      "mcu_reply_us": 164
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2190000520875,
+      "ack_start_ns": 2190002324500,
+      "wire_reply_us": 1716.8194443359375,
+      "wire_first_line_us": 7923.575,
+      "mcu_reply_us": 146
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2250000520875,
+      "ack_start_ns": 2250002227750,
+      "wire_reply_us": 1620.0694443359375,
+      "wire_first_line_us": 7728.675,
+      "mcu_reply_us": 57
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2310000520875,
+      "ack_start_ns": 2310002350325,
+      "wire_reply_us": 1742.6444443359376,
+      "wire_first_line_us": 7964.125,
+      "mcu_reply_us": 160
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2370000520875,
+      "ack_start_ns": 2370002367750,
+      "wire_reply_us": 1760.0694443359375,
+      "wire_first_line_us": 7967.125,
+      "mcu_reply_us": 175
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2430000520875,
+      "ack_start_ns": 2430002258250,
+      "wire_reply_us": 1650.5694443359375,
+      "wire_first_line_us": 7760.425,
+      "mcu_reply_us": 87
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2490000520875,
+      "ack_start_ns": 2490002330250,
+      "wire_reply_us": 1722.5694443359375,
+      "wire_first_line_us": 7923.025,
+      "mcu_reply_us": 141
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2550000520875,
+      "ack_start_ns": 2550002370425,
+      "wire_reply_us": 1762.7444443359375,
+      "wire_first_line_us": 7969.875,
+      "mcu_reply_us": 180
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2610000520875,
+      "ack_start_ns": 2610002329250,
+      "wire_reply_us": 1721.5694443359375,
+      "wire_first_line_us": 7942.375,
+      "mcu_reply_us": 130
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2670000520875,
+      "ack_start_ns": 2670002339000,
+      "wire_reply_us": 1731.3194443359375,
+      "wire_first_line_us": 7944.7,
+      "mcu_reply_us": 146
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2730000520875,
+      "ack_start_ns": 2730002307000,
+      "wire_reply_us": 1699.3194443359375,
+      "wire_first_line_us": 7899.625,
+      "mcu_reply_us": 118
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2790000520875,
+      "ack_start_ns": 2790002307025,
+      "wire_reply_us": 1699.3444443359374,
+      "wire_first_line_us": 7906.35,
+      "mcu_reply_us": 107
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2850000520875,
+      "ack_start_ns": 2850002324500,
+      "wire_reply_us": 1716.8194443359375,
+      "wire_first_line_us": 7937.9,
+      "mcu_reply_us": 120
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2910000520875,
+      "ack_start_ns": 2910002266750,
+      "wire_reply_us": 1659.0694443359375,
+      "wire_first_line_us": 7783.275,
+      "mcu_reply_us": 86
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2970000520875,
+      "ack_start_ns": 2970002345500,
+      "wire_reply_us": 1737.8194443359375,
+      "wire_first_line_us": 7954.575,
+      "mcu_reply_us": 146
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3030000520875,
+      "ack_start_ns": 3030002284625,
+      "wire_reply_us": 1676.9444443359375,
+      "wire_first_line_us": 7799.675,
+      "mcu_reply_us": 89
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3090000520875,
+      "ack_start_ns": 3090002284500,
+      "wire_reply_us": 1676.8194443359375,
+      "wire_first_line_us": 7786.675,
+      "mcu_reply_us": 94
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3150000520875,
+      "ack_start_ns": 3150002316000,
+      "wire_reply_us": 1708.3194443359375,
+      "wire_first_line_us": 7915.075,
+      "mcu_reply_us": 120
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3210000520875,
+      "ack_start_ns": 3210002314250,
+      "wire_reply_us": 1706.5694443359375,
+      "wire_first_line_us": 7922.9,
+      "mcu_reply_us": 117
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3270000520875,
+      "ack_start_ns": 3270002277750,
+      "wire_reply_us": 1670.0694443359375,
+      "wire_first_line_us": 7779.175,
+      "mcu_reply_us": 74
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3330000520875,
+      "ack_start_ns": 3330002364500,
+      "wire_reply_us": 1756.8194443359375,
+      "wire_first_line_us": 7970.125,
+      "mcu_reply_us": 169
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3390000520875,
+      "ack_start_ns": 3390002333250,
+      "wire_reply_us": 1725.5694443359375,
+      "wire_first_line_us": 7947.05,
+      "mcu_reply_us": 145
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3450000520875,
+      "ack_start_ns": 3450002338750,
+      "wire_reply_us": 1731.0694443359375,
+      "wire_first_line_us": 7931.875,
+      "mcu_reply_us": 142
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3510000520875,
+      "ack_start_ns": 3510002314100,
+      "wire_reply_us": 1706.4194443359374,
+      "wire_first_line_us": 7926.625,
+      "mcu_reply_us": 107
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3570000520875,
+      "ack_start_ns": 3570002347500,
+      "wire_reply_us": 1739.8194443359375,
+      "wire_first_line_us": 7946.575,
+      "mcu_reply_us": 137
+    },
+    {
+      "command": "stats",
+      "rx_newline_start_ns": 3598000434050,
+      "ack_start_ns": 3598002236000,
+      "wire_reply_us": 1715.1444443359376,
+      "wire_first_line_us": 7734.4,
+      "mcu_reply_us": 68
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3598001041725,
+      "ack_start_ns": 3598128047750,
+      "wire_reply_us": 126919.21944433593,
+      "wire_first_line_us": 133382.925,
+      "mcu_reply_us": 125249
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3630000520875,
+      "ack_start_ns": 3630002319500,
+      "wire_reply_us": 1711.8194443359375,
+      "wire_first_line_us": 7919.075,
+      "mcu_reply_us": 119
+    }
+  ],
+  "distance_changes": [],
+  "export_wire": [],
+  "independent_period_comparison": {
+    "MCU_period": {
+      "name": "ping",
+      "n": 51102,
+      "min_us": 69008,
+      "avg_us": 70404,
+      "max_us": 173156,
+      "late_us": 103156,
+      "missed": 1
+    },
+    "VCD_same_releases_us": {
+      "n": 51102,
+      "min": 69004.075,
+      "avg": 70402.96334438965,
+      "max": 173166.75,
+      "p99": 82709.65
+    }
+  },
+  "limits": [
+    "VCD1ns event quantization is not physical sampling resolution.",
+    "wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.",
+    "Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay."
+  ],
+  "tx_bytes": 341910,
+  "rx_bytes": 454,
+  "tx_boots": 1
+}

@@ -1,0 +1,9 @@
+[wokwi]
+version=1
+firmware="firmware.hex"
+elf="firmware.elf"
+rfc2217ServerPort=48462
+vcdFile="capture.vcd"
+[[chip]]
+name="fixture"
+binary="fixture.wasm"
