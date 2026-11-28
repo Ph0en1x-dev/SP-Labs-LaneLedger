@@ -10,3 +10,5 @@ make build
 ```
 
 У VS Code відкрийте цей каталог і виконайте **Wokwi: Start Simulator**. Побачите повідомлення запуску та `tick` щосекунди. Див. [вимоги](docs/PRD.md), [компоненти](docs/hardware-components.md), [план](docs/lab-plan.md) і [походження коду](docs/starter-template.md).
+
+[Звіт ЛР1](docs/reports/Лабораторна_робота_1_Ростислав_Щолоков_ІО-34.pdf) · [Виміряні ELF та HEX](docs/evidence/lab1/measured/)
