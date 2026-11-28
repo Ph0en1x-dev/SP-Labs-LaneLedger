@@ -33,8 +33,9 @@ OPT = -Os
 LAB ?= 4
 TICK_HZ ?= 1000
 DIAG ?= 0
+EXPERIMENT ?= 0
 COMPARE ?= 0
-ifeq ($(LAB),4)
+ifneq ($(filter 4 5,$(LAB)),)
 BUILD_DIR ?= build-lab4-t$(TICK_HZ)-d$(DIAG)
 else
 ifeq ($(COMPARE),1)
@@ -44,7 +45,7 @@ else
 BUILD_DIR ?= build-lab3
 endif
 endif
-ifeq ($(LAB),4)
+ifneq ($(filter 4 5,$(LAB)),)
 OPT = -Os -flto
 endif
 
@@ -83,7 +84,7 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
 
-ifeq ($(LAB),4)
+ifneq ($(filter 4 5,$(LAB)),)
 BOARD_SOURCE = Platform/lane_board.c
 RTOS = Middlewares/FreeRTOS
 C_SOURCES += $(RTOS)/tasks.c $(RTOS)/queue.c $(RTOS)/list.c $(RTOS)/portable/MemMang/heap_4.c $(RTOS)/portable/GCC/ARM_CM0/port.c $(RTOS)/portable/GCC/ARM_CM0/portasm.c Platform/lane_os.c Platform/lane_diag.c
@@ -94,6 +95,21 @@ C_SOURCES := $(filter-out Platform/lane_perf.c,$(C_SOURCES)) Platform/lane_perf_
 else
 BOARD_SOURCE = Platform/lane_board_lab3.c
 endif
+endif
+
+ifeq ($(LAB),5)
+BUILD_DIR = build-qp-t$(TICK_HZ)
+BOARD_SOURCE = LaneQP/lane_qp.c
+QPC = Middlewares/qpc
+ifneq ($(EXPERIMENT),0)
+BUILD_DIR = build-qp-e$(EXPERIMENT)-t$(TICK_HZ)
+BOARD_SOURCE = LaneQP/lane_experiments.c
+ifneq ($(filter 14 15,$(EXPERIMENT)),)
+BOARD_SOURCE = LaneQP/lane_contention.c
+endif
+endif
+C_SOURCES := $(filter-out Platform/lane_diag.c $(RTOS)/portable/MemMang/heap_4.c,$(C_SOURCES))
+C_SOURCES += LaneQP/lane_text.c $(addprefix $(QPC)/src/qf/,qep_hsm.c qf_act.c qf_qact.c qf_dyn.c qf_mem.c qf_time.c) $(QPC)/ports/freertos/qf_port.c
 endif
 
 # ASM sources
@@ -160,11 +176,15 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 
-ifeq ($(LAB),4)
+ifneq ($(filter 4 5,$(LAB)),)
 C_DEFS += -DLANE_RTOS=1 -DLANE_TICK_HZ=$(TICK_HZ) -DLANE_DIAG=$(DIAG)
 C_INCLUDES += -I$(RTOS)/include -I$(RTOS)/portable/GCC/ARM_CM0
 endif
 
+ifeq ($(LAB),5)
+C_DEFS += -DLANE_QP -DQF_MAX_ACTIVE=$(if $(filter 0,$(EXPERIMENT)),3,4) -DQF_MAX_EPOOL=1 -DLANE_EXPERIMENT=$(EXPERIMENT)
+C_INCLUDES += -ILaneQP -I$(QPC)/include -I$(QPC)/ports/freertos
+endif
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
@@ -187,8 +207,13 @@ CFLAGS += -MMD -MP -MF"$(@:%.o=%.d)"
 #######################################
 # link script
 LDSCRIPT = STM32C031C6Tx_FLASH.ld
-ifeq ($(LAB),4)
+ifneq ($(filter 4 5,$(LAB)),)
 LDSCRIPT = STM32C031C6Tx_RTOS.ld
+endif
+ifeq ($(LAB),5)
+ifneq ($(filter 14 15,$(EXPERIMENT)),)
+LDSCRIPT = $(BUILD_DIR)/contention.ld
+endif
 endif
 
 # libraries
@@ -216,7 +241,7 @@ $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR)
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@
 
-$(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile
+$(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile $(LDSCRIPT)
 	$(CC) $(OBJECTS) $(LDFLAGS) -o $@
 	$(SZ) $@
 
@@ -225,6 +250,11 @@ $(BUILD_DIR)/%.hex: $(BUILD_DIR)/%.elf | $(BUILD_DIR)
 	
 $(BUILD_DIR)/%.bin: $(BUILD_DIR)/%.elf | $(BUILD_DIR)
 	$(BIN) $< $@	
+
+# Both bus-contention controls use the same 448-byte C heap reservation.
+# Product firmware uses static allocation and keeps the original linker script.
+$(BUILD_DIR)/contention.ld: STM32C031C6Tx_RTOS.ld | $(BUILD_DIR)
+	sed 's/^_Min_Heap_Size = 0x200;/_Min_Heap_Size = 0x1C0;/' $< > $@
 	
 $(BUILD_DIR):
 	mkdir -p $@		

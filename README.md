@@ -1,18 +1,7 @@
 # LaneLedger
 
-Щолоков Ростислав Васильович, ІО-34. Реєстратор повного проходу двох HC-SR04 зон. Ubuntu24.04, Docker, STM32 HAL, Wokwi, Nucleo-C031C6.
+Два ультразвукові канали визначають напрямок і тривалість проходу макета вантажу. Номінальна версія працює на Nucleo-C031C6 з QP/C 8.1.6 і FreeRTOS V11.1.0. Range зберігає фільтри, поріг і стан маршруту. Climate обслуговує BMP180. Ledger відповідає за UART, сеансові результати та читання Flash.
 
-ЛР3 збережена окремим build target. ЛР4 використовує FreeRTOS V11.1.0, задачі zones/bmp/io і чергу повідомлень. Прикладна логіка розпізнає порядок A→AB→B→EMPTY і дзеркальний, відрізняє ambiguous, return, echo та timeout. BMP180, поріг ADC із фіксацією, UART і CRC-журнал працюють через наявні драйвери. Результати й межі перевірки наведено у [ЛР4](docs/lab4-report.md).
+Після клонування виконайте `git submodule update --init firmware/Middlewares/qpc`. З кореня проєкту виконайте `make test-qp` для хостових тестів і `make build` для ARM-збірки в Docker. Основна конфігурація Wokwi відкриває ELF і HEX з `firmware/build-qp-t1000`. Таблиця підключень і вимоги знаходяться у `docs/pinout.md` і `docs/PRD.md`. Команди `zones`, `threshold`, `status`, `reset-session`, `export` і `erase-journal` приймаються через UART 115200 8N1. `stats`, `TASKS`, `STACK` та `QSTAT` виводять діагностику.
 
-```sh
-make build                    # FreeRTOS, 1000 Hz
-make build LAB=3 FW_SOURCE=ac494d636571
-make build LAB=4 TICK_HZ=100    # alternate S3
-make test
-```
-
-Команди: `zones`, `threshold`, `status`, `stats`, `export`, `reset-session`, `erase-journal`. Export розрізняє persistent RECORD та volatile RECENT. Reset-session змінює тільки сеансові лічильники. У Wokwi native flash environment-limited; host CRC/power-cut тести пройшли, RAM не видається за persistence.
-
-[Результати ЛР3](docs/lab3-report.md) · [Задачі](docs/tasks.md) · [Реєстр обмежень](docs/limitations.md) · [База ЛР4 / відтворення](docs/baseline-lab4.md) · [PRD](docs/PRD.md) · [Піни](docs/pinout.md) · [Архітектура](docs/architecture.md) · [PDF](docs/reports/).
-
-Фінальний образ ЛР3 та його SHA-256 збережено в `docs/evidence/lab3/frozen`. Нинішній `wokwi.toml` запускає FreeRTOS 1000 Гц. Вимірювальні сценарії використовують окремі конфігурації стендів і захоплення VCD. Перед зіставленням із попередніми результатами звіряйте SHA-256 нового ELF і HEX із виміряним образом.
+Джерела прошивки ЛР5 знаходяться у `firmware/LaneQP`, обробка кадрів і формат журналу у `firmware/App`. Варіанти EXPERIMENT призначені для окремих дослідів конкуренції, черг і пулу. Звичайна збірка використовує EXPERIMENT=0. Точна ревізія QP/C — `1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e`. QP/C має подвійну ліцензію GPL-3.0-or-later або комерційну ліцензію Quantum Leaps. Умови розповсюдження бібліотеки наведено у `firmware/Middlewares/qpc/LICENSE.txt`. Дані FreeRTOS і його ліцензія збережені у `firmware/Middlewares/FreeRTOS`.

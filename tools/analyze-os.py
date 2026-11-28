@@ -24,7 +24,7 @@ with capture.open() as f:
             if (values[-1] if values else idle)!=v:times.append(t);values.append(v)
 lines=list(legacy.uart_lines(legacy.uart(rows['D7'])))
 (root/'os-vcd-uart.log').write_text('\n'.join(line for _,_,line in lines)+'\n')
-stand=json.loads((root/'stand.json').read_text());diag=stand.get('diag',0)
+stand=json.loads((root/'stand.json').read_text());diag=stand.get('isolated_diagnostic',stand.get('diag',0))
 start=0;stop=end
 if diag:
     boots=[t for t,_,line in lines if line.startswith('BOOT ')]

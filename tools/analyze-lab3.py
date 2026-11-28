@@ -90,10 +90,28 @@ def main():
         if m:zones.append({'uart_vcd_ns':t,'mcu_us':int(m[1]),'side':m[2],'state':m[3]})
     marks=list(rows['zone'][0]);paired=[]
     stand=json.loads((root/'stand.json').read_text()) if (root/'stand.json').exists() else {}
-    rtos=stand.get('lab')==4
+    rtos=stand.get('lab') in (4,5)
     offset=statistics.median([mark-z['mcu_us']*1000 for mark,z in zip(marks[:20],zones[:20])]) if rtos and zones and marks else 0
-    for z in zones:
-        if rtos:
+    # QP logs every PA4 transition in order. On long captures the two clocks
+    # drift. Use that bijection only if both time scales independently agree
+    # to much less than half the shortest interval and every mark precedes TX.
+    ordinal=False
+    aligned_marks=marks[:len(zones)]
+    remaining_marks=marks[len(zones):]
+    # A last producer edge can precede the capture boundary while its UART
+    # message is still pending. Accept only an unlabelled suffix strictly
+    # later than all decoded zone transmissions. Never guess an interior gap.
+    suffix_after_wire=zones and all(t>zones[-1]['uart_vcd_ns'] for t in remaining_marks)
+    if stand.get('lab')==5 and len(aligned_marks)==len(zones)>1 and suffix_after_wire and zones[-1]['mcu_us']>zones[0]['mcu_us']:
+        slope=(aligned_marks[-1]-aligned_marks[0])/(zones[-1]['mcu_us']-zones[0]['mcu_us'])
+        intercept=aligned_marks[0]-slope*zones[0]['mcu_us']
+        residual=max(abs(t-(slope*z['mcu_us']+intercept)) for t,z in zip(aligned_marks,zones))
+        gap=min(b-a for a,b in zip(marks,marks[1:]))
+        ordinal=residual<2e6 and residual*2<gap and all(t<=z['uart_vcd_ns'] for t,z in zip(aligned_marks,zones))
+    for index,z in enumerate(zones):
+        if ordinal:
+            mark=marks[index]
+        elif rtos:
             expected=z['mcu_us']*1000+offset
             i=bisect_right(marks,expected)
             candidates=marks[max(0,i-1):min(len(marks),i+1)]
@@ -144,7 +162,7 @@ def main():
                     if matched:changes.append({'input_ns':t,'side':side,'state':st,'response_ns':matched['gpio_vcd_ns'],'latency_ms':(matched['gpio_vcd_ns']-t)/1e6,'phase':'normal' if base==10000 else 'export'})
         for phase in ['normal','export']:
             metrics['zone_'+phase+'_reaction_ms']=summarize([x['latency_ms'] for x in changes if x['phase']==phase])
-    out={'vcd_end_s':end/1e9,'capture_end_s':capture_end/1e9,'collector_window_clipped':bool(terminal),'metrics':metrics,'zone_pairs':paired,'command_pairs':ack,'distance_changes':changes,'export_wire':export_wire,'independent_period_comparison':comparison,
+    out={'vcd_end_s':end/1e9,'capture_end_s':capture_end/1e9,'collector_window_clipped':bool(terminal),'metrics':metrics,'zone_pairs':paired,'validated_ordinal_zone_alignment':ordinal,'unlabelled_trailing_edges':len(remaining_marks) if ordinal else None,'command_pairs':ack,'distance_changes':changes,'export_wire':export_wire,'independent_period_comparison':comparison,
          'limits':['VCD1ns event quantization is not physical sampling resolution.','wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.','Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay.'],
          'tx_bytes':len(tx),'rx_bytes':len(rx),'tx_boots':sum(s.startswith('BOOT ') for _,_,s in txlines)}
     (root/'analysis.json').write_text(json.dumps(out,indent=2)+'\n')

@@ -1,6 +1,10 @@
 #include "lane_os.h"
 #include "main.h"
 #include <stdio.h>
+#ifdef LANE_QP
+#include "lane_text.h"
+#define printf lane_print
+#endif
 static volatile uint32_t switches, tick_calls;
 static volatile unsigned scheduler_started;
 static void *last_task;
@@ -64,10 +68,15 @@ void lane_os_report(void)
             tasks[i].pcTaskName,(unsigned long)tasks[i].uxCurrentPriority,
             (unsigned)tasks[i].eCurrentState,(unsigned long)tasks[i].ulRunTimeCounter,
             (unsigned)tasks[i].usStackHighWaterMark,(unsigned long)total);
+#ifdef LANE_QP
+    printf("OS tick_hz=%u tick_calls=%lu switches=%lu heap_total=0 heap_free=0 heap_min=0\r\n",
+        (unsigned)configTICK_RATE_HZ,(unsigned long)tick_calls,(unsigned long)switches);
+#else
     printf("OS tick_hz=%u tick_calls=%lu switches=%lu heap_total=%u heap_free=%u heap_min=%u\r\n",
         (unsigned)configTICK_RATE_HZ,(unsigned long)tick_calls,(unsigned long)switches,
         (unsigned)configTOTAL_HEAP_SIZE,(unsigned)xPortGetFreeHeapSize(),
         (unsigned)xPortGetMinimumEverFreeHeapSize());
+#endif
 }
 void lane_assert(const char *file,unsigned line)
 {

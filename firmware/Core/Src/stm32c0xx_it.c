@@ -158,6 +158,10 @@ void EXTI4_15_IRQHandler(void)
   /* USER CODE BEGIN EXTI4_15_IRQn 0 */
 
   /* USER CODE END EXTI4_15_IRQn 0 */
+#if defined(LANE_QP) && (LANE_EXPERIMENT==0 || LANE_EXPERIMENT==14 || LANE_EXPERIMENT==15)
+  extern void lane_echo_irq(void);
+  lane_echo_irq();
+#endif
   HAL_GPIO_EXTI_IRQHandler(User_Button_Pin);
   /* USER CODE BEGIN EXTI4_15_IRQn 1 */
 

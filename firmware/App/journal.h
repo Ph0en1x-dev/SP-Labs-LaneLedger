@@ -17,6 +17,7 @@ typedef struct {
 } Journal;
 uint32_t journal_crc(const uint8_t *, size_t);
 bool journal_open(Journal *, JournalIO);
+bool journal_prepare(Journal *, Passage *, uint8_t bytes[32], unsigned *slot);
 bool journal_append(Journal *, Passage *);
 bool journal_get(const Journal *, unsigned slot, Passage *);
 #endif

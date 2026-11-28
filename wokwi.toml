@@ -1,6 +1,6 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build-lab4-t1000-d0/firmware.hex'
-elf = 'firmware/build-lab4-t1000-d0/firmware.elf'
+firmware = 'firmware/build-qp-t1000/firmware.hex'
+elf = 'firmware/build-qp-t1000/firmware.elf'
 
 rfc2217ServerPort = 4464

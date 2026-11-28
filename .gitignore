@@ -5,3 +5,4 @@ wokwi.vcd
 *.swp
 
 __pycache__/
+firmware/build-qp*/

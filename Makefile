@@ -1,9 +1,10 @@
-LAB ?= 4
+LAB ?= 5
 TICK_HZ ?= 1000
 DIAG ?= 0
 COMPARE ?= 0
-FW_SOURCE ?= 378688fe77d1
-IMAGE ?= laneledger-stm32c0:local
+FW_SOURCE ?= lane-qp-v10
+EXPERIMENT ?= 0
+IMAGE ?= laneledger-stm32c0:lab5
 
 .PHONY: image build clean
 
@@ -13,7 +14,7 @@ image:
 build: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all LAB=$(LAB) TICK_HZ=$(TICK_HZ) DIAG=$(DIAG) COMPARE=$(COMPARE) FW_SOURCE=$(FW_SOURCE)
+		make -C firmware all LAB=$(LAB) TICK_HZ=$(TICK_HZ) DIAG=$(DIAG) COMPARE=$(COMPARE) FW_SOURCE=$(FW_SOURCE) EXPERIMENT=$(EXPERIMENT)
 
 clean:
 	$(MAKE) -C firmware clean
@@ -42,3 +43,9 @@ coverage: check-layers
 	LLVM_PROFILE_FILE=$(HOST_DIR)/tests.profraw $(HOST_DIR)/coverage
 	$(LLVM_PREFIX) llvm-profdata merge -sparse $(HOST_DIR)/tests.profraw -o $(HOST_DIR)/tests.profdata
 	$(LLVM_PREFIX) llvm-cov report $(HOST_DIR)/coverage -instr-profile=$(HOST_DIR)/tests.profdata firmware/Devices/lane_sensors.c firmware/App/zones.c
+
+.PHONY: test-qp
+test-qp: test
+	$(HOST_CC) $(HOST_FLAGS) $(HOST_INC) tests/qp-lane-path.c firmware/App/passage.c firmware/App/zones.c firmware/Devices/lane_sensors.c -o $(HOST_DIR)/qp-path
+	$(HOST_DIR)/qp-path
+	python3 tests/check-qp-journal.py

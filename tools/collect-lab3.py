@@ -8,6 +8,20 @@ import urllib.request
 def fields(line):
     return {k:int(v) if v.isdigit() else v for k,v in re.findall(r'(\w+)=([^\s]+)',line)}
 
+# A damaged wire row is evidence, never a timestamp or a usable measurement.
+TAG_FIELDS = {
+    'BMP': ('t_ms','fallback'), 'STATUS': ('t_ms','rx_drop','ore','tx_faults','records'),
+    'MEM': ('t_ms','stack','stack_reserved','heap_used'), 'RESULT': ('t_us','dir','valid','stored'),
+    'ACK': ('t_us','rx_us','latency_us'), 'ZONE': ('t_us',), 'FIRST': ('t_us',),
+    'STAT': ('n','min_us','avg_us','max_us'), 'PERIOD': ('n','min_us','avg_us','max_us','missed')}
+def decoded(line):
+    tag=line.partition(' ')[0]
+    data=fields(line)
+    if tag in TAG_FIELDS and (any(not isinstance(data.get(k),int) for k in TAG_FIELDS[tag]) or
+       any(not data.get(k) for k in {'STAT':('name',),'PERIOD':('name',),'FIRST':('sensor',),'RESULT':('kind',),'ACK':('cmd',)}.get(tag,()))):
+        return None
+    return data
+
 def save_result(path, result):
     staging = path.with_suffix(".tmp")
     staging.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
@@ -17,8 +31,12 @@ def validate(log, target):
     # recv() may include the start of a row after the final complete timestamp.
     lines = log.rpartition("\n")[0].splitlines()
     times=[];boots=0;stats={};periods={};mem=[];results=[];ack=[];first={}
+    bad_rows=0
     for line in lines:
-        d=fields(line)
+        d=decoded(line)
+        if d is None:
+            bad_rows+=1
+            continue
         if line.startswith('BOOT '):boots+=1
         if line.startswith(('BMP ','STATUS ','MEM ')) and 't_ms' in d:times.append(d['t_ms'])
         if line.startswith('STAT '):stats[d['name']]=d
@@ -30,6 +48,7 @@ def validate(log, target):
     gaps=[b-a for a,b in zip(times,times[1:])]
     elapsed=times[-1]-times[0] if times else 0
     errors=[]
+    if bad_rows:errors.append(f"malformed telemetry rows={bad_rows}")
     if any(line.startswith('FATAL ') for line in lines):errors.append('fatal firmware diagnostic')
     if boots!=1:errors.append(f'boot_count={boots}')
     if elapsed<target:errors.append(f'MCU interval {elapsed} < {target}')
@@ -96,17 +115,21 @@ def main():
             pending+=clean.decode('utf-8',errors='replace')
             while '\n' in pending:
                 line,pending=pending.split('\n',1)
+                if line.startswith('FATAL '):
+                    reason='firmware_fatal'
+                    break
                 if line.startswith(('BMP ','STATUS ','MEM ')):
-                    d=fields(line)
-                    if 't_ms' in d:
+                    d=decoded(line)
+                    if d is not None and 't_ms' in d:
                         last_ms=d['t_ms']
                         if first_ms is None:first_ms=last_ms
                         if anchor_ms is None or last_ms>=anchor_ms:anchor_ms=last_ms;anchor_wall=time.monotonic()
                 elif line.startswith(('ACK ','ZONE ','RESULT ')):
-                    d=fields(line)
-                    if 't_us' in d:
+                    d=decoded(line)
+                    if d is not None and 't_us' in d:
                         stamp=d['t_us']/1000
                         if anchor_ms is None or stamp>=anchor_ms:anchor_ms=stamp;anchor_wall=time.monotonic()
+            if reason=='firmware_fatal':break
             if a.target_ms>=3600000 and not checkpoint_written and first_ms is not None and last_ms-first_ms>=180000:
                 check=validate(uart.decode('utf-8',errors='replace'),180000)
                 # Periodic status is sufficient here; the final full stats arrive

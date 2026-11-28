@@ -21,8 +21,15 @@ uint32_t lane_runtime(void);
 #define configUSE_COUNTING_SEMAPHORES 0
 #define configQUEUE_REGISTRY_SIZE 0
 #define configUSE_TIMERS 0
+#ifdef LANE_QP
+#define configSTACK_DEPTH_TYPE uint32_t
+#define configKERNEL_PROVIDED_STATIC_MEMORY 0
+#define configSUPPORT_STATIC_ALLOCATION 1
+#define configSUPPORT_DYNAMIC_ALLOCATION 0
+#else
 #define configSUPPORT_STATIC_ALLOCATION 0
 #define configSUPPORT_DYNAMIC_ALLOCATION 1
+#endif
 #ifndef LANE_HEAP_BYTES
 #if LANE_DIAG == 6
 #define LANE_HEAP_BYTES 128
@@ -42,7 +49,11 @@ uint32_t lane_runtime(void);
 #endif
 #define configCHECK_FOR_STACK_OVERFLOW LANE_STACK_CHECK
 #define configUSE_IDLE_HOOK 0
+#ifdef LANE_QP
+#define configUSE_TICK_HOOK 1
+#else
 #define configUSE_TICK_HOOK 0
+#endif
 #define configUSE_TRACE_FACILITY 1
 #define configGENERATE_RUN_TIME_STATS 1
 #define configUSE_STATS_FORMATTING_FUNCTIONS 0

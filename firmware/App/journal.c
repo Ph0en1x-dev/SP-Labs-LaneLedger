@@ -57,17 +57,24 @@ bool journal_open(Journal *j, JournalIO io)
     j->next_id=highest==UINT32_MAX ? 0U : highest+1U;
     return true;
 }
-bool journal_append(Journal *j, Passage *p)
+bool journal_prepare(Journal *j, Passage *p, uint8_t b[32], unsigned *slot)
 {
     if (j->next_slot>=JOURNAL_SLOTS || !j->next_id) return false;
-    uint8_t b[32]={0};
+    for (unsigned i=0;i<32;++i) b[i]=0;
     p->id=j->next_id;
     j->next_id=p->id==UINT32_MAX ? 0U : p->id+1U;
     encode(b,0x014c4c50U); encode(b+4,p->id);
     encode(b+8,p->a_ms); encode(b+12,p->b_ms); encode(b+16,p->transit_ms);
     b[20]=p->direction; b[21]=p->valid; b[22]=p->kind;
     encode(b+24,journal_crc(b,24)); encode(b+28,0x54494d43U);
-    unsigned slot=j->next_slot++;
+    *slot=j->next_slot++;
+    return true;
+}
+bool journal_append(Journal *j, Passage *p)
+{
+    unsigned slot;
+    uint8_t b[32];
+    if (!journal_prepare(j,p,b,&slot)) return false;
     /* The last doubleword contains CRC and commit marker, written only after
        all payload doublewords. Never erase or overwrite a live record. */
     for (unsigned i=0;i<32U;i+=8U)
