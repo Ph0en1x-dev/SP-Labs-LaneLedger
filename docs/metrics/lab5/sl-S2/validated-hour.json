@@ -1,0 +1,92 @@
+{
+  "checks": {
+    "frozen_inputs": true,
+    "raw_uart_hash": true,
+    "native_vcd_hash": true,
+    "one_boot_both": true,
+    "validated_mcu_hour": true,
+    "first_three": true,
+    "native_timing": true,
+    "route_agreement": true,
+    "collector_exit_and_release": true
+  },
+  "valid_acquisition": true,
+  "date": "2026-11-28",
+  "elf": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+  "hex": "5142f37fafe60d947a21c7bc0906d645892a9656f13c86009029004c267eeddd",
+  "continuous_mcu_ms": 3602006,
+  "max_gap_ms": 1011,
+  "vcd_s": 3602.122327005,
+  "boot": [
+    "BOOT product=LaneLedger lab=3 build=ac494d636571-common mcu=C031C6 sysclk=48000000 timer=HAL-ms-common records=0 damaged=128"
+  ],
+  "routes_exact": 60,
+  "route_windows": 60,
+  "direction_counts": {
+    "1": 30,
+    "2": 30
+  },
+  "uart": {
+    "rx_drop": 0,
+    "ore": 0,
+    "tx_faults": 0
+  },
+  "journal": {
+    "records": 0,
+    "damaged": 128,
+    "store_errors": 60
+  },
+  "stored_result_flags": {
+    "0": 60,
+    "1": 0
+  },
+  "crc_readback_records": 0,
+  "status_last": {
+    "t_ms": "3601379",
+    "A": "free",
+    "B": "free",
+    "bmp": "ok",
+    "id": "55",
+    "temp_dc": "240",
+    "fallback": "0",
+    "adc": "ok",
+    "raw": "2048",
+    "requested": "750",
+    "active": "750",
+    "lock": "0",
+    "ab": "30",
+    "ba": "30",
+    "results": "60",
+    "records": "0",
+    "damaged": "128",
+    "store_errors": "60",
+    "rx_drop": "0",
+    "ore": "0",
+    "tx_faults": "0"
+  },
+  "firmware_mem": [
+    {
+      "t_ms": 5086,
+      "stack": 784,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 137,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 3598171,
+      "stack": 944,
+      "stack_reserved": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "load_permille": 139,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "crc_host_evidence": "../qp-host-tests.log",
+  "capture_sha256": "5eeeaeaa728df941e8203f303691b5bbf62cbdbf6c25fca9357a4e570d0181a7",
+  "uart_sha256": "46c027d036e213d041c555c375b18f0795d21d67cc861e503035e859f968a9af"
+}

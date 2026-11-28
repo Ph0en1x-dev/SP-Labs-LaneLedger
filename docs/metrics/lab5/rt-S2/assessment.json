@@ -1,0 +1,93 @@
+{
+  "valid": true,
+  "errors": [],
+  "elf_sha256": "6d9288a5dce882ad34365a4c28f20f9a8f72c42efc1b1d1fb0ec1693f926aaa6",
+  "mcu_elapsed_ms": 3602973,
+  "boot": [
+    "BOOT product=LaneLedger lab=4 build=378688fe77d1 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 3603.120075155,
+  "periods": {
+    "alternating_period_us": {
+      "n": 51471,
+      "min": 69980.0,
+      "avg": 69998.54213003439,
+      "max": 70022.3,
+      "p99": 70013.8
+    },
+    "trig_a_period_us": {
+      "n": 25735,
+      "min": 139978.65,
+      "avg": 139997.0842607344,
+      "max": 140015.5,
+      "p99": 140012.35
+    },
+    "trig_b_period_us": {
+      "n": 25735,
+      "min": 139978.5,
+      "avg": 139997.08333689527,
+      "max": 140018.975,
+      "p99": 140013.0
+    },
+    "reply_first_line_us": {
+      "n": 63,
+      "min": 8130.925,
+      "avg": 32802.48095238095,
+      "max": 264620.275,
+      "p99": 264620.275
+    },
+    "reply_mcu_us": {
+      "n": 63,
+      "min": 0,
+      "avg": 23063.492063492064,
+      "max": 257000,
+      "p99": 257000
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 89949,
+      "min_us": 39000,
+      "avg_us": 40000,
+      "max_us": 41000,
+      "late_us": 1000,
+      "missed": 0
+    },
+    "ping": {
+      "name": "ping",
+      "n": 51399,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 3598,
+      "min_us": 994000,
+      "avg_us": 1000000,
+      "max_us": 1006000,
+      "late_us": 6000,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 166000,
+    "A": 187000,
+    "bmp": 205000,
+    "B": 257000
+  },
+  "last_mem": {
+    "t_ms": 3598205,
+    "stack": 624,
+    "stack_reserved": 1024,
+    "heap_arena": 1032,
+    "heap_used": 1032,
+    "load_permille": 158,
+    "rx_drop": 0,
+    "ore": 0
+  }
+}

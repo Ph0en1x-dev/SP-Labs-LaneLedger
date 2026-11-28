@@ -1,0 +1,93 @@
+{
+  "valid": true,
+  "errors": [],
+  "elf_sha256": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+  "mcu_elapsed_ms": 3602006,
+  "boot": [
+    "BOOT product=LaneLedger lab=3 build=ac494d636571-common mcu=C031C6 sysclk=48000000 timer=HAL-ms-common records=0 damaged=128"
+  ],
+  "vcd_boot_count": 1,
+  "vcd_collector_window_s": 3602.122327005,
+  "periods": {
+    "alternating_period_us": {
+      "n": 51365,
+      "min": 69021.475,
+      "avg": 70123.94986810084,
+      "max": 178098.2,
+      "p99": 74888.375
+    },
+    "trig_a_period_us": {
+      "n": 25682,
+      "min": 139079.875,
+      "avg": 140247.9051368663,
+      "max": 248109.25,
+      "p99": 145023.15
+    },
+    "trig_b_period_us": {
+      "n": 25682,
+      "min": 139009.525,
+      "avg": 140247.91497449577,
+      "max": 247998.575,
+      "p99": 145881.175
+    },
+    "reply_first_line_us": {
+      "n": 63,
+      "min": 6705.225,
+      "avg": 11839.811507936507,
+      "max": 133313.675,
+      "p99": 133313.675
+    },
+    "reply_mcu_us": {
+      "n": 63,
+      "min": 0,
+      "avg": 4571.428571428572,
+      "max": 125000,
+      "p99": 125000
+    }
+  },
+  "uart_timing": {
+    "adc": {
+      "name": "adc",
+      "n": 89622,
+      "min_us": 39000,
+      "avg_us": 40145,
+      "max_us": 128000,
+      "late_us": 88000,
+      "missed": 2
+    },
+    "ping": {
+      "name": "ping",
+      "n": 51307,
+      "min_us": 70000,
+      "avg_us": 70123,
+      "max_us": 147000,
+      "late_us": 77000,
+      "missed": 1
+    },
+    "bmp": {
+      "name": "bmp",
+      "n": 3595,
+      "min_us": 1000000,
+      "avg_us": 1000552,
+      "max_us": 1025000,
+      "late_us": 25000,
+      "missed": 0
+    }
+  },
+  "first_correct_us": {
+    "adc": 166000,
+    "A": 197000,
+    "bmp": 202000,
+    "B": 267000
+  },
+  "last_mem": {
+    "t_ms": 3598171,
+    "stack": 944,
+    "stack_reserved": 2048,
+    "heap_arena": 1032,
+    "heap_used": 1032,
+    "load_permille": 139,
+    "rx_drop": 0,
+    "ore": 0
+  }
+}

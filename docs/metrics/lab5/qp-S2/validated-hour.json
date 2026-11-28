@@ -1,0 +1,92 @@
+{
+  "checks": {
+    "frozen_inputs": true,
+    "raw_uart_hash": true,
+    "native_vcd_hash": true,
+    "one_boot_both": true,
+    "validated_mcu_hour": true,
+    "first_three": true,
+    "native_timing": true,
+    "route_agreement": true,
+    "collector_exit_and_release": true
+  },
+  "valid_acquisition": true,
+  "date": "2026-11-28",
+  "elf": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+  "hex": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+  "continuous_mcu_ms": 3602051,
+  "max_gap_ms": 2035,
+  "vcd_s": 3602.17423643,
+  "boot": [
+    "BOOT product=LaneLedger lab=5 build=lane-qp-v10 mcu=C031C6 sysclk=48000000 timer=HAL-ms records=0 damaged=128"
+  ],
+  "routes_exact": 60,
+  "route_windows": 60,
+  "direction_counts": {
+    "1": 30,
+    "2": 30
+  },
+  "uart": {
+    "rx_drop": 0,
+    "ore": 0,
+    "tx_faults": 0
+  },
+  "journal": {
+    "records": 0,
+    "damaged": 128,
+    "store_errors": 60
+  },
+  "stored_result_flags": {
+    "0": 60,
+    "1": 0
+  },
+  "crc_readback_records": 0,
+  "status_last": {
+    "t_ms": "3600067",
+    "A": "free",
+    "B": "free",
+    "bmp": "ok",
+    "id": "55",
+    "temp_dc": "240",
+    "fallback": "0",
+    "adc": "ok",
+    "raw": "2048",
+    "requested": "750",
+    "active": "750",
+    "lock": "0",
+    "ab": "30",
+    "ba": "30",
+    "results": "60",
+    "records": "0",
+    "damaged": "128",
+    "store_errors": "60",
+    "rx_drop": "0",
+    "ore": "0",
+    "tx_faults": "0"
+  },
+  "firmware_mem": [
+    {
+      "t_ms": 5122,
+      "stack": 448,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 23,
+      "rx_drop": 0,
+      "ore": 0
+    },
+    {
+      "t_ms": 3599647,
+      "stack": 448,
+      "stack_reserved": 1024,
+      "heap_arena": 0,
+      "heap_used": 0,
+      "load_permille": 5,
+      "rx_drop": 0,
+      "ore": 0
+    }
+  ],
+  "crc_host_evidence": "../qp-host-tests.log",
+  "capture_sha256": "2aa5d8c86230772c0e811cdcc0c9520bd2e65ba2a110e3c5a35b625c25096682",
+  "uart_sha256": "b7d0cb5670bd34bf309ed6c9a4276cd4b5c9398edbcafdf5603475155aa5d633"
+}

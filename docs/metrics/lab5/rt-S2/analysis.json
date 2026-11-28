@@ -1,0 +1,760 @@
+{
+  "vcd_end_s": 3603.120075155,
+  "capture_end_s": 3603.30424,
+  "collector_window_clipped": true,
+  "metrics": {
+    "trig_a_width_us": {
+      "n": 25736,
+      "min": 13.35,
+      "avg": 14.064100870376127,
+      "max": 15.0,
+      "p99": 15.0
+    },
+    "echo_a_width_us": {
+      "n": 25736,
+      "min": 2999.975,
+      "avg": 8880.40203605844,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_a_period_us": {
+      "n": 25735,
+      "min": 139978.65,
+      "avg": 139997.0842607344,
+      "max": 140015.5,
+      "p99": 140012.35
+    },
+    "trig_b_width_us": {
+      "n": 25736,
+      "min": 13.375,
+      "avg": 14.059738304320796,
+      "max": 15.0,
+      "p99": 15.0
+    },
+    "echo_b_width_us": {
+      "n": 25736,
+      "min": 2999.975,
+      "avg": 8880.16891125272,
+      "max": 9000.025,
+      "p99": 9000.025
+    },
+    "trig_b_period_us": {
+      "n": 25735,
+      "min": 139978.5,
+      "avg": 139997.08333689527,
+      "max": 140018.975,
+      "p99": 140013.0
+    },
+    "alternating_period_us": {
+      "n": 51471,
+      "min": 69980.0,
+      "avg": 69998.54213003439,
+      "max": 70022.3,
+      "p99": 70013.8
+    },
+    "export_duration_us": {
+      "n": 0
+    },
+    "zone_gpio_vs_mcu_offset_us": {
+      "n": 16,
+      "min": 810.625,
+      "avg": 2700.4984374996275,
+      "max": 4600.75,
+      "p99": 4600.75
+    },
+    "reply_wire_us": {
+      "n": 63,
+      "min": 1559.8194444580079,
+      "avg": 24902.609523737137,
+      "max": 258066.21944444466,
+      "p99": 258066.21944444466
+    },
+    "reply_first_line_us": {
+      "n": 63,
+      "min": 8130.925,
+      "avg": 32802.48095238095,
+      "max": 264620.275,
+      "p99": 264620.275
+    },
+    "reply_mcu_us": {
+      "n": 63,
+      "min": 0,
+      "avg": 23063.492063492064,
+      "max": 257000,
+      "p99": 257000
+    },
+    "reply_wire_minus_mcu_us": {
+      "n": 63,
+      "min": 1028.3194444580076,
+      "avg": 1839.1174602450722,
+      "max": 4522.319444335939,
+      "p99": 4522.319444335939
+    }
+  },
+  "zone_pairs": [
+    {
+      "gpio_vcd_ns": 10545600750,
+      "uart_vcd_ns": 10547748650,
+      "mcu_us": 10541000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 4600.75
+    },
+    {
+      "gpio_vcd_ns": 11175574125,
+      "uart_vcd_ns": 11179188250,
+      "mcu_us": 11171000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 4574.125
+    },
+    {
+      "gpio_vcd_ns": 11811561000,
+      "uart_vcd_ns": 11814174000,
+      "mcu_us": 11807000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 4561.0
+    },
+    {
+      "gpio_vcd_ns": 12441565875,
+      "uart_vcd_ns": 12444340625,
+      "mcu_us": 12437000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 4565.875
+    },
+    {
+      "gpio_vcd_ns": 70674349275,
+      "uart_vcd_ns": 70676572250,
+      "mcu_us": 70671000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 3349.2750000059605
+    },
+    {
+      "gpio_vcd_ns": 71164325750,
+      "uart_vcd_ns": 71166516500,
+      "mcu_us": 71161000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 3325.75
+    },
+    {
+      "gpio_vcd_ns": 71800310750,
+      "uart_vcd_ns": 71802864275,
+      "mcu_us": 71797000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 3310.75
+    },
+    {
+      "gpio_vcd_ns": 72430317275,
+      "uart_vcd_ns": 72432840250,
+      "mcu_us": 72427000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 3317.2750000059605
+    },
+    {
+      "gpio_vcd_ns": 130663098250,
+      "uart_vcd_ns": 130665299750,
+      "mcu_us": 130661000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 2098.25
+    },
+    {
+      "gpio_vcd_ns": 131153074000,
+      "uart_vcd_ns": 131155309750,
+      "mcu_us": 131151000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 2074.0
+    },
+    {
+      "gpio_vcd_ns": 131789063250,
+      "uart_vcd_ns": 131791602250,
+      "mcu_us": 131787000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 2063.25
+    },
+    {
+      "gpio_vcd_ns": 132419066750,
+      "uart_vcd_ns": 132421883050,
+      "mcu_us": 132417000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 2066.75
+    },
+    {
+      "gpio_vcd_ns": 190651851950,
+      "uart_vcd_ns": 190654104500,
+      "mcu_us": 190651000,
+      "side": "B",
+      "state": "present",
+      "gpio_minus_mcu_us": 851.9499999880791
+    },
+    {
+      "gpio_vcd_ns": 191281821850,
+      "uart_vcd_ns": 191284043000,
+      "mcu_us": 191281000,
+      "side": "A",
+      "state": "present",
+      "gpio_minus_mcu_us": 821.8499999940395
+    },
+    {
+      "gpio_vcd_ns": 191777810625,
+      "uart_vcd_ns": 191780392500,
+      "mcu_us": 191777000,
+      "side": "B",
+      "state": "free",
+      "gpio_minus_mcu_us": 810.625
+    },
+    {
+      "gpio_vcd_ns": 192407816500,
+      "uart_vcd_ns": 192410653250,
+      "mcu_us": 192407000,
+      "side": "A",
+      "state": "free",
+      "gpio_minus_mcu_us": 816.5
+    }
+  ],
+  "validated_ordinal_zone_alignment": false,
+  "unlabelled_trailing_edges": null,
+  "command_pairs": [
+    {
+      "command": "status",
+      "rx_newline_start_ns": 5001041725,
+      "ack_start_ns": 5259194750,
+      "wire_reply_us": 258066.21944444466,
+      "wire_first_line_us": 264620.275,
+      "mcu_reply_us": 257000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 30000520875,
+      "ack_start_ns": 30013683000,
+      "wire_reply_us": 13075.319444442748,
+      "wire_first_line_us": 19740.325,
+      "mcu_reply_us": 12000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 90000520875,
+      "ack_start_ns": 90002449000,
+      "wire_reply_us": 1841.319444442749,
+      "wire_first_line_us": 8331.675,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 150000520875,
+      "ack_start_ns": 150002167500,
+      "wire_reply_us": 1559.8194444580079,
+      "wire_first_line_us": 8130.925,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 210000520875,
+      "ack_start_ns": 210002379000,
+      "wire_reply_us": 1771.3194444580079,
+      "wire_first_line_us": 8176.325,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 270000520875,
+      "ack_start_ns": 270003636000,
+      "wire_reply_us": 3028.3194444580076,
+      "wire_first_line_us": 9815.125,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 330000520875,
+      "ack_start_ns": 330002340750,
+      "wire_reply_us": 1733.0694444580079,
+      "wire_first_line_us": 8375.25,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 390000520875,
+      "ack_start_ns": 390002203750,
+      "wire_reply_us": 1596.0694444580079,
+      "wire_first_line_us": 18149.55,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 450000520875,
+      "ack_start_ns": 450005264350,
+      "wire_reply_us": 4656.669444458008,
+      "wire_first_line_us": 11248.375,
+      "mcu_reply_us": 3000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 510000520875,
+      "ack_start_ns": 510002414250,
+      "wire_reply_us": 1806.5694444580079,
+      "wire_first_line_us": 8187.725,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 570000520875,
+      "ack_start_ns": 570002356000,
+      "wire_reply_us": 1748.3194444580079,
+      "wire_first_line_us": 8285.125,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 630000520875,
+      "ack_start_ns": 630002217500,
+      "wire_reply_us": 1609.8194444580079,
+      "wire_first_line_us": 8146.9,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 690000520875,
+      "ack_start_ns": 690002430050,
+      "wire_reply_us": 1822.3694444580078,
+      "wire_first_line_us": 8173.825,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 750000520875,
+      "ack_start_ns": 750003663750,
+      "wire_reply_us": 3056.0694444580076,
+      "wire_first_line_us": 19722.05,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 810000520875,
+      "ack_start_ns": 810007523250,
+      "wire_reply_us": 6915.569444458008,
+      "wire_first_line_us": 13659.275,
+      "mcu_reply_us": 5000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 870000520875,
+      "ack_start_ns": 870002235750,
+      "wire_reply_us": 1628.0694444580079,
+      "wire_first_line_us": 8131.15,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 930000520875,
+      "ack_start_ns": 930002429675,
+      "wire_reply_us": 1821.9944444580078,
+      "wire_first_line_us": 8173.7,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 990000520875,
+      "ack_start_ns": 990003656250,
+      "wire_reply_us": 3048.5694444580076,
+      "wire_first_line_us": 9810.725,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1050000520875,
+      "ack_start_ns": 1050002389500,
+      "wire_reply_us": 1781.8194444580079,
+      "wire_first_line_us": 8380.275,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1110000520875,
+      "ack_start_ns": 1110002263000,
+      "wire_reply_us": 1655.3194443359375,
+      "wire_first_line_us": 8315.825,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1170000520875,
+      "ack_start_ns": 1170010031750,
+      "wire_reply_us": 9424.069444335937,
+      "wire_first_line_us": 16343.35,
+      "mcu_reply_us": 8000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1230000520875,
+      "ack_start_ns": 1230003700750,
+      "wire_reply_us": 3093.0694443359375,
+      "wire_first_line_us": 10088.825,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1290000520875,
+      "ack_start_ns": 1290002410500,
+      "wire_reply_us": 1802.8194443359375,
+      "wire_first_line_us": 8467.975,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1350000520875,
+      "ack_start_ns": 1350002268000,
+      "wire_reply_us": 1660.3194443359375,
+      "wire_first_line_us": 8316.0,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1410000520875,
+      "ack_start_ns": 1410002462750,
+      "wire_reply_us": 1855.0694443359375,
+      "wire_first_line_us": 8359.3,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1470000520875,
+      "ack_start_ns": 1470003699500,
+      "wire_reply_us": 3091.8194443359375,
+      "wire_first_line_us": 10092.025,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1530000520875,
+      "ack_start_ns": 1530012533250,
+      "wire_reply_us": 11925.569444335937,
+      "wire_first_line_us": 19194.8,
+      "mcu_reply_us": 10000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1590000520875,
+      "ack_start_ns": 1590002268250,
+      "wire_reply_us": 1660.5694443359375,
+      "wire_first_line_us": 8315.675,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1650000520875,
+      "ack_start_ns": 1650002482400,
+      "wire_reply_us": 1874.7194443359374,
+      "wire_first_line_us": 8431.1,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1710000520875,
+      "ack_start_ns": 1710003716500,
+      "wire_reply_us": 3108.8194443359375,
+      "wire_first_line_us": 10108.675,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1770000520875,
+      "ack_start_ns": 1770002422000,
+      "wire_reply_us": 1814.3194443359375,
+      "wire_first_line_us": 8488.075,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1830000520875,
+      "ack_start_ns": 1830002295500,
+      "wire_reply_us": 1687.8194443359375,
+      "wire_first_line_us": 8309.925,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1890000520875,
+      "ack_start_ns": 1890002492325,
+      "wire_reply_us": 1884.6444443359376,
+      "wire_first_line_us": 18695.225,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 1950000520875,
+      "ack_start_ns": 1950003985275,
+      "wire_reply_us": 3377.5944443359376,
+      "wire_first_line_us": 10441.075,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2010000520875,
+      "ack_start_ns": 2010002441000,
+      "wire_reply_us": 1833.3194443359375,
+      "wire_first_line_us": 8679.975,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2070000520875,
+      "ack_start_ns": 2070002464250,
+      "wire_reply_us": 1856.5694443359375,
+      "wire_first_line_us": 8499.25,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2130000520875,
+      "ack_start_ns": 2130002485475,
+      "wire_reply_us": 1877.7944443359374,
+      "wire_first_line_us": 8709.475,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2190000520875,
+      "ack_start_ns": 2190003729750,
+      "wire_reply_us": 3122.0694443359375,
+      "wire_first_line_us": 10204.05,
+      "mcu_reply_us": 2000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2250000520875,
+      "ack_start_ns": 2250002441750,
+      "wire_reply_us": 1834.0694443359375,
+      "wire_first_line_us": 18580.575,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2310000520875,
+      "ack_start_ns": 2310006596050,
+      "wire_reply_us": 5988.369444335937,
+      "wire_first_line_us": 12945.675,
+      "mcu_reply_us": 4000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2370000520875,
+      "ack_start_ns": 2370002616600,
+      "wire_reply_us": 2008.9194443359374,
+      "wire_first_line_us": 8522.45,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2430000520875,
+      "ack_start_ns": 2430029508750,
+      "wire_reply_us": 28901.06944433594,
+      "wire_first_line_us": 35908.15,
+      "mcu_reply_us": 27000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2490000520875,
+      "ack_start_ns": 2490028172000,
+      "wire_reply_us": 27564.31944433594,
+      "wire_first_line_us": 44750.575,
+      "mcu_reply_us": 25000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2550000520875,
+      "ack_start_ns": 2550037009500,
+      "wire_reply_us": 36401.81944433594,
+      "wire_first_line_us": 43500.8,
+      "mcu_reply_us": 34000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2610000520875,
+      "ack_start_ns": 2610035756525,
+      "wire_reply_us": 35148.84444433594,
+      "wire_first_line_us": 42265.275,
+      "mcu_reply_us": 33000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2670000520875,
+      "ack_start_ns": 2670034403750,
+      "wire_reply_us": 33796.06944433594,
+      "wire_first_line_us": 40923.025,
+      "mcu_reply_us": 32000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2730000520875,
+      "ack_start_ns": 2730025244000,
+      "wire_reply_us": 24636.31944433594,
+      "wire_first_line_us": 31657.05,
+      "mcu_reply_us": 22000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2790000520875,
+      "ack_start_ns": 2790021911450,
+      "wire_reply_us": 21303.769444335936,
+      "wire_first_line_us": 28315.675,
+      "mcu_reply_us": 19000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2850000520875,
+      "ack_start_ns": 2850142503150,
+      "wire_reply_us": 141895.46944433593,
+      "wire_first_line_us": 149056.975,
+      "mcu_reply_us": 140000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2910000520875,
+      "ack_start_ns": 2910019330250,
+      "wire_reply_us": 18722.56944433594,
+      "wire_first_line_us": 35833.025,
+      "mcu_reply_us": 17000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 2970000520875,
+      "ack_start_ns": 2970120201000,
+      "wire_reply_us": 119593.31944433594,
+      "wire_first_line_us": 129465.675,
+      "mcu_reply_us": 117000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3030000520875,
+      "ack_start_ns": 3030026937950,
+      "wire_reply_us": 26330.269444335936,
+      "wire_first_line_us": 33494.35,
+      "mcu_reply_us": 24000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3090000520875,
+      "ack_start_ns": 3090025756950,
+      "wire_reply_us": 25149.269444335936,
+      "wire_first_line_us": 32266.85,
+      "mcu_reply_us": 23000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3150000520875,
+      "ack_start_ns": 3150016402000,
+      "wire_reply_us": 15794.319444335937,
+      "wire_first_line_us": 22815.075,
+      "mcu_reply_us": 14000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3210000520875,
+      "ack_start_ns": 3210013245000,
+      "wire_reply_us": 12637.319444335937,
+      "wire_first_line_us": 19583.125,
+      "mcu_reply_us": 10000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3270000520875,
+      "ack_start_ns": 3270120130000,
+      "wire_reply_us": 119522.31944433594,
+      "wire_first_line_us": 126683.95,
+      "mcu_reply_us": 115000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3330000520875,
+      "ack_start_ns": 3330112303250,
+      "wire_reply_us": 111695.56944433594,
+      "wire_first_line_us": 121355.25,
+      "mcu_reply_us": 110000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3390000520875,
+      "ack_start_ns": 3390111265750,
+      "wire_reply_us": 110658.06944433594,
+      "wire_first_line_us": 120459.825,
+      "mcu_reply_us": 109000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3450000520875,
+      "ack_start_ns": 3450018258750,
+      "wire_reply_us": 17651.06944433594,
+      "wire_first_line_us": 24749.175,
+      "mcu_reply_us": 15000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3510000520875,
+      "ack_start_ns": 3510016907625,
+      "wire_reply_us": 16299.944444335937,
+      "wire_first_line_us": 23407.75,
+      "mcu_reply_us": 14000
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3570000520875,
+      "ack_start_ns": 3570007731300,
+      "wire_reply_us": 7123.619444335937,
+      "wire_first_line_us": 13971.525,
+      "mcu_reply_us": 5000
+    },
+    {
+      "command": "stats",
+      "rx_newline_start_ns": 3598000434050,
+      "ack_start_ns": 3598002416750,
+      "wire_reply_us": 1895.8944443359376,
+      "wire_first_line_us": 8492.325,
+      "mcu_reply_us": 0
+    },
+    {
+      "command": "status",
+      "rx_newline_start_ns": 3598001041725,
+      "ack_start_ns": 3598236266750,
+      "wire_reply_us": 235138.21944433593,
+      "wire_first_line_us": 242233.0,
+      "mcu_reply_us": 233000
+    }
+  ],
+  "distance_changes": [],
+  "export_wire": [],
+  "independent_period_comparison": {
+    "MCU_period": {
+      "name": "ping",
+      "n": 51399,
+      "min_us": 70000,
+      "avg_us": 70000,
+      "max_us": 70000,
+      "late_us": 0,
+      "missed": 0
+    },
+    "VCD_same_releases_us": {
+      "n": 51399,
+      "min": 69980.0,
+      "avg": 69998.5418232845,
+      "max": 70022.3,
+      "p99": 70013.8
+    }
+  },
+  "limits": [
+    "VCD1ns event quantization is not physical sampling resolution.",
+    "wire reply measures newline stop-bit end to ACK first start bit; MCU excludes formatting/TX first-byte overhead.",
+    "Zone reactions use fixed fixture timer events and PA4 toggles; do not establish acoustic delay."
+  ],
+  "tx_bytes": 401886,
+  "rx_bytes": 447,
+  "tx_boots": 1
+}

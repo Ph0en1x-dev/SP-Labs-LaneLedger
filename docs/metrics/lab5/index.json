@@ -642,5 +642,50 @@
     "channel_mode": "application",
     "tick": 1000,
     "target_mcu_ms": 145000
+  },
+  "sl-S2": {
+    "elf_sha256": "3326b7a97eef6950c39aa9490b841401d6ddce8f90d4d9f3b2d5bd1438c18848",
+    "firmware_hex_sha256": "5142f37fafe60d947a21c7bc0906d645892a9656f13c86009029004c267eeddd",
+    "uart_sha256": "46c027d036e213d041c555c375b18f0795d21d67cc861e503035e859f968a9af",
+    "captured_vcd": {
+      "raw": "5eeeaeaa728df941e8203f303691b5bbf62cbdbf6c25fca9357a4e570d0181a7",
+      "gzip": "306636902037af5a1a98b776b9f3ca703636bdd1e25d931e1921f10e4b39c186"
+    },
+    "capture_file": "captures/lab5/sl-S2.vcd.gz",
+    "metrics_folder": "metrics/lab5/sl-S2",
+    "target_mcu_ms": 3600000
+  },
+  "rt-S2": {
+    "elf_sha256": "6d9288a5dce882ad34365a4c28f20f9a8f72c42efc1b1d1fb0ec1693f926aaa6",
+    "firmware_hex_sha256": "d77603994788901115f0e374554dcb2ff8b33cedae506e5fb5135933a273a094",
+    "uart_sha256": "ca3ae0b94aa67e6639f0bbca2f3b16b7ea98ebc137dc836e4b07c1543cc9743f",
+    "captured_vcd": {
+      "raw": "612049e52667e5ed73c98617c0de4bf6c3b3317030f280707a3164213a07489a",
+      "gzip": "87d59e4e2b5ed12aeda192c591708b5592f4f5e80d2b3b6a8b70161adb123f1a"
+    },
+    "capture_file": "captures/lab5/rt-S2.vcd.gz",
+    "metrics_folder": "metrics/lab5/rt-S2",
+    "target_mcu_ms": 3600000
+  },
+  "qp-S2": {
+    "elf_sha256": "b83c8385d9373c56f941f13a0f2017ab54184c0e6c6fcfb144a81c815b76a078",
+    "firmware_hex_sha256": "5456812a3326597743b5ebcdc04d0d0fc59f03d64cd2f1d7a8e64c27a08c0467",
+    "uart_sha256": "b7d0cb5670bd34bf309ed6c9a4276cd4b5c9398edbcafdf5603475155aa5d633",
+    "captured_vcd": {
+      "raw": "2aa5d8c86230772c0e811cdcc0c9520bd2e65ba2a110e3c5a35b625c25096682",
+      "gzip": "7037c3c38405b77e03ee02d4186559fa415ba8e2415b99db66f4e5865472baac"
+    },
+    "capture_file": "captures/lab5/qp-S2.vcd.gz",
+    "metrics_folder": "metrics/lab5/qp-S2",
+    "target_mcu_ms": 3600000
+  },
+  "rt-S2-partial": {
+    "elf_sha256": "6d9288a5dce882ad34365a4c28f20f9a8f72c42efc1b1d1fb0ec1693f926aaa6",
+    "metrics_folder": "metrics/lab5/rt-S2-partial",
+    "uart_sha256": "5ae10428f9b436d33fa6c28ddab72b815573cf79145e31345c3e304e8908c7b4",
+    "target_mcu_ms": 3600000,
+    "mcu_elapsed_ms": 3084973,
+    "valid": false,
+    "capture_file": null
   }
 }
